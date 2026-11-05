@@ -45,9 +45,22 @@ Editor가 이미 열려 있으면 CLI `unity test`는 실패합니다. Editor를
 | `scr_story_ai` / simulate | `StoryAiSimulator`, `StoryAiTurnPlanner`, `StoryAiShotPicker` |
 | `scr_game_rules`, endless items | `EndlessRulesEngine`, `EndlessItemProgression`, `EndlessScoreMath` |
 | `scr_application_commands` (subset) | `GameRoomController` input handlers, `PortSaveStore` |
-| `obj_ui` Draw_64 HUD (partial) | `GameMakerGameplayHud` |
-| `scr_ui_button` | *(미이식 — Unity UI 빌더 잔존)* |
-| `scr_ui_pixel_text`, `lang_font_init` | `GameUiFonts` (Galmuri Resources), `GameMakerGameplayHud` labels |
+| `obj_ui` Create_0 layout | `GameMakerUiLayout` |
+| `obj_ui` Step_0 (FX age, inventory/shop input) | `GameMakerGameplayUi` |
+| `obj_ui` Draw_64 — `global.cushion_fx` | `GameMakerGameplayHud.DrawCushionFx`, `GameplayUiFxStore` |
+| `obj_ui` Draw_64 — `global.payout_fx` | `GameMakerGameplayHud.DrawPayoutFx` |
+| `obj_ui` Draw_64 — `global.score_gain_fx` | `GameMakerGameplayHud.DrawScoreGainFx` |
+| `obj_ui` Draw_64 — `global.score_void_fx` | `GameMakerGameplayHud.DrawScoreVoidFx` |
+| `obj_ui` Draw_64 — endless top bar (power + status) | `GameMakerGameplayHud.DrawEndlessHud` |
+| `obj_ui` Draw_64 — `place_mode` hint | `GameMakerGameplayHud.DrawPlaceModeHint` |
+| `obj_ui` Draw_64 — inventory slots / paging | `GameMakerGameplayHud.DrawInventory`, `GameMakerGameplayUi.HandleEndlessInventoryInput` |
+| `obj_ui` Draw_64 — `reward_choice_open` | `GameMakerGameplayHud.DrawRewardChoice` |
+| `obj_ui` Draw_64 — item tooltip | `GameMakerGameplayHud.DrawItemTooltip` |
+| `obj_ui` Draw_64 — `story_versus_draw_hud()` | `GameMakerGameplayHud.DrawStoryHud` (+ shop/banner/dialogue) |
+| `scr_ui_button` | `GameMakerUiButton`, `GameMakerUiPressTracker` |
+| `scr_ui_pixel_text` / `ui_text_fit_px` | `GameMakerPixelTextGui`, `GameUiFonts` (Galmuri) |
+| `obj_cue` Step (cue drag gate, shop strip) | `CueAimController.CanDragCue`, `GameMakerGameplayUi.BlocksCueDrag` |
+| Legacy Unity overlay panels | `GameHudPanel`, `StoryShopPanel`, `EndlessRewardChoicePanel` *(disabled in play)* |
 | `obj_cue` | `CueAimController` |
 | `obj_story_versus_game` / `obj_game` | `GameRoomController` |
 | `rm_menu`, mode select | `MainMenuController`, `MainMenuUiBuilder` |

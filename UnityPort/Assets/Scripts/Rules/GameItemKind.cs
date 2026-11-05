@@ -41,6 +41,33 @@ namespace CushionChallenge.Rules
                 _ => "Unknown"
             };
 
+        public static string KoreanName(GameItemKind item) =>
+            item switch
+            {
+                GameItemKind.Move => "이동",
+                GameItemKind.RiskShot => "위험",
+                GameItemKind.RemoveFoul => "제거",
+                _ => "?"
+            };
+
+        public static string KoreanEffect(GameItemKind item) =>
+            item switch
+            {
+                GameItemKind.Move => "공을 테이블의 빈 곳으로 옮깁니다.",
+                GameItemKind.RiskShot => "다음 샷의 쿠션 배율이 10배가 됩니다.",
+                GameItemKind.RemoveFoul => "파울 공 하나를 제거합니다.",
+                _ => ""
+            };
+
+        public static string KoreanHint(GameItemKind item) =>
+            item switch
+            {
+                GameItemKind.Move => "인벤토리 슬롯 클릭",
+                GameItemKind.RiskShot => "인벤토리 슬롯 클릭",
+                GameItemKind.RemoveFoul => "인벤토리 슬롯 클릭",
+                _ => ""
+            };
+
         public static GameItemKind MilestoneItem(int milestoneIndex) =>
             milestoneIndex switch
             {

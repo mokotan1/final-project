@@ -1,0 +1,175 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace CushionChallenge.UI
+{
+    public struct CushionFxEntry
+    {
+        public float X;
+        public float Y;
+        public int Count;
+        public bool Risk;
+        public int Age;
+        public int Life;
+    }
+
+    public struct PayoutFxEntry
+    {
+        public float X;
+        public float Y;
+        public int Points;
+        public float Multiplier;
+        public int Age;
+        public int Life;
+    }
+
+    public struct ScoreGainFxState
+    {
+        public bool Active;
+        public int From;
+        public int Gain;
+        public int Age;
+        public int Life;
+    }
+
+    public struct ScoreVoidFxState
+    {
+        public bool Active;
+        public int From;
+        public float X;
+        public float Y;
+        public int Age;
+        public int Life;
+    }
+
+    /// <summary>global.cushion_fx / payout_fx / score_*_fx (obj_ui Step aging).</summary>
+    public sealed class GameplayUiFxStore
+    {
+        public readonly List<CushionFxEntry> CushionFx = new();
+        public readonly List<PayoutFxEntry> PayoutFx = new();
+        public ScoreGainFxState ScoreGainFx;
+        public ScoreVoidFxState ScoreVoidFx;
+
+        public void ClearShotFx()
+        {
+            ScoreGainFx.Active = false;
+            ScoreVoidFx.Active = false;
+            PayoutFx.Clear();
+            CushionFx.Clear();
+        }
+
+        public void Tick()
+        {
+            for (var i = CushionFx.Count - 1; i >= 0; i--)
+            {
+                var fx = CushionFx[i];
+                fx.Age++;
+                if (fx.Age >= fx.Life)
+                    CushionFx.RemoveAt(i);
+                else
+                    CushionFx[i] = fx;
+            }
+
+            for (var i = PayoutFx.Count - 1; i >= 0; i--)
+            {
+                var pay = PayoutFx[i];
+                pay.Age++;
+                if (pay.Age >= pay.Life)
+                    PayoutFx.RemoveAt(i);
+                else
+                    PayoutFx[i] = pay;
+            }
+
+            if (ScoreVoidFx.Active)
+            {
+                ScoreVoidFx.Age++;
+                if (ScoreVoidFx.Age >= ScoreVoidFx.Life)
+                    ScoreVoidFx.Active = false;
+            }
+
+            if (ScoreGainFx.Active)
+            {
+                ScoreGainFx.Age++;
+                if (ScoreGainFx.Age >= ScoreGainFx.Life)
+                    ScoreGainFx.Active = false;
+            }
+        }
+
+        public void AddCushionHit(float guiX, float guiY, int count, bool risk)
+        {
+            CushionFx.Add(new CushionFxEntry
+            {
+                X = guiX,
+                Y = guiY,
+                Count = count,
+                Risk = risk,
+                Age = 0,
+                Life = 84
+            });
+        }
+
+        public void AddPayout(float guiX, float guiY, int points, float multiplier)
+        {
+            PayoutFx.Add(new PayoutFxEntry
+            {
+                X = guiX,
+                Y = guiY,
+                Points = points,
+                Multiplier = multiplier,
+                Age = 0,
+                Life = 72
+            });
+        }
+
+        public void StartScoreGain(int fromScore, int gain)
+        {
+            var extraLife = gain >= 1000
+                ? Math.Min(180, (int)Math.Round(45 * Math.Log10(gain / 1000f)))
+                : 0;
+            ScoreGainFx = new ScoreGainFxState
+            {
+                Active = true,
+                From = fromScore,
+                Gain = gain,
+                Age = 0,
+                Life = 150 + extraLife
+            };
+        }
+
+        public void StartScoreVoid(int fromPoints, float guiX, float guiY)
+        {
+            ScoreVoidFx = new ScoreVoidFxState
+            {
+                Active = true,
+                From = fromPoints,
+                X = guiX,
+                Y = guiY,
+                Age = 0,
+                Life = 48
+            };
+            ScoreGainFx.Active = false;
+            PayoutFx.Clear();
+            CushionFx.Clear();
+        }
+
+        public int ResolveDisplayScore(int score, int shotPendingPoints)
+        {
+            var display = score + (shotPendingPoints > 0 ? shotPendingPoints : 0);
+            if (ScoreGainFx.Active)
+            {
+                var t = Mathf.Clamp01(ScoreGainFx.Age / 42f);
+                var eased = 1f - Mathf.Pow(1f - t, 4f);
+                display = ScoreGainFx.From + Mathf.RoundToInt(ScoreGainFx.Gain * eased);
+            }
+
+            if (ScoreVoidFx.Active)
+            {
+                var t = Mathf.Clamp01(ScoreVoidFx.Age / (float)Mathf.Max(1, ScoreVoidFx.Life));
+                display += Mathf.RoundToInt(ScoreVoidFx.From * (1f - t) * (1f - t));
+            }
+
+            return display;
+        }
+    }
+}

@@ -32,7 +32,7 @@ namespace CushionChallenge.Gameplay
         GameHudPanel _hud;
         StoryShopPanel _shop;
         MatchResultPanel _result;
-        EndlessRewardChoicePanel _rewardChoice;
+        GameMakerGameplayUi _gameUi;
         int _cushionsThisShot;
         bool _storyMode;
         bool _shotInProgress;
@@ -102,18 +102,12 @@ namespace CushionChallenge.Gameplay
                 _cue.Bind(_playerBall);
 
             GameMakerGameplayHud.Ensure(this);
+            _gameUi = GameMakerGameplayUi.Ensure(this);
             _hud = GameHudPanel.Create(transform);
             _hud.gameObject.SetActive(false);
             _shop = StoryShopPanel.Create(transform);
-            _shop.gameObject.SetActive(_storyMode);
+            _shop.gameObject.SetActive(false);
             _result = MatchResultPanel.Create(transform, ReturnToMenu);
-            _rewardChoice = EndlessRewardChoicePanel.Create(transform);
-            _rewardChoice.OnPick = item =>
-            {
-                if (_rules.TryChooseReward(item))
-                    RefreshHud();
-            };
-            _rewardChoice.gameObject.SetActive(false);
             RefreshHud();
         }
 
@@ -346,6 +340,12 @@ namespace CushionChallenge.Gameplay
                     _cushionsThisShot++;
                     if (_storyMode)
                         _story.OnCushionHit(_cushionsThisShot);
+                    else
+                    {
+                        _rules.OnCushionHit(_cushionsThisShot);
+                        _gameUi?.OnEndlessCushionHit(_playerBall.transform.position, _cushionsThisShot,
+                            _rules.RiskShotActive);
+                    }
                 };
             }
 
@@ -434,9 +434,21 @@ namespace CushionChallenge.Gameplay
                 return;
 
             if (otherBall.Role == BallRole.Target)
+            {
+                var scoreBefore = _rules.Score;
                 _rules.OnTargetHit(_cushionsThisShot);
+                _gameUi?.OnEndlessTargetHit(otherBall.transform.position, _rules.ShotPendingPoints,
+                    _rules.ShotCushionCount, _rules.RiskShotActive, scoreBefore);
+            }
             else if (otherBall.Role == BallRole.Foul)
+            {
+                var pending = _rules.ShotPendingPoints;
+                var score = _rules.Score;
                 _rules.OnFoulHit(_rules.RiskShotActive);
+                _gameUi?.OnEndlessFoulHit(_playerBall.transform.position, _rules.RiskShotActive, score, pending);
+            }
+
+            RefreshHud();
         }
 
         bool BeginRuleContact(BilliardBallView other)
@@ -479,7 +491,6 @@ namespace CushionChallenge.Gameplay
             HandleEndlessPlaceMode();
             HandleStoryPlaceMode();
             HandleEndlessItemKeys();
-            HandleEndlessRewardChoice();
             if (!_storyMode && GameModeRules.ItemsEnabled(Mode))
                 _rules.TryOpenRewardChoice(AllBallsStopped());
 
@@ -505,6 +516,7 @@ namespace CushionChallenge.Gameplay
                 }
                 else if (_rules.TryBeginShot())
                 {
+                    _gameUi?.OnEndlessShotBegin();
                     _cushionsThisShot = 0;
                     _shotInProgress = true;
                     _endShotHandled = false;
@@ -549,7 +561,12 @@ namespace CushionChallenge.Gameplay
             if (_dialogue == null)
                 return;
             if (_storyMode && _story.Dialogue.TryGetDisplay(out var speaker, out var text))
-                _dialogue.Show(speaker, text);
+            {
+                if (!_story.FiftyRoundMatch || !_story.IntroMatch)
+                    _dialogue.Show(speaker, text);
+                else
+                    _dialogue.Hide();
+            }
             else if (!_storyMode || !_story.Dialogue.HasVisibleDialogue)
                 _dialogue.Hide();
         }
@@ -632,32 +649,29 @@ namespace CushionChallenge.Gameplay
             SyncStoryFoulCount();
         }
 
-        void HandleEndlessRewardChoice()
+        public bool TryStoryShopPurchase(GameItemKind item)
         {
-            if (_storyMode || _rewardChoice == null)
-                return;
-            if (_rules.RewardChoiceOpen)
-            {
-                _rewardChoice.gameObject.SetActive(true);
-                _rewardChoice.Show();
-            }
-            else
-            {
-                _rewardChoice.Hide();
-                _rewardChoice.gameObject.SetActive(false);
-            }
+            if (!_storyMode || !_story.IsHumanTurn())
+                return false;
+            if (!_story.TryPurchaseItem(item, true))
+                return false;
+            if (_story.RequestFoulRemoval)
+                HideAllFouls();
+            RefreshHud();
+            return true;
+        }
 
-            if (!_rules.RewardChoiceOpen)
-                return;
-            var kb = Keyboard.current;
-            if (kb == null)
-                return;
-            if (kb.digit1Key.wasPressedThisFrame)
-                _rules.TryChooseReward(GameItemKind.Move);
-            if (kb.digit2Key.wasPressedThisFrame)
-                _rules.TryChooseReward(GameItemKind.RiskShot);
-            if (kb.digit3Key.wasPressedThisFrame)
-                _rules.TryChooseReward(GameItemKind.RemoveFoul);
+        public bool TryUseEndlessInventoryIndex(int index)
+        {
+            if (_storyMode || index < 0 || index >= _rules.Inventory.Count)
+                return false;
+            var item = _rules.Inventory[index];
+            if (!_rules.TryUseInventoryItem(item))
+                return false;
+            if (item == GameItemKind.RemoveFoul)
+                TryUseEndlessRemoveFoul();
+            RefreshHud();
+            return true;
         }
 
         void HandleStoryPlaceMode()
@@ -893,6 +907,8 @@ namespace CushionChallenge.Gameplay
                 _rules.EndShot();
         }
 
+        public void RefreshGameplayHud() => RefreshHud();
+
         void RefreshHud()
         {
             if (_hud == null)
@@ -900,7 +916,6 @@ namespace CushionChallenge.Gameplay
             if (_storyMode)
             {
                 _hud.RefreshStory(_story);
-                _shop?.Refresh(_story);
             }
             else
                 _hud.RefreshEndless(Mode, _rules);

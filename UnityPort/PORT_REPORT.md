@@ -58,3 +58,31 @@ Source of truth: GameMaker project at repo root (`objects/`, `scripts/`, `rooms/
 - **Spawn:** `SpawnBall` now uses `TryGetComponent` before adding `SpriteRenderer` (avoids Unity “fake null” `GetComponent` on stripped renderers that skipped `?? AddComponent` and threw `MissingComponentException` on `FoulBall0`). Reuses scene placeholders `FoulBallA`/`FoulBallB`; cleans indexed runtime fouls; deactivates unused placeholders.
 - **Tests:** `ApplicationBallSpawnerTests` references `GameConstants` via `CushionChallenge.Core` (EditMode asmdef already references `CushionChallenge`).
 - **Verified:** `unity command test run` — `ApplicationBallSpawnerTests` (EditMode), `GamePlaySceneInitializationTests` (PlayMode async, 3/3 passed); play-mode eval `active fouls ok` on GamePlay endless spawn.
+
+## Phase 1 (UI) — obj_ui / Draw_64
+
+### Done
+
+- Cushion-hit, payout, big-score (`score_gain_fx`), and foul void FX drawn at GMS GUI coordinates; FX state aged in `GameplayUiFxStore` / `GameMakerGameplayUi`.
+- Endless HUD top bar matches Draw_64 layout (0.27 power column, chances/score/best/status/foul/item rows).
+- Inventory slots, page buttons, reward choice panel, tooltips, and place-mode hint (OnGUI + `scr_ui_button` styling).
+- Story 50-round intro HUD, turn banner, in-match shop strip, item messages, and dialogue panel rect (replaces `StoryShopPanel` / bottom `StoryDialoguePanel` during intro match).
+- `CueAimController` gates drag while reward/inventory UI is active (incl. story shop hit strip), matching `obj_cue` + `obj_ui` Step.
+- `GameMakerUiLayoutTests` (EditMode) asserts key rects vs GMS constants.
+- Draw_64 → Unity mapping table in `README.md`.
+
+### Left
+
+- In-game settings overlay (`game_settings_open`, `ui_settings_panel_draw`, settings sprite) — still `SettingsPanel` uGUI.
+- Story match-over bottom strip parity (assistant sprite, discount line) — simplified text only.
+- `obj_ui` audio-debug panel (F9), slot-spin SFX tied to `score_gain_fx` reel timing.
+- Item icon sprites until **Import Referenced GMS Sprites** includes `spr_item_*`.
+- Non–50-round story verify HUD (`STORY AI VERIFY` branch).
+
+### What to test in the editor
+
+1. **Endless** — cushion labels and `+points` payout popups on target hit; inventory click does not start a cue shot; reward overlay at GMS positions; `[1]`–`[3]` still work when reward is closed.
+2. **Story (intro / 50-round)** — shop at `y=648`, prices 200/800/400, click shop without dragging cue; `H` help unchanged; dialogue in top panel not bottom overlay.
+3. **EditMode** — `GameMakerUiLayoutTests`.
+4. **PlayMode** — existing GamePlay initialization tests.
+5. **Screenshots** — close Editor, then batch `-executeMethod CushionChallenge.Editor.PortPhase1Capture.BatchCapture` → `UnityPort/CaptureDevlog/phase1/` (or use menu item when Editor is open).
