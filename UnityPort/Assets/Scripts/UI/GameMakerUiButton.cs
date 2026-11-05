@@ -17,6 +17,10 @@ namespace CushionChallenge.UI
     {
         public const float SmallW = 240f;
         public const float SmallH = 60f;
+        public const float LargeW = 381f;
+        public const float LargeH = 100f;
+        public const float MediumW = 286f;
+        public const float MediumH = 85f;
 
         public static bool Hit(float mx, float my, float x, float y, float w, float h) =>
             mx >= x && mx <= x + w && my >= y && my <= y + h;

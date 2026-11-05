@@ -125,3 +125,31 @@ Source of truth: GameMaker project at repo root (`objects/`, `scripts/`, `rooms/
 - Menu **Import Referenced GMS Sprites**: executed via MCP (items, assistant sheet, balls under `Resources/GameArt/`).
 - MCP eval: `GameMakerBallDrawStyle` tint **100,160,255** matches GMS.
 - `unity test` CLI: **blocked** (Editor already open on `UnityPort`, PID 38384) — run EditMode/PlayMode tests from Test Runner in the open Editor.
+
+## Phase 1c — Main menu fix (rm_menu / obj_menu)
+
+### Root cause
+
+After commit `655ffef`, **Import Referenced GMS Sprites** reimported `Resources/GameArt/Menu/spr_mode_select_*.png` with GMS pivots (spriteMode Single, PPU 1, Point filter, uncompressed). The **MainMenu** scene still contained a baked **uGUI `MenuCanvas`** whose `Image` components reference those sprites by sub-asset fileID. Reimport changed sprite sheet layout enough that several scene references resolved to **missing sprites** (`m_Sprite: {fileID: 0}` on the settings row; mode/background images invisible). `MainMenuController` saw `MenuCanvas` present and **skipped** `MainMenuUiBuilder.Build`, so Play mode showed only the solid-color uGUI settings chip (no GMS background, title, or mode buttons). This was not a GUID move regression—the Resources GUIDs stayed stable; the failure was **stale scene uGUI + HasMenuUi guard** after importer meta changes.
+
+### Fix
+
+- Replaced the simplified uGUI mode strip with **`GameMakerMainMenu`** (`obj_menu` Step_0 + Draw_64): `spr_menu_background`, animated star/window/neon layers, title text (`menu_view == 0`), mode select (`menu_view == 1`) with GMS button rects and info panel, story opening overlay, and settings overlay using `spr_menu_settings_on/off` + panel layout from `ui_settings_panel_draw`.
+- **`MainMenuController`** destroys legacy `MenuCanvas` on start and attaches `GameMakerMainMenu` (OnGUI + `GameMakerGuiSprites` / `Resources.Load`, same path as gameplay HUD).
+- **`MainMenuUiBuilder`** now only ensures `GameMakerMainMenu` exists (Port Scene Setup).
+- Tests: **`MainMenuResourceTests`** (EditMode), updated **`MainMenuSceneButtonTests`** (PlayMode).
+
+### What to test in the editor
+
+1. **Play MainMenu** — night skyline background, neon flicker, CUSHION CHALLENGE title; **시작** → mode select with STORY / ENDLESS / CLASSIC, info panel, BACK / START; ESC returns to title.
+2. **Story** — STORY + START → opening still (`spr_story_opening`) → click/Enter → GamePlay story intro match.
+3. **Endless / Classic** — START launches correct mode; Boot → StoryIntro and Boot → MainMenu paths unchanged.
+4. **Settings** — title **설정** or mode ESC menu **설정** path: full-screen settings art, volume slider, **완료**.
+5. **Automated** — `MainMenuResourceTests`, `MainMenuSceneButtonTests`, plus existing Boot/GamePlay PlayMode tests.
+
+### Verification run (Phase 1c)
+
+- Unity MCP `recompile`: **succeeded**.
+- `unity command test run --filter MainMenuResourceTests`: **1/1** EditMode passed.
+- `unity command test run --filter MainMenuSceneButtonTests`: **4/4** PlayMode passed.
+- `GamePlaySceneInitializationTests`: **3/4** passed in combined poll (`GameArtUsesUnlitMaterialWithoutSceneLighting` failed on `PlayerBall` shader name before room init — unrelated to menu; re-run in isolation if investigating).

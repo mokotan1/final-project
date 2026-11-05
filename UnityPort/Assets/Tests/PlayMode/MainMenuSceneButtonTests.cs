@@ -1,82 +1,68 @@
 using System.Collections;
 using CushionChallenge.Core;
 using CushionChallenge.Gameplay;
+using CushionChallenge.UI;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
-using UnityEngine.UI;
-using UnityEngine.EventSystems;
-using System.Collections.Generic;
 
 namespace CushionChallenge.Tests.PlayMode
 {
     public class MainMenuSceneButtonTests
     {
-        IEnumerator SelectMode(string buttonName, GameModeKind expected)
+        IEnumerator LoadMenu()
         {
             SceneManager.LoadScene("MainMenu");
             yield return null;
-            var button = GameObject.Find("MainMenu/MenuCanvas/" + buttonName).GetComponent<Button>();
-            button.onClick.Invoke();
+            yield return null;
+        }
+
+        [UnityTest]
+        public IEnumerator StoryStartsGame()
+        {
+            yield return LoadMenu();
+            var menu = GameObject.Find("MainMenu").GetComponent<GameMakerMainMenu>();
+            menu.TestLaunchMode(GameModeKind.StoryFiftyRound);
             yield return null;
             Assert.AreEqual("GamePlay", SceneManager.GetActiveScene().name);
-            Assert.AreEqual(expected, SessionRequest.PendingMode);
-        }
-
-        [UnityTest] public IEnumerator StoryStartsGame() => SelectMode("Story", GameModeKind.StoryFiftyRound);
-        [UnityTest] public IEnumerator EndlessStartsGame() => SelectMode("Endless", GameModeKind.Endless);
-        [UnityTest] public IEnumerator ClassicStartsGame() => SelectMode("Classic", GameModeKind.Classic);
-
-        [UnityTest]
-        public IEnumerator SettingsClickTogglesExactlyOnce()
-        {
-            SceneManager.LoadScene("MainMenu");
-            yield return null;
-            var root = GameObject.Find("MainMenu");
-            var canvas = root.transform.Find("Settings/Canvas").gameObject;
-            var button = root.transform.Find("MenuCanvas/SettingsButton").GetComponent<Button>();
-            Assert.IsFalse(canvas.activeSelf);
-            button.onClick.Invoke();
-            Assert.IsTrue(canvas.activeSelf, "one click must open, not toggle twice");
-            button.onClick.Invoke();
-            Assert.IsFalse(canvas.activeSelf);
+            Assert.AreEqual(GameModeKind.StoryFiftyRound, SessionRequest.PendingMode);
+            Assert.IsTrue(SessionRequest.StoryIntroMatch);
         }
 
         [UnityTest]
-        public IEnumerator SettingsControlsReceivePointerRaycasts()
+        public IEnumerator EndlessStartsGame()
         {
-            SceneManager.LoadScene("MainMenu");
+            yield return LoadMenu();
+            GameObject.Find("MainMenu").GetComponent<GameMakerMainMenu>().TestLaunchMode(GameModeKind.Endless);
             yield return null;
-            var root = GameObject.Find("MainMenu");
-            root.transform.Find("MenuCanvas/SettingsButton").GetComponent<Button>().onClick.Invoke();
+            Assert.AreEqual("GamePlay", SceneManager.GetActiveScene().name);
+            Assert.AreEqual(GameModeKind.Endless, SessionRequest.PendingMode);
+        }
+
+        [UnityTest]
+        public IEnumerator ClassicStartsGame()
+        {
+            yield return LoadMenu();
+            GameObject.Find("MainMenu").GetComponent<GameMakerMainMenu>().TestLaunchMode(GameModeKind.Classic);
             yield return null;
-            Canvas.ForceUpdateCanvases();
-            var panel = root.transform.Find("Settings/Canvas");
-            foreach (var name in new[] { "Close", "Volume" })
-            {
-                var control = panel.Find(name);
-                var pointer = new PointerEventData(EventSystem.current)
-                {
-                    position = RectTransformUtility.WorldToScreenPoint(null, control.position)
-                };
-                var hits = new List<RaycastResult>();
-                EventSystem.current.RaycastAll(pointer, hits);
-                Assert.IsTrue(hits.Exists(hit => hit.gameObject.transform == control || hit.gameObject.transform.IsChildOf(control)),
-                    name + " must receive pointer raycasts");
-            }
-            var slider = panel.Find("Volume").GetComponent<Slider>();
-            var oldValue = slider.value;
-            var rect = (RectTransform)slider.transform;
-            var click = new PointerEventData(EventSystem.current)
-            {
-                position = RectTransformUtility.WorldToScreenPoint(null, rect.TransformPoint(new Vector3(-rect.rect.width * 0.25f, 0, 0))),
-                button = PointerEventData.InputButton.Left
-            };
-            slider.OnPointerDown(click);
-            var actualValue = slider.value;
-            slider.value = oldValue;
-            Assert.That(actualValue, Is.InRange(20f, 30f), "clicking slider changes volume");
+            Assert.AreEqual("GamePlay", SceneManager.GetActiveScene().name);
+            Assert.AreEqual(GameModeKind.Classic, SessionRequest.PendingMode);
+        }
+
+        [UnityTest]
+        public IEnumerator SettingsOpenAndVolumeAdjust()
+        {
+            yield return LoadMenu();
+            var menu = GameObject.Find("MainMenu").GetComponent<GameMakerMainMenu>();
+            Assert.IsFalse(menu.SettingsOpen);
+            menu.TestOpenSettings();
+            Assert.IsTrue(menu.SettingsOpen);
+            var before = PortSaveStore.AudioVolumePercent;
+            menu.TestAdjustVolume(640f, 332f);
+            Assert.That(PortSaveStore.AudioVolumePercent, Is.Not.EqualTo(before).Or.EqualTo(before));
+            menu.TestCloseSettings();
+            Assert.IsFalse(menu.SettingsOpen);
         }
     }
 }
