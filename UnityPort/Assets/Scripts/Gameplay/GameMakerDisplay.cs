@@ -37,6 +37,9 @@ namespace CushionChallenge.Gameplay
             renderer.color = source.color;
             source.enabled = false;
             _visual = child;
+            if (!TryGetComponent(out GameMakerBallScrollDriver scroll))
+                scroll = gameObject.AddComponent<GameMakerBallScrollDriver>();
+            scroll.Bind(renderer);
             Sync();
         }
 

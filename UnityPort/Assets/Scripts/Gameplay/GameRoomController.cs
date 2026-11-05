@@ -374,7 +374,7 @@ namespace CushionChallenge.Gameplay
                 sr = go.AddComponent<SpriteRenderer>();
             sr.enabled = true;
             sr.sprite = sprite;
-            if (_gameplayMaterial != null) sr.sharedMaterial = _gameplayMaterial;
+            sr.color = GameMakerBallDrawStyle.TintForRole(role);
             sr.sortingOrder = 1;
 
             if (!go.TryGetComponent(out GameMakerBallVisual ballVisual))

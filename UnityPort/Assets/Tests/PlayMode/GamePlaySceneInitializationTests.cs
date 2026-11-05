@@ -23,7 +23,11 @@ namespace CushionChallenge.Tests.PlayMode
                 if (renderer.sprite == null)
                     continue;
                 Assert.IsNotNull(renderer.sharedMaterial, renderer.gameObject.name);
-                Assert.AreEqual("Universal Render Pipeline/2D/Sprite-Unlit-Default", renderer.sharedMaterial.shader.name,
+                var shaderName = renderer.sharedMaterial.shader.name;
+                Assert.That(
+                    shaderName == "Universal Render Pipeline/2D/Sprite-Unlit-Default"
+                    || shaderName == "CushionChallenge/GameMakerBallScroll",
+                    Is.True,
                     renderer.gameObject.name);
             }
         }
@@ -85,6 +89,30 @@ namespace CushionChallenge.Tests.PlayMode
                 Assert.That(sprite.bounds.size.x, Is.EqualTo(36f).Within(0.1f), ball.name + " width");
                 Assert.Greater(sprite.sortingOrder, table.sortingOrder, ball.name + " sorting");
             }
+        }
+
+        [UnityTest]
+        public IEnumerator StoryModeAiBallUsesGmsTintAndEndlessDoesNotSpawnAi()
+        {
+            SessionRequest.PendingMode = GameModeKind.StoryFiftyRound;
+            SessionRequest.StoryIntroMatch = true;
+            SceneManager.LoadScene("GamePlay", LoadSceneMode.Single);
+            yield return null;
+
+            var room = Object.FindFirstObjectByType<GameRoomController>();
+            var ai = room.transform.Find("AiBall");
+            Assert.IsNotNull(ai);
+            Assert.IsTrue(ai.gameObject.activeSelf);
+            var visual = ai.Find("GmVisual").GetComponent<SpriteRenderer>();
+            Assert.AreEqual(GameMakerBallDrawStyle.AiBallTint, visual.color);
+
+            SessionRequest.PendingMode = GameModeKind.Endless;
+            SessionRequest.EndlessSpawnSeed = 4242;
+            SceneManager.LoadScene("GamePlay", LoadSceneMode.Single);
+            yield return null;
+            room = Object.FindFirstObjectByType<GameRoomController>();
+            ai = room.transform.Find("AiBall");
+            Assert.IsFalse(ai.gameObject.activeSelf);
         }
     }
 }

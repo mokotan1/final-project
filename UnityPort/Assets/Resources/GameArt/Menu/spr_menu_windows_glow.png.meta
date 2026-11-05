@@ -1,0 +1,4589 @@
+fileFormatVersion: 2
+guid: fb517a6c1fa5379429d617ed57944769
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 205891219265284683
+    second: spr_menu_windows_glow_0
+  - first:
+      213: 6566127079657110885
+    second: spr_menu_windows_glow_1
+  - first:
+      213: -3349161014736173933
+    second: spr_menu_windows_glow_2
+  - first:
+      213: 2756896517064713107
+    second: spr_menu_windows_glow_3
+  - first:
+      213: 1323352330382907838
+    second: spr_menu_windows_glow_4
+  - first:
+      213: 6346198539146597171
+    second: spr_menu_windows_glow_5
+  - first:
+      213: -3783777596774957884
+    second: spr_menu_windows_glow_6
+  - first:
+      213: -454409959844445824
+    second: spr_menu_windows_glow_7
+  - first:
+      213: -518472488354912036
+    second: spr_menu_windows_glow_8
+  - first:
+      213: -9165771802060609872
+    second: spr_menu_windows_glow_9
+  - first:
+      213: -1639657390506351290
+    second: spr_menu_windows_glow_10
+  - first:
+      213: 1740867331746750479
+    second: spr_menu_windows_glow_11
+  - first:
+      213: -1629125372849108881
+    second: spr_menu_windows_glow_12
+  - first:
+      213: -6727696916448083159
+    second: spr_menu_windows_glow_13
+  - first:
+      213: -6419640364550736983
+    second: spr_menu_windows_glow_14
+  - first:
+      213: 7972899597593287296
+    second: spr_menu_windows_glow_15
+  - first:
+      213: -561571174580825741
+    second: spr_menu_windows_glow_16
+  - first:
+      213: 16653080547263691
+    second: spr_menu_windows_glow_17
+  - first:
+      213: 3274505794398757591
+    second: spr_menu_windows_glow_18
+  - first:
+      213: 5530582097774329916
+    second: spr_menu_windows_glow_19
+  - first:
+      213: -1195435164196193805
+    second: spr_menu_windows_glow_20
+  - first:
+      213: -5632728008257029476
+    second: spr_menu_windows_glow_21
+  - first:
+      213: -3044332485444074145
+    second: spr_menu_windows_glow_22
+  - first:
+      213: 8253884093766191267
+    second: spr_menu_windows_glow_23
+  - first:
+      213: -4269229696659741990
+    second: spr_menu_windows_glow_24
+  - first:
+      213: -472326799347990551
+    second: spr_menu_windows_glow_25
+  - first:
+      213: -5495602865126825205
+    second: spr_menu_windows_glow_26
+  - first:
+      213: -8822800293820483051
+    second: spr_menu_windows_glow_27
+  - first:
+      213: 8097370500798614722
+    second: spr_menu_windows_glow_28
+  - first:
+      213: 813528425455492572
+    second: spr_menu_windows_glow_29
+  - first:
+      213: 8338257638919615331
+    second: spr_menu_windows_glow_30
+  - first:
+      213: 6171266796514820037
+    second: spr_menu_windows_glow_31
+  - first:
+      213: -1567335205413763746
+    second: spr_menu_windows_glow_32
+  - first:
+      213: -9029395778026828417
+    second: spr_menu_windows_glow_33
+  - first:
+      213: 1580708324678646666
+    second: spr_menu_windows_glow_34
+  - first:
+      213: -418520941336788236
+    second: spr_menu_windows_glow_35
+  - first:
+      213: -5489457772858742010
+    second: spr_menu_windows_glow_36
+  - first:
+      213: -860924058507289846
+    second: spr_menu_windows_glow_37
+  - first:
+      213: 5274243894494774152
+    second: spr_menu_windows_glow_38
+  - first:
+      213: 4962212015527499263
+    second: spr_menu_windows_glow_39
+  - first:
+      213: -5113762355574269595
+    second: spr_menu_windows_glow_40
+  - first:
+      213: -7623101346286702199
+    second: spr_menu_windows_glow_41
+  - first:
+      213: 5557469298241017656
+    second: spr_menu_windows_glow_42
+  - first:
+      213: 8466011656609569408
+    second: spr_menu_windows_glow_43
+  - first:
+      213: 6540818374117144059
+    second: spr_menu_windows_glow_44
+  - first:
+      213: 2802697463513230287
+    second: spr_menu_windows_glow_45
+  - first:
+      213: 5098985591909168116
+    second: spr_menu_windows_glow_46
+  - first:
+      213: -6754733523727909571
+    second: spr_menu_windows_glow_47
+  - first:
+      213: -6224983080951523967
+    second: spr_menu_windows_glow_48
+  - first:
+      213: -7232851568352237580
+    second: spr_menu_windows_glow_49
+  - first:
+      213: -5130240884551572418
+    second: spr_menu_windows_glow_50
+  - first:
+      213: 2266100412605423776
+    second: spr_menu_windows_glow_51
+  - first:
+      213: 6145445648409649846
+    second: spr_menu_windows_glow_52
+  - first:
+      213: 3167730535349906747
+    second: spr_menu_windows_glow_53
+  - first:
+      213: -6159713859570641786
+    second: spr_menu_windows_glow_54
+  - first:
+      213: 5474428457084759554
+    second: spr_menu_windows_glow_55
+  - first:
+      213: -6603841509302719284
+    second: spr_menu_windows_glow_56
+  - first:
+      213: 8771030037639860961
+    second: spr_menu_windows_glow_57
+  - first:
+      213: 1773023453725447952
+    second: spr_menu_windows_glow_58
+  - first:
+      213: -5114795046657169127
+    second: spr_menu_windows_glow_59
+  - first:
+      213: 8789364095641680253
+    second: spr_menu_windows_glow_60
+  - first:
+      213: -2654898408991779232
+    second: spr_menu_windows_glow_61
+  - first:
+      213: -2802144493533817807
+    second: spr_menu_windows_glow_62
+  - first:
+      213: 2062414371934576982
+    second: spr_menu_windows_glow_63
+  - first:
+      213: -8185643042997183683
+    second: spr_menu_windows_glow_64
+  - first:
+      213: 365718259230405550
+    second: spr_menu_windows_glow_65
+  - first:
+      213: 5896360028350981834
+    second: spr_menu_windows_glow_66
+  - first:
+      213: 9155621372024687919
+    second: spr_menu_windows_glow_67
+  - first:
+      213: -158406426788611504
+    second: spr_menu_windows_glow_68
+  - first:
+      213: -8908630528687383953
+    second: spr_menu_windows_glow_69
+  - first:
+      213: 9150315159514608592
+    second: spr_menu_windows_glow_70
+  - first:
+      213: 3029080398687485756
+    second: spr_menu_windows_glow_71
+  - first:
+      213: 8051770147780888073
+    second: spr_menu_windows_glow_72
+  - first:
+      213: -9112544805188606111
+    second: spr_menu_windows_glow_73
+  - first:
+      213: 7167591570906943996
+    second: spr_menu_windows_glow_74
+  - first:
+      213: 3705300082013365590
+    second: spr_menu_windows_glow_75
+  - first:
+      213: -1411634026447327249
+    second: spr_menu_windows_glow_76
+  - first:
+      213: -2081641788365523218
+    second: spr_menu_windows_glow_77
+  - first:
+      213: -7483994037013990885
+    second: spr_menu_windows_glow_78
+  - first:
+      213: -6743893836508088395
+    second: spr_menu_windows_glow_79
+  - first:
+      213: -7067125674184849169
+    second: spr_menu_windows_glow_80
+  - first:
+      213: -2579677056658438570
+    second: spr_menu_windows_glow_81
+  - first:
+      213: 4664133130961349010
+    second: spr_menu_windows_glow_82
+  - first:
+      213: 2836041324301043964
+    second: spr_menu_windows_glow_83
+  - first:
+      213: -4486435458357209986
+    second: spr_menu_windows_glow_84
+  - first:
+      213: 2599258003512496266
+    second: spr_menu_windows_glow_85
+  - first:
+      213: -8486227263836913393
+    second: spr_menu_windows_glow_86
+  - first:
+      213: 4884976199058570065
+    second: spr_menu_windows_glow_87
+  - first:
+      213: -288808911828799819
+    second: spr_menu_windows_glow_88
+  - first:
+      213: 5578261133347300599
+    second: spr_menu_windows_glow_89
+  - first:
+      213: -7818288881748385783
+    second: spr_menu_windows_glow_90
+  - first:
+      213: 1979389538801923522
+    second: spr_menu_windows_glow_91
+  - first:
+      213: -8571354969248680654
+    second: spr_menu_windows_glow_92
+  - first:
+      213: -1256939446848999128
+    second: spr_menu_windows_glow_93
+  - first:
+      213: -2175545357252935961
+    second: spr_menu_windows_glow_94
+  - first:
+      213: -4129134876020713652
+    second: spr_menu_windows_glow_95
+  - first:
+      213: 7401531488043158551
+    second: spr_menu_windows_glow_96
+  - first:
+      213: -7749254327177237976
+    second: spr_menu_windows_glow_97
+  - first:
+      213: 2382791145348692760
+    second: spr_menu_windows_glow_98
+  - first:
+      213: 9145002884340874402
+    second: spr_menu_windows_glow_99
+  - first:
+      213: 8029884058918009404
+    second: spr_menu_windows_glow_100
+  - first:
+      213: -7456389905029941844
+    second: spr_menu_windows_glow_101
+  - first:
+      213: 7504559706348165919
+    second: spr_menu_windows_glow_102
+  - first:
+      213: 1010488944324089207
+    second: spr_menu_windows_glow_103
+  - first:
+      213: -2547357900418666576
+    second: spr_menu_windows_glow_104
+  - first:
+      213: 6587120032657934912
+    second: spr_menu_windows_glow_105
+  - first:
+      213: 2756562779206878189
+    second: spr_menu_windows_glow_106
+  - first:
+      213: 434203082771959412
+    second: spr_menu_windows_glow_107
+  - first:
+      213: -7535701598751139160
+    second: spr_menu_windows_glow_108
+  - first:
+      213: 7601862866172916692
+    second: spr_menu_windows_glow_109
+  - first:
+      213: 4768757666700949571
+    second: spr_menu_windows_glow_110
+  - first:
+      213: -1637043138660145113
+    second: spr_menu_windows_glow_111
+  - first:
+      213: 8957638923956490137
+    second: spr_menu_windows_glow_112
+  - first:
+      213: 5883258599480327332
+    second: spr_menu_windows_glow_113
+  - first:
+      213: -7787790669316424705
+    second: spr_menu_windows_glow_114
+  - first:
+      213: 1946534379507574541
+    second: spr_menu_windows_glow_115
+  - first:
+      213: 7233762210342749193
+    second: spr_menu_windows_glow_116
+  - first:
+      213: -3252447630558166776
+    second: spr_menu_windows_glow_117
+  - first:
+      213: 5755570431427450479
+    second: spr_menu_windows_glow_118
+  - first:
+      213: -1105908777039105558
+    second: spr_menu_windows_glow_119
+  - first:
+      213: 782128725912396333
+    second: spr_menu_windows_glow_120
+  - first:
+      213: -3445947653454911703
+    second: spr_menu_windows_glow_121
+  - first:
+      213: 2232485866784747578
+    second: spr_menu_windows_glow_122
+  - first:
+      213: -8549018899116767375
+    second: spr_menu_windows_glow_123
+  - first:
+      213: -1276791244597561320
+    second: spr_menu_windows_glow_124
+  - first:
+      213: -5334035393212375089
+    second: spr_menu_windows_glow_125
+  - first:
+      213: -3008292522077069405
+    second: spr_menu_windows_glow_126
+  - first:
+      213: -591122952362263417
+    second: spr_menu_windows_glow_127
+  - first:
+      213: 9209178609911813653
+    second: spr_menu_windows_glow_128
+  - first:
+      213: -8016269057194849896
+    second: spr_menu_windows_glow_129
+  - first:
+      213: 8526640034099104672
+    second: spr_menu_windows_glow_130
+  - first:
+      213: 4300948417406292967
+    second: spr_menu_windows_glow_131
+  - first:
+      213: -1250733065486782985
+    second: spr_menu_windows_glow_132
+  - first:
+      213: -5183555085692033620
+    second: spr_menu_windows_glow_133
+  - first:
+      213: 2732415632915459030
+    second: spr_menu_windows_glow_134
+  - first:
+      213: 3659452821688375572
+    second: spr_menu_windows_glow_135
+  - first:
+      213: -8943222950082491427
+    second: spr_menu_windows_glow_136
+  - first:
+      213: 8666819318682252391
+    second: spr_menu_windows_glow_137
+  - first:
+      213: -2604799658166535018
+    second: spr_menu_windows_glow_138
+  - first:
+      213: -8674709292302157109
+    second: spr_menu_windows_glow_139
+  - first:
+      213: 3001403709831928203
+    second: spr_menu_windows_glow_140
+  - first:
+      213: -7659882919009496496
+    second: spr_menu_windows_glow_141
+  - first:
+      213: -7283797924234234992
+    second: spr_menu_windows_glow_142
+  - first:
+      213: -6549339671084138957
+    second: spr_menu_windows_glow_143
+  - first:
+      213: 2776652621143754054
+    second: spr_menu_windows_glow_144
+  - first:
+      213: -2846409665111057641
+    second: spr_menu_windows_glow_145
+  - first:
+      213: 5736803332787900117
+    second: spr_menu_windows_glow_146
+  - first:
+      213: -7789258874109112145
+    second: spr_menu_windows_glow_147
+  - first:
+      213: 5146273223152331745
+    second: spr_menu_windows_glow_148
+  - first:
+      213: -9051008508937815684
+    second: spr_menu_windows_glow_149
+  - first:
+      213: 5158255129719259668
+    second: spr_menu_windows_glow_150
+  - first:
+      213: 6743679189932347095
+    second: spr_menu_windows_glow_151
+  - first:
+      213: -3815622406994989477
+    second: spr_menu_windows_glow_152
+  - first:
+      213: 149358539136407271
+    second: spr_menu_windows_glow_153
+  - first:
+      213: 4696383662426423836
+    second: spr_menu_windows_glow_154
+  - first:
+      213: 3801531326459063485
+    second: spr_menu_windows_glow_155
+  - first:
+      213: -6570126358286982539
+    second: spr_menu_windows_glow_156
+  - first:
+      213: -851144167348558829
+    second: spr_menu_windows_glow_157
+  - first:
+      213: -5691086980647911974
+    second: spr_menu_windows_glow_158
+  - first:
+      213: -5613211004443234300
+    second: spr_menu_windows_glow_159
+  - first:
+      213: -3960999356842953315
+    second: spr_menu_windows_glow_160
+  - first:
+      213: -8644699875699005380
+    second: spr_menu_windows_glow_161
+  - first:
+      213: 2929683431239276389
+    second: spr_menu_windows_glow_162
+  - first:
+      213: 7600667907723660134
+    second: spr_menu_windows_glow_163
+  - first:
+      213: 5377634091651614060
+    second: spr_menu_windows_glow_164
+  - first:
+      213: -6848803616775672855
+    second: spr_menu_windows_glow_165
+  - first:
+      213: 9118159123044664998
+    second: spr_menu_windows_glow_166
+  - first:
+      213: 7578744566462321142
+    second: spr_menu_windows_glow_167
+  - first:
+      213: 1997287360973010671
+    second: spr_menu_windows_glow_168
+  - first:
+      213: -3480612429165330770
+    second: spr_menu_windows_glow_169
+  - first:
+      213: -6777545590736274496
+    second: spr_menu_windows_glow_170
+  - first:
+      213: -4759217658307735739
+    second: spr_menu_windows_glow_171
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0, y: 1}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 487
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4aedaa19f87bd200800000000000000
+      internalID: 205891219265284683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 463
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56df8054ac19f1b50800000000000000
+      internalID: 6566127079657110885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_2
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 391
+        width: 56
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394401d3dc36581d0800000000000000
+      internalID: -3349161014736173933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_3
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 460
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393672e86c6724620800000000000000
+      internalID: 2756896517064713107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 479
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9982ddeed7d5210800000000000000
+      internalID: 1323352330382907838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_5
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 471
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3339fef92f9321850800000000000000
+      internalID: 6346198539146597171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_6
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 471
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccb523b2525d7bc0800000000000000
+      internalID: -3783777596774957884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_7
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 471
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08182119c8c91b9f0800000000000000
+      internalID: -454409959844445824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_8
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 467
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8eac1d4040ec8f0800000000000000
+      internalID: -518472488354912036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_9
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 451
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6a2edbb13acc080800000000000000
+      internalID: -9165771802060609872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_10
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 463
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64566856a44ce39e0800000000000000
+      internalID: -1639657390506351290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_11
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 450
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00e8dd5d9dc82810800000000000000
+      internalID: 1740867331746750479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_12
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 451
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68c0c8da1f2469e0800000000000000
+      internalID: -1629125372849108881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_13
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 454
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9230f92ac4b62a2a0800000000000000
+      internalID: -6727696916448083159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_14
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 451
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3b135e91bd8e6a0800000000000000
+      internalID: -6419640364550736983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_15
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 447
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a176811fd65ae60800000000000000
+      internalID: 7972899597593287296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_16
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 447
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371d207fdf5e438f0800000000000000
+      internalID: -561571174580825741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_17
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 447
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc48f6673e92b3000800000000000000
+      internalID: 16653080547263691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_18
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 447
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2a812cba1617d20800000000000000
+      internalID: 3274505794398757591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_19
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 439
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3049fa9d1390cc40800000000000000
+      internalID: 5530582097774329916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_20
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 439
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f933164d06f86fe0800000000000000
+      internalID: -1195435164196193805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_21
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 419
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a327f48b784d1b0800000000000000
+      internalID: -5632728008257029476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_22
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 427
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f558ceaebbb50c5d0800000000000000
+      internalID: -3044332485444074145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_23
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 427
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a84e223adfab8270800000000000000
+      internalID: 8253884093766191267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_24
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 431
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad22c02d536a0c4c0800000000000000
+      internalID: -4269229696659741990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_25
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 424
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef37fa4745f179f0800000000000000
+      internalID: -472326799347990551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_26
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 423
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b032f75af42bbb3b0800000000000000
+      internalID: -5495602865126825205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_27
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 424
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a3e92c0ed1f8580800000000000000
+      internalID: -8822800293820483051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 427
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc04da9193af5070800000000000000
+      internalID: 8097370500798614722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_29
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 390
+        width: 24
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd15fdeacb3a4b00800000000000000
+      internalID: 813528425455492572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_30
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 423
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363bd75052177b370800000000000000
+      internalID: 8338257638919615331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_31
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 423
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfbd64647eb4a550800000000000000
+      internalID: 6171266796514820037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_32
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 419
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55495d4fe4bf3ae0800000000000000
+      internalID: -1567335205413763746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_33
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 419
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d8c42316421b280800000000000000
+      internalID: -9029395778026828417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_34
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 423
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b39f9a8ddcfe510800000000000000
+      internalID: 1580708324678646666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_35
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 407
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f20f88db6d113af0800000000000000
+      internalID: -418520941336788236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_36
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 407
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b6f3f6d3781d3b0800000000000000
+      internalID: -5489457772858742010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_37
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 415
+        width: 22
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bd51251226d04f0800000000000000
+      internalID: -860924058507289846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_38
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 411
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883422eb0e0e13940800000000000000
+      internalID: 5274243894494774152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_39
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 415
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff511b589815dd440800000000000000
+      internalID: 4962212015527499263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_40
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 402
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5691b324b344809b0800000000000000
+      internalID: -5113762355574269595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_41
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 404
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98177c7e6bd453690800000000000000
+      internalID: -7623101346286702199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_42
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 395
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8379bcbc1e8102d40800000000000000
+      internalID: 5557469298241017656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_43
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 395
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a97803fb05d7570800000000000000
+      internalID: 8466011656609569408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_44
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 395
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5b99118a7a5ca50800000000000000
+      internalID: 6540818374117144059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_45
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 395
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb28956e7e25e620800000000000000
+      internalID: 2802697463513230287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_46
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 390
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3b498516c33c640800000000000000
+      internalID: 5098985591909168116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_47
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 403
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d76c5f5ad5242a0800000000000000
+      internalID: -6754733523727909571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_48
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 403
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18551178eda6c99a0800000000000000
+      internalID: -6224983080951523967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_49
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 401
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7ec33e1dfbf9b90800000000000000
+      internalID: -7232851568352237580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_50
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 403
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e342e10c819bdc8b0800000000000000
+      internalID: -5130240884551572418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_51
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 403
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a066b6a15ec27f10800000000000000
+      internalID: 2266100412605423776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_52
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 391
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b26debd142094550800000000000000
+      internalID: 6145445648409649846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_53
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 391
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d60b7732a06fb20800000000000000
+      internalID: 3167730535349906747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_54
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 391
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684dd3a51ec448aa0800000000000000
+      internalID: -6159713859570641786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_55
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 391
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ea3dc4da319fb40800000000000000
+      internalID: 5474428457084759554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_56
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 403
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc280dc2217a54a0800000000000000
+      internalID: -6603841509302719284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_57
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 391
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e21ecb2955f8b970800000000000000
+      internalID: 8771030037639860961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_58
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 391
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017ddb1ff6b0b9810800000000000000
+      internalID: 1773023453725447952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_59
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 391
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919621121099409b0800000000000000
+      internalID: -5114795046657169127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_60
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 387
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d797b42b3181af970800000000000000
+      internalID: 8789364095641680253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_61
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 387
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0669b4996f7e72bd0800000000000000
+      internalID: -2654898408991779232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_62
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 379
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1349995fd68cc19d0800000000000000
+      internalID: -2802144493533817807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 375
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65122d2b1fa2f9c10800000000000000
+      internalID: 2062414371934576982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_64
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 375
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b51049501c66e80800000000000000
+      internalID: -8185643042997183683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_65
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 371
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea37d41b1da431500800000000000000
+      internalID: 365718259230405550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_66
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 371
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac62cad943414d150800000000000000
+      internalID: 5896360028350981834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_67
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 372
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d8189112d4f0f70800000000000000
+      internalID: 9155621372024687919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_68
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 379
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a3021b13a3dcdf0800000000000000
+      internalID: -158406426788611504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_69
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 371
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a536eebbf2e5480800000000000000
+      internalID: -8908630528687383953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_70
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 383
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d37db938237cfe70800000000000000
+      internalID: 9150315159514608592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_71
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 279
+        width: 44
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fbdd7e294790a20800000000000000
+      internalID: 3029080398687485756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_72
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 371
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906039f0a42adbf60800000000000000
+      internalID: 8051770147780888073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_73
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 367
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167e6eea7ccb98180800000000000000
+      internalID: -9112544805188606111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_74
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 367
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf11ef6ee86687360800000000000000
+      internalID: 7167591570906943996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_75
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 367
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655e1a60bcedb6330800000000000000
+      internalID: 3705300082013365590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_76
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 368
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefa0c4055ed86ce0800000000000000
+      internalID: -1411634026447327249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_77
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 375
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee63dde82d58c13e0800000000000000
+      internalID: -2081641788365523218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_78
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 375
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12b3a24313832890800000000000000
+      internalID: -7483994037013990885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_79
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 375
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b73dff4940e862a0800000000000000
+      internalID: -6743893836508088395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_80
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 375
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe84b2f74a68ced90800000000000000
+      internalID: -7067125674184849169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_81
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 355
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65606aa7265233cd0800000000000000
+      internalID: -2579677056658438570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_82
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 355
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299e418fe545ab040800000000000000
+      internalID: 4664133130961349010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_83
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 355
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8ca47fe84ab5720800000000000000
+      internalID: 2836041324301043964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_84
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 359
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74d6e488bafcb1c0800000000000000
+      internalID: -4486435458357209986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_85
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 359
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8014faf16b621420800000000000000
+      internalID: 2599258003512496266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_86
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 356
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0104c7f34dda3a80800000000000000
+      internalID: -8486227263836913393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_87
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 366
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bbf19a8fbeac340800000000000000
+      internalID: 4884976199058570065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_88
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 359
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be2a7a23d1fdfbf0800000000000000
+      internalID: -288808911828799819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_89
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 354
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4a88522f6f96d40800000000000000
+      internalID: 5578261133347300599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_90
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 353
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90060046fabdf7390800000000000000
+      internalID: -7818288881748385783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_91
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 347
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5b96c5c44387b10800000000000000
+      internalID: 1979389538801923522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_92
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 350
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2353726811e6c0980800000000000000
+      internalID: -8571354969248680654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_93
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 349
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821b36e8b347e8ee0800000000000000
+      internalID: -1256939446848999128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_94
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 359
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee303c2609eec1e0800000000000000
+      internalID: -2175545357252935961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_95
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 356
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47db1515bd52b6c0800000000000000
+      internalID: -4129134876020713652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_96
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 332
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c4ea26ca587b660800000000000000
+      internalID: 7401531488043158551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_97
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a217a2f3e157490800000000000000
+      internalID: -7749254327177237976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_98
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 330
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b74701cef511120800000000000000
+      internalID: 2382791145348692760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_99
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 339
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac7f07cba399ee70800000000000000
+      internalID: 9145002884340874402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_100
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 338
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a3167e101ef6f60800000000000000
+      internalID: 8029884058918009404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_101
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 339
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5b1e313e4958890800000000000000
+      internalID: -7456389905029941844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_102
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 336
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b9794ca4d852860800000000000000
+      internalID: 7504559706348165919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_103
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 339
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77595ef475af50e00800000000000000
+      internalID: 1010488944324089207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_104
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 336
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfa2cd6c77f5acd0800000000000000
+      internalID: -2547357900418666576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_105
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 339
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a8f6705c62a6b50800000000000000
+      internalID: 6587120032657934912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_106
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 336
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de380b72e37414620800000000000000
+      internalID: 2756562779206878189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_107
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 336
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e800d3769960600800000000000000
+      internalID: 434203082771959412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_108
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 330
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa5811625fcb6790800000000000000
+      internalID: -7535701598751139160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_109
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 336
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d33879100e3f7960800000000000000
+      internalID: 7601862866172916692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_110
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 330
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34871a7f4d70e2240800000000000000
+      internalID: 4768757666700949571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_111
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 343
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728eb2650fd0849e0800000000000000
+      internalID: -1637043138660145113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_112
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 343
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f83a8442def4c70800000000000000
+      internalID: 8957638923956490137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_113
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 343
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac79cf768885a150800000000000000
+      internalID: 5883258599480327332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_114
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 343
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbfa42d5a53ce390800000000000000
+      internalID: -7787790669316424705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_115
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 339
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0762a974ba730b10800000000000000
+      internalID: 1946534379507574541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_116
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 339
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904cf19776c736460800000000000000
+      internalID: 7233762210342749193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_117
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 339
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801050abc1cfcd2d0800000000000000
+      internalID: -3252447630558166776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_118
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 339
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6699f420d4efdf40800000000000000
+      internalID: 5755570431427450479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_119
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 321
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1f89e93d507a0f0800000000000000
+      internalID: -1105908777039105558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_120
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 339
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2223acaeedaada00800000000000000
+      internalID: 782128725912396333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_121
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 302
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927aa39ddd88d20d0800000000000000
+      internalID: -3445947653454911703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_122
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 326
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30f8cf41126bfe10800000000000000
+      internalID: 2232485866784747578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_123
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 326
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1774b0c1b98cb5980800000000000000
+      internalID: -8549018899116767375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_124
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 318
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818fe65b02de74ee0800000000000000
+      internalID: -1276791244597561320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_125
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 315
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf17302213b9f5b0800000000000000
+      internalID: -5334035393212375089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_126
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 315
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afd129c3e56046d0800000000000000
+      internalID: -3008292522077069405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_127
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 315
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cfdd58ec8ebc7f0800000000000000
+      internalID: -591122952362263417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_128
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 318
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5165be447239dcf70800000000000000
+      internalID: 9209178609911813653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_129
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 318
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89902f5b3cd70c090800000000000000
+      internalID: -8016269057194849896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_130
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 323
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab0a185fe5b45670800000000000000
+      internalID: 8526640034099104672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_131
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 312
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3d7c85cc900bb30800000000000000
+      internalID: 4300948417406292967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_132
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 323
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd23d257e084aee0800000000000000
+      internalID: -1250733065486782985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_133
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 318
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca528abfc105018b0800000000000000
+      internalID: -5183555085692033620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_134
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 298
+        width: 55
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db66aa8a8d7be520800000000000000
+      internalID: 2732415632915459030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_135
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 323
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4195905e3fcf8c230800000000000000
+      internalID: 3659452821688375572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_136
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb46313c1a43e380800000000000000
+      internalID: -8943222950082491427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_137
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 319
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7647c86604ab64870800000000000000
+      internalID: 8666819318682252391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_138
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 323
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cbceff284e9dbd0800000000000000
+      internalID: -2604799658166535018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_139
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 320
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcabc86fbdd3d9780800000000000000
+      internalID: -8674709292302157109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_140
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 311
+        width: 26
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b895210a5c027a920800000000000000
+      internalID: 3001403709831928203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_141
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 310
+        width: 42
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0525b57a111a2b590800000000000000
+      internalID: -7659882919009496496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_142
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 309
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0937a4e0160caea90800000000000000
+      internalID: -7283797924234234992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_143
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 298
+        width: 46
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ef7afd4421c15a0800000000000000
+      internalID: -6549339671084138957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_144
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 298
+        width: 45
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6454eebf8d6a88620800000000000000
+      internalID: 2776652621143754054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_145
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 298
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b11d19d758f78d0800000000000000
+      internalID: -2846409665111057641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_146
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 310
+        width: 26
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de891d7c383d9f40800000000000000
+      internalID: 5736803332787900117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_147
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 311
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0da21c25ef6e390800000000000000
+      internalID: -7789258874109112145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_148
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 310
+        width: 31
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb6917fa3c3b6740800000000000000
+      internalID: 5146273223152331745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_149
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 309
+        width: 47
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7939b527bb546280800000000000000
+      internalID: -9051008508937815684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_150
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 309
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412c0cbf5bdc59740800000000000000
+      internalID: 5158255129719259668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_151
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de8c136e7c569d50800000000000000
+      internalID: 6743679189932347095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_152
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5eea0a03af2c0bc0800000000000000
+      internalID: -3815622406994989477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_153
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 298
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6956dccc0a21200800000000000000
+      internalID: 149358539136407271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_154
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 298
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1200e7fe08ec2140800000000000000
+      internalID: 4696383662426423836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_155
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 287
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcac1c9990c1c430800000000000000
+      internalID: 3801531326459063485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_156
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 298
+        width: 38
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572afdc13e832d4a0800000000000000
+      internalID: -6570126358286982539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_157
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 298
+        width: 47
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3142b8ca3e02034f0800000000000000
+      internalID: -851144167348558829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_158
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 298
+        width: 27
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add71a43b823501b0800000000000000
+      internalID: -5691086980647911974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_159
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 299
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400f8ded45ed912b0800000000000000
+      internalID: -5613211004443234300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_160
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 299
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9533db3214b709c0800000000000000
+      internalID: -3960999356842953315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_161
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 299
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38e81fb34bd70880800000000000000
+      internalID: -8644699875699005380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_162
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 298
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5675d5ffe8358a820800000000000000
+      internalID: 2929683431239276389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_163
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 298
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b8497213ffa7960800000000000000
+      internalID: 7600667907723660134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_164
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 298
+        width: 31
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65cce4e6b131aa40800000000000000
+      internalID: 5377634091651614060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_165
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 287
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebeca5a56924f0a0800000000000000
+      internalID: -6848803616775672855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_166
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 298
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6809e89653a8e70800000000000000
+      internalID: 9118159123044664998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_167
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 298
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1986f770c1d2960800000000000000
+      internalID: 7578744566462321142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_168
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 298
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe67c21d54ac7bb10800000000000000
+      internalID: 1997287360973010671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_169
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 288
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae7acecf6162bfc0800000000000000
+      internalID: -3480612429165330770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_170
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 304
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb3627b13251f1a0800000000000000
+      internalID: -6777545590736274496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_menu_windows_glow_171
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 299
+        width: 21
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f0dc351ccd3fdb0800000000000000
+      internalID: -4759217658307735739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spr_menu_windows_glow_0: 205891219265284683
+      spr_menu_windows_glow_1: 6566127079657110885
+      spr_menu_windows_glow_10: -1639657390506351290
+      spr_menu_windows_glow_100: 8029884058918009404
+      spr_menu_windows_glow_101: -7456389905029941844
+      spr_menu_windows_glow_102: 7504559706348165919
+      spr_menu_windows_glow_103: 1010488944324089207
+      spr_menu_windows_glow_104: -2547357900418666576
+      spr_menu_windows_glow_105: 6587120032657934912
+      spr_menu_windows_glow_106: 2756562779206878189
+      spr_menu_windows_glow_107: 434203082771959412
+      spr_menu_windows_glow_108: -7535701598751139160
+      spr_menu_windows_glow_109: 7601862866172916692
+      spr_menu_windows_glow_11: 1740867331746750479
+      spr_menu_windows_glow_110: 4768757666700949571
+      spr_menu_windows_glow_111: -1637043138660145113
+      spr_menu_windows_glow_112: 8957638923956490137
+      spr_menu_windows_glow_113: 5883258599480327332
+      spr_menu_windows_glow_114: -7787790669316424705
+      spr_menu_windows_glow_115: 1946534379507574541
+      spr_menu_windows_glow_116: 7233762210342749193
+      spr_menu_windows_glow_117: -3252447630558166776
+      spr_menu_windows_glow_118: 5755570431427450479
+      spr_menu_windows_glow_119: -1105908777039105558
+      spr_menu_windows_glow_12: -1629125372849108881
+      spr_menu_windows_glow_120: 782128725912396333
+      spr_menu_windows_glow_121: -3445947653454911703
+      spr_menu_windows_glow_122: 2232485866784747578
+      spr_menu_windows_glow_123: -8549018899116767375
+      spr_menu_windows_glow_124: -1276791244597561320
+      spr_menu_windows_glow_125: -5334035393212375089
+      spr_menu_windows_glow_126: -3008292522077069405
+      spr_menu_windows_glow_127: -591122952362263417
+      spr_menu_windows_glow_128: 9209178609911813653
+      spr_menu_windows_glow_129: -8016269057194849896
+      spr_menu_windows_glow_13: -6727696916448083159
+      spr_menu_windows_glow_130: 8526640034099104672
+      spr_menu_windows_glow_131: 4300948417406292967
+      spr_menu_windows_glow_132: -1250733065486782985
+      spr_menu_windows_glow_133: -5183555085692033620
+      spr_menu_windows_glow_134: 2732415632915459030
+      spr_menu_windows_glow_135: 3659452821688375572
+      spr_menu_windows_glow_136: -8943222950082491427
+      spr_menu_windows_glow_137: 8666819318682252391
+      spr_menu_windows_glow_138: -2604799658166535018
+      spr_menu_windows_glow_139: -8674709292302157109
+      spr_menu_windows_glow_14: -6419640364550736983
+      spr_menu_windows_glow_140: 3001403709831928203
+      spr_menu_windows_glow_141: -7659882919009496496
+      spr_menu_windows_glow_142: -7283797924234234992
+      spr_menu_windows_glow_143: -6549339671084138957
+      spr_menu_windows_glow_144: 2776652621143754054
+      spr_menu_windows_glow_145: -2846409665111057641
+      spr_menu_windows_glow_146: 5736803332787900117
+      spr_menu_windows_glow_147: -7789258874109112145
+      spr_menu_windows_glow_148: 5146273223152331745
+      spr_menu_windows_glow_149: -9051008508937815684
+      spr_menu_windows_glow_15: 7972899597593287296
+      spr_menu_windows_glow_150: 5158255129719259668
+      spr_menu_windows_glow_151: 6743679189932347095
+      spr_menu_windows_glow_152: -3815622406994989477
+      spr_menu_windows_glow_153: 149358539136407271
+      spr_menu_windows_glow_154: 4696383662426423836
+      spr_menu_windows_glow_155: 3801531326459063485
+      spr_menu_windows_glow_156: -6570126358286982539
+      spr_menu_windows_glow_157: -851144167348558829
+      spr_menu_windows_glow_158: -5691086980647911974
+      spr_menu_windows_glow_159: -5613211004443234300
+      spr_menu_windows_glow_16: -561571174580825741
+      spr_menu_windows_glow_160: -3960999356842953315
+      spr_menu_windows_glow_161: -8644699875699005380
+      spr_menu_windows_glow_162: 2929683431239276389
+      spr_menu_windows_glow_163: 7600667907723660134
+      spr_menu_windows_glow_164: 5377634091651614060
+      spr_menu_windows_glow_165: -6848803616775672855
+      spr_menu_windows_glow_166: 9118159123044664998
+      spr_menu_windows_glow_167: 7578744566462321142
+      spr_menu_windows_glow_168: 1997287360973010671
+      spr_menu_windows_glow_169: -3480612429165330770
+      spr_menu_windows_glow_17: 16653080547263691
+      spr_menu_windows_glow_170: -6777545590736274496
+      spr_menu_windows_glow_171: -4759217658307735739
+      spr_menu_windows_glow_18: 3274505794398757591
+      spr_menu_windows_glow_19: 5530582097774329916
+      spr_menu_windows_glow_2: -3349161014736173933
+      spr_menu_windows_glow_20: -1195435164196193805
+      spr_menu_windows_glow_21: -5632728008257029476
+      spr_menu_windows_glow_22: -3044332485444074145
+      spr_menu_windows_glow_23: 8253884093766191267
+      spr_menu_windows_glow_24: -4269229696659741990
+      spr_menu_windows_glow_25: -472326799347990551
+      spr_menu_windows_glow_26: -5495602865126825205
+      spr_menu_windows_glow_27: -8822800293820483051
+      spr_menu_windows_glow_28: 8097370500798614722
+      spr_menu_windows_glow_29: 813528425455492572
+      spr_menu_windows_glow_3: 2756896517064713107
+      spr_menu_windows_glow_30: 8338257638919615331
+      spr_menu_windows_glow_31: 6171266796514820037
+      spr_menu_windows_glow_32: -1567335205413763746
+      spr_menu_windows_glow_33: -9029395778026828417
+      spr_menu_windows_glow_34: 1580708324678646666
+      spr_menu_windows_glow_35: -418520941336788236
+      spr_menu_windows_glow_36: -5489457772858742010
+      spr_menu_windows_glow_37: -860924058507289846
+      spr_menu_windows_glow_38: 5274243894494774152
+      spr_menu_windows_glow_39: 4962212015527499263
+      spr_menu_windows_glow_4: 1323352330382907838
+      spr_menu_windows_glow_40: -5113762355574269595
+      spr_menu_windows_glow_41: -7623101346286702199
+      spr_menu_windows_glow_42: 5557469298241017656
+      spr_menu_windows_glow_43: 8466011656609569408
+      spr_menu_windows_glow_44: 6540818374117144059
+      spr_menu_windows_glow_45: 2802697463513230287
+      spr_menu_windows_glow_46: 5098985591909168116
+      spr_menu_windows_glow_47: -6754733523727909571
+      spr_menu_windows_glow_48: -6224983080951523967
+      spr_menu_windows_glow_49: -7232851568352237580
+      spr_menu_windows_glow_5: 6346198539146597171
+      spr_menu_windows_glow_50: -5130240884551572418
+      spr_menu_windows_glow_51: 2266100412605423776
+      spr_menu_windows_glow_52: 6145445648409649846
+      spr_menu_windows_glow_53: 3167730535349906747
+      spr_menu_windows_glow_54: -6159713859570641786
+      spr_menu_windows_glow_55: 5474428457084759554
+      spr_menu_windows_glow_56: -6603841509302719284
+      spr_menu_windows_glow_57: 8771030037639860961
+      spr_menu_windows_glow_58: 1773023453725447952
+      spr_menu_windows_glow_59: -5114795046657169127
+      spr_menu_windows_glow_6: -3783777596774957884
+      spr_menu_windows_glow_60: 8789364095641680253
+      spr_menu_windows_glow_61: -2654898408991779232
+      spr_menu_windows_glow_62: -2802144493533817807
+      spr_menu_windows_glow_63: 2062414371934576982
+      spr_menu_windows_glow_64: -8185643042997183683
+      spr_menu_windows_glow_65: 365718259230405550
+      spr_menu_windows_glow_66: 5896360028350981834
+      spr_menu_windows_glow_67: 9155621372024687919
+      spr_menu_windows_glow_68: -158406426788611504
+      spr_menu_windows_glow_69: -8908630528687383953
+      spr_menu_windows_glow_7: -454409959844445824
+      spr_menu_windows_glow_70: 9150315159514608592
+      spr_menu_windows_glow_71: 3029080398687485756
+      spr_menu_windows_glow_72: 8051770147780888073
+      spr_menu_windows_glow_73: -9112544805188606111
+      spr_menu_windows_glow_74: 7167591570906943996
+      spr_menu_windows_glow_75: 3705300082013365590
+      spr_menu_windows_glow_76: -1411634026447327249
+      spr_menu_windows_glow_77: -2081641788365523218
+      spr_menu_windows_glow_78: -7483994037013990885
+      spr_menu_windows_glow_79: -6743893836508088395
+      spr_menu_windows_glow_8: -518472488354912036
+      spr_menu_windows_glow_80: -7067125674184849169
+      spr_menu_windows_glow_81: -2579677056658438570
+      spr_menu_windows_glow_82: 4664133130961349010
+      spr_menu_windows_glow_83: 2836041324301043964
+      spr_menu_windows_glow_84: -4486435458357209986
+      spr_menu_windows_glow_85: 2599258003512496266
+      spr_menu_windows_glow_86: -8486227263836913393
+      spr_menu_windows_glow_87: 4884976199058570065
+      spr_menu_windows_glow_88: -288808911828799819
+      spr_menu_windows_glow_89: 5578261133347300599
+      spr_menu_windows_glow_9: -9165771802060609872
+      spr_menu_windows_glow_90: -7818288881748385783
+      spr_menu_windows_glow_91: 1979389538801923522
+      spr_menu_windows_glow_92: -8571354969248680654
+      spr_menu_windows_glow_93: -1256939446848999128
+      spr_menu_windows_glow_94: -2175545357252935961
+      spr_menu_windows_glow_95: -4129134876020713652
+      spr_menu_windows_glow_96: 7401531488043158551
+      spr_menu_windows_glow_97: -7749254327177237976
+      spr_menu_windows_glow_98: 2382791145348692760
+      spr_menu_windows_glow_99: 9145002884340874402
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

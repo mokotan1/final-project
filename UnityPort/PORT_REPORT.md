@@ -86,3 +86,42 @@ Source of truth: GameMaker project at repo root (`objects/`, `scripts/`, `rooms/
 3. **EditMode** — `GameMakerUiLayoutTests`.
 4. **PlayMode** — existing GamePlay initialization tests.
 5. **Screenshots** — close Editor, then batch `-executeMethod CushionChallenge.Editor.PortPhase1Capture.BatchCapture` → `UnityPort/CaptureDevlog/phase1/` (or use menu item when Editor is open).
+
+## Phase 1b — Sprites + story AI ball color
+
+### Done
+
+- Extended **CushionChallenge → Import Referenced GMS Sprites** (`PortReferencedSpriteImport.cs`): scans GMS `scripts`/`objects`/`rooms` plus Unity `Assets/Scripts` for `spr_*` / `GameArt/` paths; copies source PNGs (single frame or `*_sheet.png` + `frames.json` grids); applies GMS `xorigin`/`yorigin` pivots, **Point** filtering, **Uncompressed** textures, multi-frame slicing for sheets such as `spr_assistant_dialogue`.
+- OnGUI HUD (`GameMakerGameplayHud`) draws GMS sprites via `GameMakerGuiSprites`: item icons (`spr_item_*`), story shop icons, dialogue portrait crop (`draw_sprite_part_ext` parity), match-over assistant thumbnail.
+- Story AI ball matches GMS `objects/obj_ball/Draw_0.gml`: sprite **`spr_ball_player`**, subimage **0**, tint **`make_color_rgb(100, 160, 255)`** (`GameMakerBallDrawStyle`), rolling surface shader **`sh_ball_scroll`** ported as `CushionChallenge/GameMakerBallScroll` + `GameMakerBallScrollDriver` (scroll uniforms from ball velocity). Endless mode still deactivates `AiBall` (no AI tint in endless).
+
+### GMS source — story AI ball
+
+| Property | GMS value |
+|----------|-----------|
+| Object | `obj_ball_ai` (uses `obj_ball` Draw) |
+| Sprite | `spr_ball_player`, frame 0 |
+| Tint | `make_color_rgb(100, 160, 255)` |
+| Shader | `sh_ball_scroll` (`u_scroll`, `u_uv_bounds` from `sprite_get_uvs`) |
+| File | `objects/obj_ball/Draw_0.gml` lines 5–7, 29–34 |
+
+### Left
+
+- Settings overlay sprites (`spr_menu_settings_on/off`) — still uGUI `SettingsPanel`.
+- Full `spr_inventory_slot` behind inventory buttons (GMS uses `ui_button_draw` only in Draw_64).
+- Menu/title spr_* not referenced from scanned scripts but used in scenes — import menu run still required after pull.
+- Ball contact shadow ellipses from `obj_ball` Draw (not yet ported).
+
+### What to test in the editor
+
+1. Run **Import Referenced GMS Sprites**, then **Story 50-round intro**: item icons in shop, bartender portrait in dialogue panel, blue AI ball vs white player ball.
+2. **Endless** — no AI ball; player/target/foul tints unchanged (white/red target as GMS).
+3. **EditMode** — `GameMakerBallDrawStyleTests`, `StoryVersusPortraitFrameTests`, `GameMakerUiLayoutTests`.
+4. **PlayMode** — `GamePlaySceneInitializationTests` (includes story AI tint + endless AI hidden).
+
+### Verification run (Phase 1b)
+
+- Unity MCP `recompile`: **succeeded** (scripts compile with open Editor).
+- Menu **Import Referenced GMS Sprites**: executed via MCP (items, assistant sheet, balls under `Resources/GameArt/`).
+- MCP eval: `GameMakerBallDrawStyle` tint **100,160,255** matches GMS.
+- `unity test` CLI: **blocked** (Editor already open on `UnityPort`, PID 38384) — run EditMode/PlayMode tests from Test Runner in the open Editor.

@@ -536,6 +536,13 @@ namespace CushionChallenge.UI
             GameMakerPixelTextGui.DrawSolidRect(170f, 84f, 1110f, 234f, new Color(13f / 255f, 37f / 255f, 32f / 255f, 0.96f));
             GameMakerPixelTextGui.DrawOutlineRect(170f, 84f, 1110f, 234f, new Color(205f / 255f, 165f / 255f, 80f / 255f));
             GameMakerPixelTextGui.DrawSolidRect(178f, 92f, 322f, 226f, new Color(33f / 255f, 66f / 255f, 53f / 255f));
+            var dialogueId = story.Dialogue.MainDialogueId;
+            if (string.IsNullOrEmpty(dialogueId))
+                dialogueId = story.Dialogue.ActiveReactionId;
+            var portraitFrame = StoryVersusPortraitFrame.Resolve(dialogueId);
+            var portrait = GameMakerGuiSprites.LoadFrame("GameArt/Opening/spr_assistant_dialogue", portraitFrame);
+            if (portrait != null)
+                GameMakerGuiSprites.DrawPartExt(portrait, new Rect(0f, 0f, 342f, 380f), 192f, 94f, 0.34f, 0.34f, Color.white);
             GameMakerPixelTextGui.DrawFit(346f, 99f, "바텐더", 200f, 1.6f, new Color(232f / 255f, 189f / 255f, 104f / 255f), true);
             GameMakerPixelTextGui.DrawFit(346f, 132f, line ?? "", 735f, 2f, new Color(239f / 255f, 225f / 255f, 193f / 255f));
         }
@@ -543,6 +550,9 @@ namespace CushionChallenge.UI
         void DrawStoryMatchOver(float guiW, StoryVersusSession story)
         {
             GameMakerPixelTextGui.DrawSolidRect(120f, 580f, 1160f, 710f, new Color(12f / 255f, 34f / 255f, 30f / 255f, 0.92f));
+            var assistant = GameMakerGuiSprites.LoadFrame("GameArt/Opening/spr_assistant_dialogue", 0);
+            if (assistant != null)
+                GameMakerGuiSprites.DrawExt(assistant, 1063f, 704f, 0.1f, 0.1f, Color.white);
             var scoreLine = "손님 " + story.PlayerScore + "  ·  바텐더 " + story.AiScore;
             GameMakerPixelTextGui.DrawMenuTextCentered(640f, 598f, scoreLine, 1, new Color(239f / 255f, 225f / 255f, 193f / 255f));
             story.Dialogue.TryGetDisplay(out _, out var line);
@@ -558,12 +568,7 @@ namespace CushionChallenge.UI
                 return;
             var cy = centerY > 0f ? centerY : slot.y + slot.height * 0.5f;
             var cx = slot.x + slot.width * 0.5f;
-            var w = sprite.rect.width * scale;
-            var h = sprite.rect.height * scale;
-            var prev = GUI.color;
-            GUI.color = new Color(1f, 1f, 1f, alpha);
-            GUI.DrawTexture(new Rect(cx - w * 0.5f, cy - h * 0.5f, w, h), sprite.texture);
-            GUI.color = prev;
+            GameMakerGuiSprites.DrawExt(sprite, cx, cy, scale, scale, new Color(1f, 1f, 1f, alpha));
         }
 
         static Sprite LoadItemSprite(GameItemKind item)
@@ -575,7 +580,7 @@ namespace CushionChallenge.UI
                 GameItemKind.RemoveFoul => "GameArt/Items/spr_item_remove",
                 _ => null
             };
-            return path == null ? null : Resources.Load<Sprite>(path);
+            return path == null ? null : GameMakerGuiSprites.LoadFrame(path, 0);
         }
     }
 }
