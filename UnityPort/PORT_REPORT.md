@@ -153,3 +153,25 @@ After commit `655ffef`, **Import Referenced GMS Sprites** reimported `Resources/
 - `unity command test run --filter MainMenuResourceTests`: **1/1** EditMode passed.
 - `unity command test run --filter MainMenuSceneButtonTests`: **4/4** PlayMode passed.
 - `GamePlaySceneInitializationTests`: **3/4** passed in combined poll (`GameArtUsesUnlitMaterialWithoutSceneLighting` failed on `PlayerBall` shader name before room init — unrelated to menu; re-run in isolation if investigating).
+
+## Phase 1d — GUI layout / sprite draw parity
+
+### Root cause
+
+OnGUI drawers scaled **1280×720 GMS GUI space** with independent `Screen.width/1280` and `Screen.height/720` factors (no letterboxing), so non-16:9 Game views stretched and clipped HUD/menu art. **`GameMakerGuiSprites.DrawPartExt`** treated `draw_sprite_part_ext` like `draw_sprite_ext` (full-sprite origin math); in GMS, part draws place the **part’s top-left** at `(x,y)`. **`draw_sprite_ext`** origin used the wrong pivot axis (`pivot.y` as normalized height), so top-left GMS sprites (menu backgrounds) did not anchor at `(0,0)`. Menu glow sheets (`spr_menu_stars_glow`, `spr_menu_windows_glow`) were **auto-sliced** into hundreds of tiny Unity sub-sprites; `LoadFrame(..., 0)` returned a 9×9 slice, so part rects sampled garbage UVs (red streaks, cropped mode-select BG).
+
+### Fix
+
+- Added **`GameMakerGuiMatrix`**: uniform scale `min(sw/1280, sh/720)`, centered offsets, shared by **`GameMakerMainMenu`**, **`GameMakerGameplayHud`**, and **`GameMakerUiLayout.GuiMouse`**.
+- Rewrote **`GameMakerGuiSprites`**: GMS origin from Unity pivot (`yOrigin = frameH - pivot.y`), correct **`DrawExt`** / **`DrawPartExt`**, **`DrawStretched`**, **`LoadPartCanvas`**, and absolute-texture part UVs when the loaded frame is a tiny slice on a full 1280×720 texture.
+- Corrected **`spr_menu_background`** import pivot to top-left (GMS `xorigin/yorigin` 0).
+- **EditMode tests**: `GameMakerGuiMatrixTests`, `GameMakerGuiSpriteDrawTests`.
+- **Capture**: menu item **CushionChallenge → Capture Phase1d Layout Screenshots** → `CaptureDevlog/phase1d/` (1280×720 and 1920×1080; camera pass — compare OnGUI in Play Game view when validating).
+
+### What to test
+
+1. **MainMenu title** @ 1024×510 and 1280×720 — full-bleed skyline, title at GMS position (not centered on black).
+2. **Mode select** — single continuous BG, assistant idle, foreground `draw_sprite_part` strip at `y=500`, buttons aligned to GMS rects.
+3. **Story intro HUD** — dialogue portrait visible in left panel; shop strip not clipped; no full-body sprite over power bar.
+4. **EditMode** — `GameMakerGuiMatrixTests`, `GameMakerGuiSpriteDrawTests`, `MainMenuResourceTests`.
+5. **PlayMode** — `MainMenuSceneButtonTests`, `GamePlaySceneInitializationTests`.

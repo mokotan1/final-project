@@ -46,21 +46,18 @@ namespace CushionChallenge.UI
         {
             if (_room == null || _ui == null)
                 return;
-            var scale = new Vector2(Screen.width / (float)GameConstants.TargetWidth,
-                Screen.height / (float)GameConstants.TargetHeight);
-            var matrix = GUI.matrix;
-            GUI.matrix = Matrix4x4.TRS(Vector3.zero, Quaternion.identity, new Vector3(scale.x, scale.y, 1f));
-            var guiW = GameConstants.TargetWidth;
-            var guiH = GameConstants.TargetHeight;
+            using (GameMakerGuiMatrix.Begin(out var guiViewport))
+            {
+                var guiW = guiViewport.width;
+                var guiH = guiViewport.height;
 
-            DrawFxLayer(guiW, guiH);
+                DrawFxLayer(guiW, guiH);
 
-            if (_room.Mode == GameModeKind.StoryFiftyRound)
-                DrawStoryHud(guiW, guiH, _room.StorySession);
-            else
-                DrawEndlessHud(guiW, _room.Mode, _room.EndlessRules);
-
-            GUI.matrix = matrix;
+                if (_room.Mode == GameModeKind.StoryFiftyRound)
+                    DrawStoryHud(guiW, guiH, _room.StorySession);
+                else
+                    DrawEndlessHud(guiW, _room.Mode, _room.EndlessRules);
+            }
         }
 
         void DrawFxLayer(float guiW, float guiH)

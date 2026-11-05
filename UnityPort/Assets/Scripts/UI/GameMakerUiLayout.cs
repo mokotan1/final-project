@@ -56,11 +56,8 @@ namespace CushionChallenge.UI
 
         public static Vector2 GuiMouse()
         {
-            var scale = new Vector2(
-                GameConstants.TargetWidth / (float)Screen.width,
-                GameConstants.TargetHeight / (float)Screen.height);
             var p = UnityEngine.InputSystem.Mouse.current?.position.ReadValue() ?? Vector2.zero;
-            return new Vector2(p.x * scale.x, (Screen.height - p.y) * scale.y);
+            return GameMakerGuiMatrix.ScreenToGui(p);
         }
 
         public static bool HitRect(Rect r, Vector2 guiMouse) =>

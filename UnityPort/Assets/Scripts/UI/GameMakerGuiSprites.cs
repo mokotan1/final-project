@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace CushionChallenge.UI
 {
-    /// <summary>GMS draw_sprite_ext / draw_sprite_part_ext at GUI coordinates (y-down).</summary>
+    /// <summary>GMS draw_sprite_ext / draw_sprite_part_ext / draw_sprite_stretched at GUI coordinates (y-down).</summary>
     public static class GameMakerGuiSprites
     {
         static readonly Dictionary<string, Sprite[]> Cache = new();
@@ -23,17 +23,95 @@ namespace CushionChallenge.UI
             return sprites[frameIndex];
         }
 
+        /// <summary>Frame used for draw_sprite_part_* (subimg 0 on the full canvas texture).</summary>
+        public static Sprite LoadPartCanvas(string resourcesPath)
+        {
+            if (!Cache.TryGetValue(resourcesPath, out var sprites))
+            {
+                sprites = Resources.LoadAll<Sprite>(resourcesPath);
+                System.Array.Sort(sprites, (a, b) => string.CompareOrdinal(a.name, b.name));
+                Cache[resourcesPath] = sprites;
+            }
+
+            if (sprites == null || sprites.Length == 0)
+                return null;
+            Sprite best = sprites[0];
+            var bestArea = best.rect.width * best.rect.height;
+            for (var i = 0; i < sprites.Length; i++)
+            {
+                var area = sprites[i].rect.width * sprites[i].rect.height;
+                if (area > bestArea)
+                {
+                    best = sprites[i];
+                    bestArea = area;
+                }
+            }
+
+            return best;
+        }
+
+        public static void GetGmsOrigin(Sprite sprite, out float xOrigin, out float yOrigin)
+        {
+            var frameW = sprite.rect.width;
+            var frameH = sprite.rect.height;
+            xOrigin = sprite.pivot.x;
+            yOrigin = frameH - sprite.pivot.y;
+        }
+
+        public static void ComputeDrawExtRect(Sprite sprite, float gmsX, float gmsY, float scaleX, float scaleY,
+            out float left, out float top, out float width, out float height)
+        {
+            width = sprite.rect.width * scaleX;
+            height = sprite.rect.height * scaleY;
+            GetGmsOrigin(sprite, out var ox, out var oy);
+            left = gmsX - ox * scaleX;
+            top = gmsY - oy * scaleY;
+        }
+
+        public static void ComputeDrawPartRect(Rect partPixels, float gmsX, float gmsY, float scaleX, float scaleY,
+            out float left, out float top, out float width, out float height)
+        {
+            left = gmsX;
+            top = gmsY;
+            width = partPixels.width * scaleX;
+            height = partPixels.height * scaleY;
+        }
+
+        public static Rect ComputePartTextureRect(Sprite sprite, Rect partPixelsGms)
+        {
+            if (UsesAbsoluteTextureCanvas(sprite))
+                return GmsPartToTextureRect(sprite.texture.height, partPixelsGms);
+            var texRect = sprite.textureRect;
+            return new Rect(
+                texRect.x + partPixelsGms.x,
+                texRect.y + texRect.height - partPixelsGms.y - partPixelsGms.height,
+                partPixelsGms.width,
+                partPixelsGms.height);
+        }
+
+        static bool UsesAbsoluteTextureCanvas(Sprite sprite)
+        {
+            var tex = sprite.texture;
+            if (tex == null)
+                return false;
+            var frameArea = sprite.rect.width * sprite.rect.height;
+            var texArea = tex.width * tex.height;
+            return frameArea < texArea * 0.25f;
+        }
+
+        public static Rect GmsPartToTextureRect(float textureHeight, Rect partPixelsGms) =>
+            new Rect(
+                partPixelsGms.x,
+                textureHeight - partPixelsGms.y - partPixelsGms.height,
+                partPixelsGms.width,
+                partPixelsGms.height);
+
         public static void DrawExt(Sprite sprite, float gmsX, float gmsY, float scaleX, float scaleY, Color color)
         {
             if (sprite == null)
                 return;
-            var w = sprite.rect.width * scaleX;
-            var h = sprite.rect.height * scaleY;
-            var px = sprite.pivot.x / sprite.rect.width;
-            var py = sprite.pivot.y / sprite.rect.height;
-            var left = gmsX - w * px;
-            var top = gmsY - h * (1f - py);
-            DrawTextureRect(sprite, left, top, w, h, color);
+            ComputeDrawExtRect(sprite, gmsX, gmsY, scaleX, scaleY, out var left, out var top, out var w, out var h);
+            DrawSubTexture(sprite.texture, sprite.textureRect, left, top, w, h, color);
         }
 
         public static void DrawPartExt(Sprite sprite, Rect partPixels, float gmsX, float gmsY, float scaleX, float scaleY,
@@ -41,23 +119,17 @@ namespace CushionChallenge.UI
         {
             if (sprite == null)
                 return;
-            var w = partPixels.width * scaleX;
-            var h = partPixels.height * scaleY;
-            var pxNorm = sprite.pivot.x / sprite.rect.width;
-            var pyNorm = sprite.pivot.y / sprite.rect.height;
-            var left = gmsX - w * pxNorm;
-            var top = gmsY - h * (1f - pyNorm);
-            var texRect = sprite.textureRect;
-            var sub = new Rect(
-                texRect.x + partPixels.x,
-                texRect.y + texRect.height - partPixels.y - partPixels.height,
-                partPixels.width,
-                partPixels.height);
+            ComputeDrawPartRect(partPixels, gmsX, gmsY, scaleX, scaleY, out var left, out var top, out var w, out var h);
+            var sub = ComputePartTextureRect(sprite, partPixels);
             DrawSubTexture(sprite.texture, sub, left, top, w, h, color);
         }
 
-        static void DrawTextureRect(Sprite sprite, float left, float top, float width, float height, Color color)
+        public static void DrawStretched(Sprite sprite, float left, float top, float right, float bottom, Color color)
         {
+            if (sprite == null)
+                return;
+            var width = right - left;
+            var height = bottom - top;
             DrawSubTexture(sprite.texture, sprite.textureRect, left, top, width, height, color);
         }
 

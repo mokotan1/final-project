@@ -144,25 +144,21 @@ namespace CushionChallenge.UI
 
         void OnGUI()
         {
-            var scale = new Vector2(Screen.width / (float)GameConstants.TargetWidth,
-                Screen.height / (float)GameConstants.TargetHeight);
-            var matrix = GUI.matrix;
-            GUI.matrix = Matrix4x4.TRS(Vector3.zero, Quaternion.identity, new Vector3(scale.x, scale.y, 1f));
+            using (GameMakerGuiMatrix.Begin(out _))
+            {
+                if (_storyOpening)
+                    DrawStoryOpening();
+                else
+                    DrawMainLayers();
 
-            if (_storyOpening)
-                DrawStoryOpening();
-            else
-                DrawMainLayers();
+                if (_view == 0 && !_storyOpening)
+                    DrawTitleMenu();
+                if (_view == 1 && !_storyOpening)
+                    DrawModeSelect();
 
-            if (_view == 0 && !_storyOpening)
-                DrawTitleMenu();
-            if (_view == 1 && !_storyOpening)
-                DrawModeSelect();
-
-            if (_settingsOpen)
-                DrawSettingsOverlay();
-
-            GUI.matrix = matrix;
+                if (_settingsOpen)
+                    DrawSettingsOverlay();
+            }
         }
 
         void DrawMainLayers()
@@ -471,7 +467,7 @@ namespace CushionChallenge.UI
         static void DrawGlowPart(string path, float partX, float partY, float partW, float partH, float drawX, float drawY,
             float alpha)
         {
-            var sprite = Load(path);
+            var sprite = GameMakerGuiSprites.LoadPartCanvas(path);
             if (sprite == null)
                 return;
             GameMakerGuiSprites.DrawPartExt(sprite, new Rect(partX, partY, partW, partH), drawX, drawY, 1f, 1f,
@@ -479,6 +475,20 @@ namespace CushionChallenge.UI
         }
 
         static Sprite Load(string resourcesPath) => GameMakerGuiSprites.LoadFrame(resourcesPath, 0);
+
+        public void TestShowTitleView()
+        {
+            _view = 0;
+            _storyOpening = false;
+            _settingsOpen = false;
+        }
+
+        public void TestShowModeSelectView()
+        {
+            _view = 1;
+            _storyOpening = false;
+            _settingsOpen = false;
+        }
 
         /// <summary>PlayMode tests: jump to mode select and confirm START.</summary>
         public void TestLaunchMode(GameModeKind mode)
