@@ -8,6 +8,9 @@ namespace CushionChallenge.Gameplay
     public class CueAimController : MonoBehaviour
     {
         BilliardBallView _player;
+        public BilliardBallView Player => _player;
+        public float DragPower => _charge;
+        public bool IsDragging => _dragging;
         Camera _cam;
         GameRoomController _room;
         GameMakerGameplayUi _ui;

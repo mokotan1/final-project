@@ -117,6 +117,7 @@ namespace CushionChallenge.Editor
             var cue = new GameObject("Cue");
             cue.transform.SetParent(room.transform, false);
             cue.AddComponent<CueAimController>();
+            cue.AddComponent<GameMakerCueVisual>();
 
             var dialogue = new GameObject("StoryDialogue");
             dialogue.transform.SetParent(room.transform, false);

@@ -177,14 +177,21 @@ namespace CushionChallenge.Gameplay
         void EnsureCueAndDialogue()
         {
             var cueTransform = transform.Find("Cue");
+            GameObject cueGo;
             if (cueTransform != null)
-                _cue = cueTransform.GetComponent<CueAimController>() ?? cueTransform.gameObject.AddComponent<CueAimController>();
+            {
+                cueGo = cueTransform.gameObject;
+                _cue = cueGo.GetComponent<CueAimController>() ?? cueGo.AddComponent<CueAimController>();
+            }
             else
             {
-                var cueGo = new GameObject("Cue");
+                cueGo = new GameObject("Cue");
                 cueGo.transform.SetParent(transform, false);
                 _cue = cueGo.AddComponent<CueAimController>();
             }
+
+            if (cueGo.GetComponent<GameMakerCueVisual>() == null)
+                cueGo.AddComponent<GameMakerCueVisual>();
 
             var dialogueTransform = transform.Find("StoryDialogue");
             if (dialogueTransform != null)

@@ -175,3 +175,31 @@ OnGUI drawers scaled **1280×720 GMS GUI space** with independent `Screen.width/
 3. **Story intro HUD** — dialogue portrait visible in left panel; shop strip not clipped; no full-body sprite over power bar.
 4. **EditMode** — `GameMakerGuiMatrixTests`, `GameMakerGuiSpriteDrawTests`, `MainMenuResourceTests`.
 5. **PlayMode** — `MainMenuSceneButtonTests`, `GamePlaySceneInitializationTests`.
+
+## Phase 1e — Cue stick render (obj_cue Draw_0)
+
+### Root cause
+
+Commit `655ffef` imported `Resources/GameArt/Table/spr_cue.png` with GMS pivot (xorigin 0, yorigin 8) but **never added a draw path**: the scene `Cue` object only had `CueAimController` (Step / input parity). There is no `SpriteRenderer`, no OnGUI cue draw, and no console error — the stick was simply never drawn. Commit `68a1bd4` (GUI matrix / `DrawExt` fixes) did not remove cue rendering; it only changed HUD/menu OnGUI. Unity console (MCP `console get`) shows compile/test noise only, nothing cue-related.
+
+Secondary: the imported slice meta had pivot `{0,0}` instead of GMS `{0, 0.5}` on the 16px-tall frame, which would mis-anchor rotation at the tip once drawn.
+
+### Fix
+
+- Added **`GameMakerCueVisual`** on `GameRoom`/`Cue`: `GmVisual` + `SpriteRenderer`, `spr_cue`, `GameplayUnlit`, sorting order **2** (above table 0 / balls 1).
+- Draw when GMS `Draw_0` allows: player exists, all balls stopped, not `place_mode`; position `28 + drag_power×3` px from player toward mouse (room space); rotation from player→mouse in display space (matches `draw_sprite_ext` angle).
+- **`CueAimController`**: exposes `Player`, `DragPower`, `IsDragging` for visual pullback (hit-test math unchanged).
+- Corrected **`spr_cue.png.meta`** slice pivot to top-left origin `(0, 0.5)`.
+- **PlayMode** — `GamePlaySceneInitializationTests` asserts cue `GmVisual` enabled, valid sprite, sorting above table.
+
+### What to test
+
+1. **Endless / Story** — cue visible at rest on player ball; pulls back while charging; hidden during ball motion and placement mode.
+2. **Drag hit box** — click along visible cue still starts aim (28px offset, same as GMS Step).
+3. **PlayMode** — `GamePlaySceneInitializationTests` (cue assertions).
+
+### Verification run (Phase 1e)
+
+- Unity MCP `recompile`: **succeeded**.
+- Unity console (`console get`): no cue-related errors; prior noise from MCP command aliases and compile warnings only.
+- `unity command test run --mode playmode --filter ExistingSceneBallsReceiveKinematicRigidbodiesAndRoomInitializes --async_tests`: **passed** (cue assertions). Full class run: **3/4** (pre-existing `GameArtUsesUnlitMaterialWithoutSceneLighting` fails on disabled `PlayerBall` root renderer vs `GmVisual` scroll shader).

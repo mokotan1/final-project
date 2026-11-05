@@ -73,6 +73,14 @@ namespace CushionChallenge.Tests.PlayMode
                 Assert.IsFalse(ai.gameObject.activeSelf, "endless mode must not keep AI striker active");
 
             Assert.IsNotNull(room.transform.Find("Cue"));
+            var cueVisual = room.transform.Find("Cue/GmVisual");
+            Assert.IsNotNull(cueVisual, "cue GmVisual");
+            var cueRenderer = cueVisual.GetComponent<SpriteRenderer>();
+            Assert.IsNotNull(cueRenderer, "cue renderer");
+            Assert.IsNotNull(cueRenderer.sprite, "cue sprite");
+            Assert.IsTrue(cueRenderer.enabled, "cue visible when balls stopped");
+            var tableOrder = room.transform.Find("Table").GetComponent<SpriteRenderer>().sortingOrder;
+            Assert.Greater(cueRenderer.sortingOrder, tableOrder, "cue draw order above table");
             Assert.IsNotNull(room.GetComponent<GameMakerGameplayHud>());
             var table = room.transform.Find("Table").GetComponent<SpriteRenderer>();
             Assert.IsNotNull(table.sprite, "table sprite");
