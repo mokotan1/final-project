@@ -11,6 +11,9 @@ namespace CushionChallenge.Tests.EditMode
         {
             var sprite = GameMakerGuiSprites.LoadFrame("GameArt/Menu/spr_menu_background", 0);
             Assume.That(sprite, Is.Not.Null);
+            GameMakerGuiSprites.GetGmsOrigin(sprite, out var ox, out var oy);
+            Assert.AreEqual(0f, ox, 0.01f, "GMS xorigin");
+            Assert.AreEqual(0f, oy, 0.01f, "GMS yorigin");
             GameMakerGuiSprites.ComputeDrawExtRect(sprite, 0f, 0f, 1f, 1f, out var left, out var top, out var w, out var h);
             Assert.AreEqual(0f, left, 0.01f);
             Assert.AreEqual(0f, top, 0.01f);

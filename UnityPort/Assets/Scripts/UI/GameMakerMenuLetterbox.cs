@@ -5,6 +5,7 @@ namespace CushionChallenge.UI
 {
     /// <summary>Pillar/letterbox bars matching <see cref="GameMakerGuiMatrix"/> outside the 1280×720 menu root.</summary>
     [RequireComponent(typeof(Canvas))]
+    [ExecuteAlways]
     public sealed class GameMakerMenuLetterbox : MonoBehaviour
     {
         [SerializeField] Image _left;
@@ -14,7 +15,8 @@ namespace CushionChallenge.UI
 
         void LateUpdate()
         {
-            GameMakerGuiMatrix.ComputeLetterbox(Screen.width, Screen.height, out var scale, out var offsetX, out var offsetY);
+            GameMakerMenuScreenSize.Get(out var sw, out var sh);
+            GameMakerGuiMatrix.ComputeLetterbox(sw, sh, out var scale, out var offsetX, out var offsetY);
             var guiW = GameMakerMenuUiRect.Width * scale;
             var guiH = GameMakerMenuUiRect.Height * scale;
             SetBar(_left, 0f, 0f, offsetX, Screen.height);

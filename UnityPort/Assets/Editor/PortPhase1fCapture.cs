@@ -39,52 +39,21 @@ namespace CushionChallenge.Editor
 
         static void WriteCapture(Vector2Int size, string fileName)
         {
-            var png = PortPhase1CaptureHelper.CaptureGameView(size);
-            if (png != null)
-                File.WriteAllBytes(Path.Combine(Application.dataPath, "..", OutDir, fileName), png);
+            var path = Path.Combine(Application.dataPath, "..", OutDir, fileName);
+            var png = PortGameViewCapture.Capture(size);
+            if (png == null || png.Length == 0)
+            {
+                Debug.LogError($"Phase1f capture failed for {fileName} at {size.x}x{size.y}");
+                return;
+            }
+
+            File.WriteAllBytes(path, png);
         }
     }
 
     public static class PortPhase1CaptureHelper
     {
-        public static byte[] CaptureGameView(Vector2Int size)
-        {
-            var cam = Camera.main;
-            if (cam == null)
-                return null;
-
-            var canvases = Object.FindObjectsByType<Canvas>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-            var saved = new (Canvas canvas, RenderMode mode, Camera worldCamera)[canvases.Length];
-            for (var i = 0; i < canvases.Length; i++)
-            {
-                saved[i] = (canvases[i], canvases[i].renderMode, canvases[i].worldCamera);
-                canvases[i].renderMode = RenderMode.ScreenSpaceCamera;
-                canvases[i].worldCamera = cam;
-                canvases[i].planeDistance = 100f;
-            }
-
-            var rt = new RenderTexture(size.x, size.y, 24);
-            cam.targetTexture = rt;
-            Canvas.ForceUpdateCanvases();
-            cam.Render();
-            RenderTexture.active = rt;
-            var tex = new Texture2D(size.x, size.y, TextureFormat.RGB24, false);
-            tex.ReadPixels(new Rect(0, 0, size.x, size.y), 0, 0);
-            tex.Apply();
-            cam.targetTexture = null;
-            RenderTexture.active = null;
-            Object.DestroyImmediate(rt);
-            var png = tex.EncodeToPNG();
-            Object.DestroyImmediate(tex);
-
-            for (var i = 0; i < saved.Length; i++)
-            {
-                saved[i].canvas.renderMode = saved[i].mode;
-                saved[i].canvas.worldCamera = saved[i].worldCamera;
-            }
-
-            return png;
-        }
+        public static byte[] CaptureGameView(Vector2Int size) => PortGameViewCapture.Capture(size);
     }
 }
 #endif

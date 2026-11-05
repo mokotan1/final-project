@@ -239,20 +239,29 @@ namespace CushionChallenge.Editor
             if (preserveSheet)
             {
                 importer.spriteImportMode = existingMode;
-                importer.spritesheet = existingSheet;
                 if (slices.Length == 1 && existingSheet.Length == 1)
-                    importer.spritePivot = existingSheet[0].pivot;
+                {
+                    var merged = existingSheet[0];
+                    merged.pivot = slices[0].pivot;
+                    merged.alignment = slices[0].alignment;
+                    importer.spritesheet = new[] { merged };
+                    importer.spritePivot = slices[0].pivot;
+                }
+                else
+                {
+                    importer.spritesheet = existingSheet;
+                }
+            }
+            else if (slices.Length == 1)
+            {
+                importer.spriteImportMode = SpriteImportMode.Multiple;
+                importer.spritesheet = slices;
+                importer.spritePivot = slices[0].pivot;
             }
             else
             {
-                importer.spriteImportMode = slices.Length > 1 ? SpriteImportMode.Multiple : SpriteImportMode.Single;
-                if (slices.Length == 1)
-                    importer.spritePivot = slices[0].pivot;
-                else if (slices.Length > 1)
-                {
-                    importer.spriteImportMode = SpriteImportMode.Multiple;
-                    importer.spritesheet = slices;
-                }
+                importer.spriteImportMode = SpriteImportMode.Multiple;
+                importer.spritesheet = slices;
             }
 
             importer.SaveAndReimport();

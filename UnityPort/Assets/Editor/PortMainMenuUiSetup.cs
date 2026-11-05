@@ -84,14 +84,14 @@ namespace CushionChallenge.Editor
             var canvas = canvasGo.AddComponent<Canvas>();
             canvas.renderMode = RenderMode.ScreenSpaceOverlay;
             var scaler = canvasGo.AddComponent<CanvasScaler>();
-            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
-            scaler.referenceResolution = new Vector2(GameConstants.TargetWidth, GameConstants.TargetHeight);
-            scaler.matchWidthOrHeight = 0.5f;
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ConstantPixelSize;
+            scaler.scaleFactor = 1f;
             canvasGo.AddComponent<GraphicRaycaster>();
             var letterbox = canvasGo.AddComponent<GameMakerMenuLetterbox>();
             CreateLetterboxBars(canvasGo.transform, letterbox);
 
             var guiRoot = Box(canvasGo.transform, "GuiRoot", 0, 0, GameMakerMenuUiRect.Width, GameMakerMenuUiRect.Height);
+            guiRoot.gameObject.AddComponent<GameMakerMenuGuiRootLayout>();
             var view = canvasGo.AddComponent<GameMakerMainMenuView>();
 
             view.sharedBackgroundRoot = Group(guiRoot, "SharedBackground");
@@ -265,6 +265,8 @@ namespace CushionChallenge.Editor
             img.sprite = sprite;
             img.preserveAspect = false;
             img.raycastTarget = false;
+            var ext = img.gameObject.AddComponent<GameMakerMenuExtImage>();
+            ext.Configure(gmsX, gmsY, sx, sy);
             return img;
         }
 

@@ -54,8 +54,21 @@ namespace CushionChallenge.UI
         {
             var frameW = sprite.rect.width;
             var frameH = sprite.rect.height;
-            xOrigin = sprite.pivot.x;
-            yOrigin = frameH - sprite.pivot.y;
+            var px = sprite.pivot.x;
+            var py = sprite.pivot.y;
+
+            // Legacy single-sprite imports kept TopLeft alignment but still expose center pivot at runtime.
+            if (frameW > 0f && frameH > 0f
+                && Mathf.Approximately(px, frameW * 0.5f)
+                && Mathf.Approximately(py, frameH * 0.5f))
+            {
+                xOrigin = 0f;
+                yOrigin = 0f;
+                return;
+            }
+
+            xOrigin = px;
+            yOrigin = frameH - py;
         }
 
         public static void ComputeDrawExtRect(Sprite sprite, float gmsX, float gmsY, float scaleX, float scaleY,

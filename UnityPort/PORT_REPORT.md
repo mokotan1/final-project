@@ -210,9 +210,12 @@ Secondary: the imported slice meta had pivot `{0,0}` instead of GMS `{0, 0.5}` o
 
 - **`GameMakerMainMenu`** keeps GMS menu logic (views, hover, ESC, flicker, press tracker) but **does not draw** — it toggles and animates **`GameMakerMainMenuView`** objects.
 - Full menu hierarchy lives in **`Assets/Prefabs/UI/MainMenuCanvas.prefab`** (also copied to `Assets/Resources/UI/` for runtime fallback). The **MainMenu** scene holds a prefab instance under **`MainMenu/MenuCanvas`**.
-- **Canvas**: Screen Space Overlay, **Canvas Scaler** → Scale With Screen Size, reference **1280×720**, match **0.5**, plus **`GameMakerMenuLetterbox`** bars aligned with **`GameMakerGuiMatrix`**.
+- **Canvas**: Screen Space Overlay, **Canvas Scaler** → **Constant Pixel Size** (scale 1), plus **`GameMakerMenuGuiRootLayout`** (uniform scale + center offset matching **`GameMakerGuiMatrix`**) and **`GameMakerMenuLetterbox`** bars.
+- Full-screen sprites use **`GameMakerMenuExtImage`** so `draw_sprite_ext` placement from **`GameMakerGuiSprites.ComputeDrawExtRect`** is re-applied at runtime (GMS top-left origin; legacy center pivots on 1280×720 menu art are corrected in **`GetGmsOrigin`**).
+- Part layers use **`GameMakerMenuPartImage`** (`draw_sprite_part_ext` UVs + rects).
 - Sprites assigned in the Inspector from **`Assets/Resources/GameArt`**; text uses **Galmuri** via **`GameUiFonts`** on uGUI **`Text`** (same stack as StoryIntro).
 - GMS positions from **`obj_menu` Draw_64** use top-left anchors via **`GameMakerMenuUiRect`**.
+- **`PortReferencedSpriteImport`** merges GMS pivot/origin into preserved single-frame sheets so reimport does not leave center pivots on menu backgrounds.
 
 ### How to edit the menu in the Editor
 
@@ -228,12 +231,12 @@ Secondary: the imported slice meta had pivot `{0,0}` instead of GMS `{0, 0.5}` o
 - **`PortUiSpriteReferenceValidator`**: menu item + automatic check on MainMenu scene open / play mode entry.
 - **`PortReferencedSpriteImport`**: skips overwriting spritesheet layout when slice count/names/sizes match.
 - **EditMode**: `MainMenuResourceTests`, `MainMenuUiPrefabTests`. **PlayMode**: `MainMenuSceneButtonTests` (sprites + mode launch + settings).
-- **CushionChallenge → Capture Phase1f MainMenu Screenshots** → `CaptureDevlog/phase1f/` @ 1280×720 and 1920×1080 (camera render with canvases on **`Main Camera`**).
+- **CushionChallenge → Capture Phase1f MainMenu Screenshots** → `CaptureDevlog/phase1f/` @ 1280×720 and 1920×1080 (**`PortGameViewCapture`**: Play Mode view RT when available, else Main Camera + overlay canvases; **`GameMakerMenuScreenSize`** uses Game view pixels in Editor so layout matches the Game window).
 
 ### Verification run (Phase 1f)
 
-- Unity MCP `recompile`: **succeeded**.
-- **Build MainMenu uGUI Prefab**: prefab saved; MainMenu scene wired with **`GameMakerMainMenuView`** + **`GameMakerMainMenu._view`**.
+- Unity MCP / CLI `recompile`: **succeeded** after menu layout + capture fixes.
+- **Build MainMenu uGUI Prefab**: prefab saved with **`GameMakerMenuGuiRootLayout`**, **`GameMakerMenuExtImage`**, Constant Pixel Size canvas.
 - **Validate UI Prefab Sprites**: **OK** after build.
-- **MainMenuResourceTests**: **1/1**; **MainMenuUiPrefabTests**: **2/2**; **MainMenuSceneButtonTests**: **5/5** PlayMode (async poll).
-- Phase1f captures written under **`UnityPort/CaptureDevlog/phase1f/`** (title + mode select; uGUI visible in PNGs).
+- **MainMenuResourceTests**, **MainMenuUiPrefabTests**, **GameMakerGuiSpriteDrawTests**: menu background **`ComputeDrawExtRect(0,0)`** → **1280×720** at origin; **`GetGmsOrigin`** treats legacy center pivots as GMS **(0,0)** on full-frame menu art.
+- Phase1f captures under **`UnityPort/CaptureDevlog/phase1f/`** reviewed: title + mode select fill the frame at **1280×720** and **1920×1080** (aligned layers, full-brightness mode buttons).

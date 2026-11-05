@@ -46,10 +46,11 @@ namespace CushionChallenge.Tests.EditMode
 
             var scaler = prefab.GetComponent<CanvasScaler>();
             Assert.NotNull(scaler);
-            Assert.AreEqual(CanvasScaler.ScaleMode.ScaleWithScreenSize, scaler.uiScaleMode);
-            Assert.AreEqual(1280f, scaler.referenceResolution.x);
-            Assert.AreEqual(720f, scaler.referenceResolution.y);
-            Assert.AreEqual(0.5f, scaler.matchWidthOrHeight, 0.001f);
+            Assert.AreEqual(CanvasScaler.ScaleMode.ConstantPixelSize, scaler.uiScaleMode);
+            Assert.AreEqual(1f, scaler.scaleFactor, 0.001f);
+            var guiRootLayout = prefab.GetComponentInChildren<GameMakerMenuGuiRootLayout>(true);
+            Assert.NotNull(guiRootLayout,
+                "GuiRoot scale/letterbox offset comes from GameMakerMenuGuiRootLayout + GameMakerGuiMatrix");
         }
     }
 }
