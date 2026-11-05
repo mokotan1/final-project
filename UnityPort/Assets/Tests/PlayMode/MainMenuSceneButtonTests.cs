@@ -19,6 +19,16 @@ namespace CushionChallenge.Tests.PlayMode
         }
 
         [UnityTest]
+        public IEnumerator MainMenuCanvasHasSprites()
+        {
+            yield return LoadMenu();
+            var view = GameObject.Find("MainMenu").GetComponentInChildren<GameMakerMainMenuView>(true);
+            Assert.NotNull(view);
+            Assert.NotNull(view.menuBackground.sprite);
+            Assert.NotNull(view.modeSelectBg.sprite);
+        }
+
+        [UnityTest]
         public IEnumerator StoryStartsGame()
         {
             yield return LoadMenu();

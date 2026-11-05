@@ -218,6 +218,12 @@ namespace CushionChallenge.Editor
             if (importer == null)
                 return;
 
+            var existingMode = importer.spriteImportMode;
+            var existingSheet = importer.spritesheet;
+            var preserveSheet = existingSheet != null && existingSheet.Length > 0
+                                && slices.Length > 1
+                                && SheetsCompatible(existingSheet, slices);
+
             importer.textureType = TextureImporterType.Sprite;
             importer.spritePixelsToUnits = 1f;
             importer.filterMode = FilterMode.Point;
@@ -230,18 +236,42 @@ namespace CushionChallenge.Editor
             platform.textureCompression = TextureImporterCompression.Uncompressed;
             importer.SetPlatformTextureSettings(platform);
 
-            importer.spriteImportMode = slices.Length > 1 ? SpriteImportMode.Multiple : SpriteImportMode.Single;
-            if (slices.Length == 1)
+            if (preserveSheet)
             {
-                importer.spritePivot = slices[0].pivot;
+                importer.spriteImportMode = existingMode;
+                importer.spritesheet = existingSheet;
+                if (slices.Length == 1 && existingSheet.Length == 1)
+                    importer.spritePivot = existingSheet[0].pivot;
             }
-            else if (slices.Length > 1)
+            else
             {
-                importer.spriteImportMode = SpriteImportMode.Multiple;
-                importer.spritesheet = slices;
+                importer.spriteImportMode = slices.Length > 1 ? SpriteImportMode.Multiple : SpriteImportMode.Single;
+                if (slices.Length == 1)
+                    importer.spritePivot = slices[0].pivot;
+                else if (slices.Length > 1)
+                {
+                    importer.spriteImportMode = SpriteImportMode.Multiple;
+                    importer.spritesheet = slices;
+                }
             }
 
             importer.SaveAndReimport();
+        }
+
+        static bool SheetsCompatible(SpriteMetaData[] existing, SpriteMetaData[] incoming)
+        {
+            if (existing.Length != incoming.Length)
+                return false;
+            for (var i = 0; i < existing.Length; i++)
+            {
+                if (existing[i].name != incoming[i].name)
+                    return false;
+                if (Mathf.Abs(existing[i].rect.width - incoming[i].rect.width) > 0.5f
+                    || Mathf.Abs(existing[i].rect.height - incoming[i].rect.height) > 0.5f)
+                    return false;
+            }
+
+            return true;
         }
 
         static int ParseInt(string json, string key)

@@ -203,3 +203,37 @@ Secondary: the imported slice meta had pivot `{0,0}` instead of GMS `{0, 0.5}` o
 - Unity MCP `recompile`: **succeeded**.
 - Unity console (`console get`): no cue-related errors; prior noise from MCP command aliases and compile warnings only.
 - `unity command test run --mode playmode --filter ExistingSceneBallsReceiveKinematicRigidbodiesAndRoomInitializes --async_tests`: **passed** (cue assertions). Full class run: **3/4** (pre-existing `GameArtUsesUnlitMaterialWithoutSceneLighting` fails on disabled `PlayerBall` root renderer vs `GmVisual` scroll shader).
+
+## Phase 1f — MainMenu uGUI (editor-built)
+
+### Approach
+
+- **`GameMakerMainMenu`** keeps GMS menu logic (views, hover, ESC, flicker, press tracker) but **does not draw** — it toggles and animates **`GameMakerMainMenuView`** objects.
+- Full menu hierarchy lives in **`Assets/Prefabs/UI/MainMenuCanvas.prefab`** (also copied to `Assets/Resources/UI/` for runtime fallback). The **MainMenu** scene holds a prefab instance under **`MainMenu/MenuCanvas`**.
+- **Canvas**: Screen Space Overlay, **Canvas Scaler** → Scale With Screen Size, reference **1280×720**, match **0.5**, plus **`GameMakerMenuLetterbox`** bars aligned with **`GameMakerGuiMatrix`**.
+- Sprites assigned in the Inspector from **`Assets/Resources/GameArt`**; text uses **Galmuri** via **`GameUiFonts`** on uGUI **`Text`** (same stack as StoryIntro).
+- GMS positions from **`obj_menu` Draw_64** use top-left anchors via **`GameMakerMenuUiRect`**.
+
+### How to edit the menu in the Editor
+
+1. Open **`Assets/Prefabs/UI/MainMenuCanvas.prefab`** (or the instance under **`MainMenu`** in `Assets/Scenes/MainMenu.unity`).
+2. Under **`GuiRoot`**, edit layers: **`SharedBackground`**, **`TitleView`**, **`ModeSelectView`**, **`StoryOpening`**, **`SettingsOverlay`**. Move **`RectTransform`** values in the 1280×720 space (anchor top-left, Y down = negative anchored Y from top).
+3. Assign sprites on **`Image`** / part layers; do not rename **`Resources/GameArt`** PNGs without updating references.
+4. After structural changes, run **CushionChallenge → Build MainMenu uGUI Prefab** to regenerate the prefab + re-wire the scene (or apply overrides on the scene instance and **Apply** to prefab).
+5. Run **CushionChallenge → Validate UI Prefab Sprites** (also runs when opening **MainMenu** or entering Play mode) — fix any missing sprite errors before committing.
+6. **Import Referenced GMS Sprites** preserves existing slice names/layout when compatible so prefab sub-asset IDs stay stable.
+
+### Safety / tests / captures
+
+- **`PortUiSpriteReferenceValidator`**: menu item + automatic check on MainMenu scene open / play mode entry.
+- **`PortReferencedSpriteImport`**: skips overwriting spritesheet layout when slice count/names/sizes match.
+- **EditMode**: `MainMenuResourceTests`, `MainMenuUiPrefabTests`. **PlayMode**: `MainMenuSceneButtonTests` (sprites + mode launch + settings).
+- **CushionChallenge → Capture Phase1f MainMenu Screenshots** → `CaptureDevlog/phase1f/` @ 1280×720 and 1920×1080 (camera render with canvases on **`Main Camera`**).
+
+### Verification run (Phase 1f)
+
+- Unity MCP `recompile`: **succeeded**.
+- **Build MainMenu uGUI Prefab**: prefab saved; MainMenu scene wired with **`GameMakerMainMenuView`** + **`GameMakerMainMenu._view`**.
+- **Validate UI Prefab Sprites**: **OK** after build.
+- **MainMenuResourceTests**: **1/1**; **MainMenuUiPrefabTests**: **2/2**; **MainMenuSceneButtonTests**: **5/5** PlayMode (async poll).
+- Phase1f captures written under **`UnityPort/CaptureDevlog/phase1f/`** (title + mode select; uGUI visible in PNGs).
