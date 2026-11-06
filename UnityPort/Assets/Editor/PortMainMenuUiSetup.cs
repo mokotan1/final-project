@@ -19,6 +19,7 @@ namespace CushionChallenge.Editor
             GameObject root = null;
             try
             {
+                PortMenuIdleImport.Import();
                 root = BuildCanvasHierarchy();
                 var prefab = PrefabUtility.SaveAsPrefabAsset(root, PrefabPath);
 
@@ -170,11 +171,11 @@ namespace CushionChallenge.Editor
         static void BuildInfoPanel(GameMakerMainMenuView view)
         {
             var t = view.modeSelectRoot.transform;
-            view.infoPanelShadowOuter = Solid(t, "InfoShadowOuter", 600, 551, 47, 9, Color.black);
+            view.infoPanelShadowOuter = Triangle(t, "InfoShadowOuter", new Vector2(600,551), new Vector2(647,514), new Vector2(647,560), Color.black);
             view.infoPanelShadowInner = Solid(t, "InfoShadowInner", 632, 411, 610, 152, Color.black);
-            view.infoPanelBrassOuter = Solid(t, "InfoBrassOuter", 607, 548, 36, 6, TitleBrass);
+            view.infoPanelBrassOuter = Triangle(t, "InfoBrassOuter", new Vector2(607,548), new Vector2(643,521), new Vector2(643,554), TitleBrass);
             view.infoPanelBrassInner = Solid(t, "InfoBrassInner", 636, 407, 600, 150, TitleBrass);
-            view.infoPanelFillOuter = Solid(t, "InfoFillOuter", 620, 544, 31, 4, new Color(5f / 255f, 48f / 255f, 45f / 255f));
+            view.infoPanelFillOuter = Triangle(t, "InfoFillOuter", new Vector2(620,544), new Vector2(651,528), new Vector2(651,548), new Color(5f / 255f, 48f / 255f, 45f / 255f));
             view.infoPanelFillInner = Solid(t, "InfoFillInner", 643, 414, 586, 136, new Color(5f / 255f, 48f / 255f, 45f / 255f));
             view.infoPanelAccent = Solid(t, "InfoAccent", 654, 424, 564, 4, new Color(25f / 255f, 113f / 255f, 93f / 255f));
             view.infoTitle = MenuText(t, "InfoTitle", 940, 454, 2, TitleBrass, false);
@@ -242,6 +243,13 @@ namespace CushionChallenge.Editor
         static RectTransform Box(Transform parent, string name, float x, float y, float w, float h)
         {
             return GameMakerMenuUiRect.Box(parent, name, x, y, w, h);
+        }
+
+        static Image Triangle(Transform parent, string name, Vector2 a, Vector2 b, Vector2 c, Color color)
+        {
+            var img = Box(parent, name, 0, 0, 1280, 720).gameObject.AddComponent<GameMakerMenuTriangle>();
+            img.sprite = PortSettingsUiSetup.WhiteSprite(); img.color = color; img.raycastTarget = false;
+            img.Configure(a,b,c); return img;
         }
 
         static Image Solid(Transform parent, string name, float x, float y, float w, float h, Color color)
@@ -340,14 +348,15 @@ namespace CushionChallenge.Editor
             so.FindProperty("_border").objectReferenceValue = LayerImage(root, "Border");
             so.FindProperty("_mid").objectReferenceValue = LayerImage(root, "Mid");
             so.FindProperty("_fill").objectReferenceValue = LayerImage(root, "Fill");
-            so.FindProperty("_innerBorder").objectReferenceValue = LayerImage(root, "InnerBorder");
+            so.FindProperty("_innerBorder").objectReferenceValue = LayerImage(root, "InnerBorder", true);
             so.FindProperty("_label").objectReferenceValue = ButtonLabel(root, "Label");
             so.ApplyModifiedPropertiesWithoutUndo();
         }
 
-        static Image LayerImage(Transform parent, string name)
+        static Image LayerImage(Transform parent, string name, bool outline = false)
         {
-            var img = Box(parent, name, 0, 0, 10, 10).gameObject.AddComponent<Image>();
+            var box = Box(parent, name, 0, 0, 10, 10).gameObject;
+            var img = outline ? box.AddComponent<GameMakerMenuOutlineImage>() : box.AddComponent<Image>();
             img.sprite = PortSettingsUiSetup.WhiteSprite();
             img.raycastTarget = false;
             return img;

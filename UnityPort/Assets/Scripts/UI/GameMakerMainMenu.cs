@@ -196,7 +196,7 @@ namespace CushionChallenge.UI
 
         void RefreshBackgroundLayers()
         {
-            var nightT = Time.realtimeSinceStartup * 0.001f;
+            var nightT = Time.realtimeSinceStartup;
             var starA = 0.35f + 0.4f * (0.5f + 0.5f * Mathf.Sin(nightT * 2.1f));
             _view.starsLeft?.SetAlpha(starA);
             _view.starsRight?.SetAlpha(0.35f + 0.4f * (0.5f + 0.5f * Mathf.Sin(nightT * 1.6f + 1.9f)));

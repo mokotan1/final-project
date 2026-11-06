@@ -29,9 +29,9 @@ namespace CushionChallenge.UI
             if (_label != null)
             {
                 _label.text = labelText;
-                _label.fontSize = bh <= GameMakerUiButton.SmallH ? 32 : 48;
+                _label.fontSize = GameMakerGameplayPainter.FontPixels(bh <= GameMakerUiButton.SmallH ? 2 : 3, 8);
                 if (bw <= 80f)
-                    _label.fontSize = 16;
+                    _label.fontSize = GameMakerGameplayPainter.FontPixels(1, 8);
             }
 
             Apply(GameMakerUiButtonState.Idle);
@@ -63,6 +63,7 @@ namespace CushionChallenge.UI
 
             if (_label != null)
             {
+                GameMakerMenuUiRect.Place(_label.rectTransform, bx, by, _bw, _bh);
                 var textColor = _dark ? Cream : new Color(43f / 255f, 27f / 255f, 15f / 255f);
                 var lc = textColor;
                 lc.a *= groupAlpha;
