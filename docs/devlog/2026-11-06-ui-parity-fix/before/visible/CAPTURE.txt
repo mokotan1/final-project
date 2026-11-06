@@ -1,0 +1,1 @@
+Unity standalone, 1280x720. Deterministic injected presentation fixtures; room update disabled to hold state. Menu/mode use normal view methods. Not a natural full-match playthrough.

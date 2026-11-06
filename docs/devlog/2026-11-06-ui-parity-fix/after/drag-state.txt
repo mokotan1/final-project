@@ -1,0 +1,1 @@
+dragging=True; power=0.65; charge=11.7; pointer=(224,350); player=(380,350)
