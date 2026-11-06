@@ -16,7 +16,6 @@ namespace CushionChallenge.Editor
         [MenuItem("CushionChallenge/Build Gameplay uGUI Prefab")]
         public static void BuildPrefab()
         {
-            ConfigureInventorySprite();
             Directory.CreateDirectory(Path.Combine(Application.dataPath, "Prefabs/UI"));
             Directory.CreateDirectory(Path.Combine(Application.dataPath, "Resources/UI"));
             var root = new GameObject("GameplayCanvas", typeof(RectTransform), typeof(Canvas), typeof(UnityEngine.UI.CanvasScaler), typeof(UnityEngine.UI.GraphicRaycaster));
@@ -50,7 +49,7 @@ namespace CushionChallenge.Editor
                 MakeLayer(view, gui, GameplayCanvasLayer.StoryHud, 12, 0, "PowerOrVerify", "RoundOrPlayer", "PlayerOrAi", "AiOrTurn", "DifferenceOrPrediction", "TurnOrResult", "HelpOrSkip", "ItemMessage", "TurnSkip");
                 MakeLayer(view, gui, GameplayCanvasLayer.StoryVerify, 8, 0, "VerifyTitle", "PlayerScoreAndChances", "AiScoreAndChances", "CurrentTurn", "AiCushions", "AiResult", "TurnSkip", "Winner");
                 MakeLayer(view, gui, GameplayCanvasLayer.Placement, 2, 0, "PlacementTitle", "PlacementDetail");
-                MakeLayer(view, gui, GameplayCanvasLayer.Inventory, 5, 12, "InventoryTitle", "PreviousPage", "NextPage", "PageNumber", "InventoryMessage");
+                MakeLayer(view, gui, GameplayCanvasLayer.Inventory, 5, 6, "InventoryTitle", "PreviousPage", "NextPage", "PageNumber", "InventoryMessage");
                 MakeLayer(view, gui, GameplayCanvasLayer.Rewards, 5, 3, "ChooseReward", "OwnedCount", "MoveReward", "RiskReward", "RemoveReward");
                 MakeLayer(view, gui, GameplayCanvasLayer.Shop, 8, 3, "ShopTitle", "MoveLabel", "MovePrice", "RiskLabel", "RiskPrice", "RemoveLabel", "RemovePrice", "ShopHint");
                 MakeLayer(view, gui, GameplayCanvasLayer.TurnBanner, 1, 0, "TurnBanner");
@@ -75,13 +74,14 @@ namespace CushionChallenge.Editor
         {
             var rt = GameMakerMenuUiRect.Box(gui, id.ToString(), 0, 0, 1280, 720);
             var shapeRt = GameMakerMenuUiRect.Box(rt, "GmsGeometry", 0, 0, 1280, 720);
+            shapeRt.gameObject.AddComponent<CanvasRenderer>();
             var shapes = shapeRt.gameObject.AddComponent<GameMakerGameplayShapes>();
             shapes.raycastTarget = false;
             var layer = new GameMakerGameplayCanvasView.Layer { root = rt.gameObject, shapes = shapes, texts = new UnityEngine.UI.Text[texts], sprites = new UnityEngine.UI.RawImage[sprites] };
             // Art comes before labels, matching GMS shop labels drawn over the icon.
             for (var i = 0; i < sprites; i++)
             {
-                var name = id == GameplayCanvasLayer.Inventory ? "Slot" + (i / 2 + 1) + (i % 2 == 0 ? "Background" : "Icon") : id is GameplayCanvasLayer.Dialogue or GameplayCanvasLayer.MatchOver ? "AssistantPortrait" : "ItemIcon" + (i + 1);
+                var name = id == GameplayCanvasLayer.Inventory ? "Slot" + (i + 1) + "Icon" : id is GameplayCanvasLayer.Dialogue or GameplayCanvasLayer.MatchOver ? "AssistantPortrait" : "ItemIcon" + (i + 1);
                 var image = GameMakerMenuUiRect.Box(rt, name, 0, 0, 64, 64).gameObject.AddComponent<UnityEngine.UI.RawImage>();
                 image.texture = view.moveSprite.texture;
                 image.raycastTarget = false;
@@ -109,19 +109,5 @@ namespace CushionChallenge.Editor
             return sprites[frame];
         }
 
-        static void ConfigureInventorySprite()
-        {
-            const string path = "Assets/Resources/GameArt/Items/spr_inventory_slot.png";
-            var importer = AssetImporter.GetAtPath(path) as TextureImporter;
-            if (importer == null) throw new InvalidOperationException("Missing copied GMS inventory slot art: " + path);
-            importer.textureType = TextureImporterType.Sprite;
-            importer.spriteImportMode = SpriteImportMode.Single;
-            importer.spritePixelsPerUnit = 1;
-            importer.spritePivot = new Vector2(0.5f, 0.5f);
-            importer.filterMode = FilterMode.Point;
-            importer.mipmapEnabled = false;
-            importer.textureCompression = TextureImporterCompression.Uncompressed;
-            importer.SaveAndReimport();
-        }
     }
 }

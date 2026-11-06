@@ -16,7 +16,9 @@ namespace CushionChallenge.Gameplay
         GameMakerGameplayUi _ui;
         float _charge;
         const float MaxPower = 18f;
-        const float PowerPerPixel = 0.08f;
+        const float PowerPerPixel = 0.075f;
+
+        public static float PowerForDragDistance(float distance) => Mathf.Clamp(distance * PowerPerPixel, 0f, MaxPower);
 
         public bool WantsShoot { get; private set; }
 
@@ -24,6 +26,15 @@ namespace CushionChallenge.Gameplay
         {
             normalized = MaxPower <= 0f ? 0f : Mathf.Clamp01(_charge / MaxPower);
             return _player != null && _dragging;
+        }
+
+        // Capture/fixture helper: same injected power_normalized path GMS parity runners use.
+        public void ApplyCaptureDrag(Vector2 roomPointer)
+        {
+            if (_player == null)
+                return;
+            _dragging = true;
+            _charge = PowerForDragDistance(Vector2.Distance(roomPointer, (Vector2)_player.transform.position));
         }
 
         bool _dragging;
@@ -74,7 +85,7 @@ namespace CushionChallenge.Gameplay
             if (_dragging && mouse.leftButton.isPressed)
             {
                 var dist = Vector2.Distance(roomMouse, playerPos);
-                _charge = Mathf.Clamp(dist * PowerPerPixel, 0f, MaxPower);
+                _charge = PowerForDragDistance(dist);
             }
 
             if (_dragging && mouse.leftButton.wasReleasedThisFrame)

@@ -330,11 +330,7 @@ namespace CushionChallenge.UI
                 var state = index >= invLength
                     ? GameMakerUiButtonState.Disabled
                     : GameMakerUiButton.Resolve(hover, _ui.Press.IsPressed("inv" + index));
-                var slotTint = state == GameMakerUiButtonState.Disabled ? new Color(1, 1, 1, 0.45f)
-                    : state == GameMakerUiButtonState.Hover ? new Color(1f, 1f, 0.8f) : Color.white;
-                var slotDraw = slot;
-                if (state == GameMakerUiButtonState.Pressed) slotDraw.position += new Vector2(3, 3);
-                _draw.DrawStretched(_view.inventorySlotSprite, slotDraw, slotTint);
+                _draw.Button("", slot, state);
                 if (index < invLength)
                     DrawItemIcon(slot, rules.Inventory[index]);
             }

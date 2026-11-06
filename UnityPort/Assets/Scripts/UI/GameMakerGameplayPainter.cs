@@ -65,13 +65,12 @@ namespace CushionChallenge.UI
         public void DrawSolidRect(float left, float top, float right, float bottom, Color color) => _layer.shapes.Rectangle(left, top, right - left, bottom - top, color);
         public void DrawRoundRect(float l, float t, float r, float b, Color color, bool outlineOnly)
         {
-            if (!outlineOnly) DrawSolidRect(l, t, r, b, color);
-            else DrawOutlineRect(l, t, r, b, color);
+            _layer.shapes.RoundRectangle(l, t, r - l, b - t, color, outlineOnly);
         }
         public void DrawOutlineRect(float l, float t, float r, float b, Color color)
         {
-            DrawSolidRect(l, t, r, t + 2, color); DrawSolidRect(l, b - 2, r, b, color);
-            DrawSolidRect(l, t, l + 2, b, color); DrawSolidRect(r - 2, t, r, b, color);
+            DrawSolidRect(l, t, r, t + 1, color); DrawSolidRect(l, b - 1, r, b, color);
+            DrawSolidRect(l, t + 1, l + 1, b - 1, color); DrawSolidRect(r - 1, t + 1, r, b - 1, color);
         }
         public void DrawLine(float x0, float y0, float x1, float y1, float width, Color color) => _layer.shapes.Line(x0, y0, x1, y1, width, color);
 
