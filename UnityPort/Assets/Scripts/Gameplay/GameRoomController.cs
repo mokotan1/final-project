@@ -11,6 +11,7 @@ using UnityEngine.InputSystem;
 
 namespace CushionChallenge.Gameplay
 {
+    [DefaultExecutionOrder(-150)]
     public class GameRoomController : MonoBehaviour
     {
         [SerializeField] Sprite tableSprite;
@@ -20,6 +21,7 @@ namespace CushionChallenge.Gameplay
 
         public GameModeKind Mode { get; private set; } = GameModeKind.Endless;
         public StoryVersusSession StorySession => _story;
+        public bool DialogueInputConsumed { get; private set; }
         public EndlessRulesEngine EndlessRules => _rules;
         EndlessRulesEngine _rules = new();
         StoryVersusSession _story = new();
@@ -108,6 +110,8 @@ namespace CushionChallenge.Gameplay
             _shop = StoryShopPanel.Create(transform);
             _shop.gameObject.SetActive(false);
             _result = MatchResultPanel.Create(transform, ReturnToMenu);
+            SettingsPanel.Create(transform);
+            gameObject.AddComponent<GameMakerAudioDebugPanel>();
             RefreshHud();
         }
 
@@ -482,6 +486,14 @@ namespace CushionChallenge.Gameplay
 
         void Update()
         {
+            if (SettingsPanel.IsOpen) return;
+            if (_storyMode && _story.MatchOver && _story.IntroMatch)
+            {
+                if (Keyboard.current?.enterKey.wasPressedThisFrame == true
+                    || Mouse.current?.leftButton.wasPressedThisFrame == true)
+                    ReturnToMenu();
+                return;
+            }
             TickRuleContactLocks();
             if (_storyMode)
             {
@@ -494,7 +506,7 @@ namespace CushionChallenge.Gameplay
             UpdateDialogueDisplay();
             TrySpawnPendingFouls();
             ShowResultIfReady();
-            HandleShopInput();
+            HandleDialogueInput();
             HandleEndlessPlaceMode();
             HandleStoryPlaceMode();
             HandleEndlessItemKeys();
@@ -567,15 +579,8 @@ namespace CushionChallenge.Gameplay
         {
             if (_dialogue == null)
                 return;
-            if (_storyMode && _story.Dialogue.TryGetDisplay(out var speaker, out var text))
-            {
-                if (!_story.FiftyRoundMatch || !_story.IntroMatch)
-                    _dialogue.Show(speaker, text);
-                else
-                    _dialogue.Hide();
-            }
-            else if (!_storyMode || !_story.Dialogue.HasVisibleDialogue)
-                _dialogue.Hide();
+            // Both story HUD branches are now presented by the saved GameplayCanvas.
+            _dialogue.Hide();
         }
 
         void ShowResultIfReady()
@@ -584,10 +589,7 @@ namespace CushionChallenge.Gameplay
                 return;
             if (_storyMode)
             {
-                if (!_story.MatchOver || _story.Dialogue.HasVisibleDialogue)
-                    return;
-                _result.ShowStory(_story);
-                _resultShown = true;
+                // The intro has a bottom strip; VERIFY draws its winner in the HUD.
                 return;
             }
 
@@ -597,21 +599,17 @@ namespace CushionChallenge.Gameplay
             _resultShown = true;
         }
 
-        void HandleShopInput()
+        void HandleDialogueInput()
         {
-            if (!_storyMode || !_story.IsHumanTurn())
-                return;
+            DialogueInputConsumed = false;
+            if (!_storyMode) return;
             var kb = Keyboard.current;
-            if (kb == null)
-                return;
-            if (kb.digit1Key.wasPressedThisFrame)
-                TryStoryPurchase(GameItemKind.Move);
-            if (kb.digit2Key.wasPressedThisFrame)
-                TryStoryPurchase(GameItemKind.RiskShot);
-            if (kb.digit3Key.wasPressedThisFrame)
-                TryStoryPurchase(GameItemKind.RemoveFoul);
-            if (kb.spaceKey.wasPressedThisFrame)
+            if (_story.Dialogue.SkippableActive && (kb?.enterKey.wasPressedThisFrame == true
+                || Mouse.current?.leftButton.wasPressedThisFrame == true))
+            {
+                DialogueInputConsumed = true;
                 _story.Dialogue.Skip();
+            }
         }
 
         void TryStoryPurchase(GameItemKind item)
@@ -658,7 +656,7 @@ namespace CushionChallenge.Gameplay
 
         public bool TryStoryShopPurchase(GameItemKind item)
         {
-            if (!_storyMode || !_story.IsHumanTurn())
+            if (!_storyMode || DialogueInputConsumed || !_story.IsHumanTurn())
                 return false;
             if (!_story.TryPurchaseItem(item, true))
                 return false;
@@ -683,7 +681,7 @@ namespace CushionChallenge.Gameplay
 
         void HandleStoryPlaceMode()
         {
-            if (!_storyMode || !_story.PlaceMode)
+            if (!_storyMode || !_story.PlaceMode || DialogueInputConsumed || _story.InputLocked())
                 return;
             TryPlaceBall(_playerBall, pos =>
             {
@@ -880,6 +878,7 @@ namespace CushionChallenge.Gameplay
 
         bool CanAcceptInput()
         {
+            if (SettingsPanel.IsOpen || DialogueInputConsumed) return false;
             if (_resultShown)
                 return false;
             if (_storyMode)

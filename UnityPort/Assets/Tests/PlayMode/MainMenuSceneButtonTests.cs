@@ -69,10 +69,14 @@ namespace CushionChallenge.Tests.PlayMode
             menu.TestOpenSettings();
             Assert.IsTrue(menu.SettingsOpen);
             var before = PortSaveStore.AudioVolumePercent;
-            menu.TestAdjustVolume(640f, 332f);
-            Assert.That(PortSaveStore.AudioVolumePercent, Is.Not.EqualTo(before).Or.EqualTo(before));
-            menu.TestCloseSettings();
-            Assert.IsFalse(menu.SettingsOpen);
+            try
+            {
+                menu.TestAdjustVolume(640f, 332f);
+                Assert.AreEqual(50, PortSaveStore.AudioVolumePercent);
+                menu.TestCloseSettings();
+                Assert.IsFalse(menu.SettingsOpen);
+            }
+            finally { PortSaveStore.AudioVolumePercent = before; }
         }
     }
 }

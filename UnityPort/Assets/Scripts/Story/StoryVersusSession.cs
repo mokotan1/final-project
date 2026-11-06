@@ -32,6 +32,15 @@ namespace CushionChallenge.Story
         public int PlayerScore { get; private set; }
         public int AiScore { get; private set; }
         public int CompletedPairs { get; private set; }
+        public int PlayerChances { get; private set; } = 3;
+        public int AiChances { get; private set; } = 3;
+        public int LastAiPredictedCushions { get; set; } = -1;
+        public int LastAiActualCushions { get; private set; } = -1;
+        public int LastAiPoints { get; private set; }
+        public bool LastAiFoul { get; private set; }
+        public bool LastAiHasResult { get; private set; }
+        public string TurnSkipMessage { get; private set; } = "";
+        public float TurnSkipSeconds { get; private set; }
         public StoryTurnSide CurrentTurn { get; private set; } = StoryTurnSide.Player;
         public bool MatchOver { get; private set; }
         public int Winner { get; private set; } = -1;
@@ -89,6 +98,12 @@ namespace CushionChallenge.Story
             PlayerScore = 0;
             AiScore = 0;
             CompletedPairs = 0;
+            PlayerChances = AiChances = 3;
+            LastAiPredictedCushions = LastAiActualCushions = -1;
+            LastAiPoints = 0;
+            LastAiFoul = LastAiHasResult = false;
+            TurnSkipMessage = "";
+            TurnSkipSeconds = 0;
             BreakPending = true;
             BreakAssignDialoguePending = IntroMatch;
             BreakFollowupAiPending = false;
@@ -133,6 +148,7 @@ namespace CushionChallenge.Story
 
         public void Tick(float deltaSeconds)
         {
+            TurnSkipSeconds = Mathf.Max(0, TurnSkipSeconds - deltaSeconds);
             Dialogue.Tick(deltaSeconds);
             if (_itemMessageSeconds > 0f)
             {
@@ -153,7 +169,7 @@ namespace CushionChallenge.Story
         }
 
         public bool InputLocked() =>
-            MatchOver || TurnBannerPending
+            MatchOver || TurnBannerPending || Dialogue.HasVisibleDialogue
             || StoryVersusBreakRules.InputLockedByBreakAssign(FiftyRoundMatch && IntroMatch, BreakAssignDialoguePending);
 
         public bool IsHumanTurn() =>
@@ -238,6 +254,13 @@ namespace CushionChallenge.Story
             var foul = ShotPenalized;
             var wasBreak = FiftyRoundMatch && ShotIsBreak;
             var recoveryRiskShot = shotTurn == StoryTurnSide.Ai && AiRecoveryRiskPending && RiskShotActive;
+            if (shotTurn == StoryTurnSide.Ai)
+            {
+                LastAiActualCushions = ShotCushionCount;
+                LastAiPoints = points;
+                LastAiFoul = foul;
+                LastAiHasResult = true;
+            }
 
             if (ShotScored && !ShotPenalized)
                 AddScore(shotTurn, ShotPendingPoints);

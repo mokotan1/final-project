@@ -89,6 +89,7 @@ namespace CushionChallenge.Gameplay
 
         bool CanDragCue()
         {
+            if (SettingsPanel.IsOpen) return false;
             if (_room == null)
                 return true;
             if (_room.StorySession != null && _room.Mode == GameModeKind.StoryFiftyRound)

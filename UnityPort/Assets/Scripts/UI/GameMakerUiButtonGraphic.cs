@@ -16,9 +16,9 @@ namespace CushionChallenge.UI
         [SerializeField] Image _innerBorder;
         [SerializeField] Text _label;
 
-        float _bw;
-        float _bh;
-        bool _dark;
+        [SerializeField] float _bw;
+        [SerializeField] float _bh;
+        [SerializeField] bool _dark;
 
         public void Configure(float x, float y, float bw, float bh, bool dark, string labelText)
         {
@@ -29,9 +29,9 @@ namespace CushionChallenge.UI
             if (_label != null)
             {
                 _label.text = labelText;
-                _label.fontSize = bh <= GameMakerUiButton.SmallH ? 22 : 33;
+                _label.fontSize = bh <= GameMakerUiButton.SmallH ? 32 : 48;
                 if (bw <= 80f)
-                    _label.fontSize = 11;
+                    _label.fontSize = 16;
             }
 
             Apply(GameMakerUiButtonState.Idle);
@@ -59,7 +59,7 @@ namespace CushionChallenge.UI
             SetRect(_mid, bx + 5f, by + 5f, bx + _bw - 5f, by + _bh - 5f, new Color(38f / 255f, 27f / 255f, 17f / 255f), groupAlpha);
             SetRect(_fill, bx + 9f, by + 9f, bx + _bw - 9f, by + _bh - 9f, fill, groupAlpha);
             var inner = state is GameMakerUiButtonState.Hover or GameMakerUiButtonState.Selected ? Color.white : Brass;
-            SetRect(_innerBorder, bx + 13f, by + 13f, bx + _bw - 13f, by + _bh - 13f, inner, groupAlpha * 0.35f);
+            SetRect(_innerBorder, bx + 13f, by + 13f, bx + _bw - 13f, by + _bh - 13f, inner, groupAlpha);
 
             if (_label != null)
             {

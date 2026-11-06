@@ -107,9 +107,10 @@ namespace CushionChallenge.UI
             var tex = sprite.texture;
             if (tex == null)
                 return false;
-            var frameArea = sprite.rect.width * sprite.rect.height;
-            var texArea = tex.width * tex.height;
-            return frameArea < texArea * 0.25f;
+            // Menu light layers are full 1280x720 canvases even when Unity keeps a tight mesh.
+            // Dialogue sheets contain genuine frame cells; area heuristics misclassify their 1/6 cells.
+            return tex.width == 1280 && tex.height == 720
+                && sprite.name.StartsWith("spr_menu_", System.StringComparison.Ordinal);
         }
 
         public static Rect GmsPartToTextureRect(float textureHeight, Rect partPixelsGms) =>

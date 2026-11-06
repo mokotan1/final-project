@@ -12,6 +12,8 @@ namespace CushionChallenge.Tests.PlayMode
         [UnityTest]
         public IEnumerator BallDisplayTracksGameMakerCoordinatesWithoutMovingPhysics()
         {
+            SessionRequest.PendingMode = Core.GameModeKind.StoryFiftyRound;
+            SessionRequest.StoryIntroMatch = false;
             SceneManager.LoadScene("GamePlay", LoadSceneMode.Single);
             yield return null;
             var room = Object.FindFirstObjectByType<GameRoomController>();

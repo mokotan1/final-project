@@ -37,18 +37,19 @@ namespace CushionChallenge.Editor
         [InitializeOnLoadMethod]
         static void RegisterHooks()
         {
-            EditorSceneManager.sceneOpened += (_, _) => ValidateIfMainMenu();
+            EditorSceneManager.sceneOpened += (_, _) => ValidateIfPortScene();
             EditorApplication.playModeStateChanged += change =>
             {
                 if (change == PlayModeStateChange.ExitingEditMode)
-                    ValidateIfMainMenu();
+                    ValidateIfPortScene();
             };
         }
 
-        static void ValidateIfMainMenu()
+        static void ValidateIfPortScene()
         {
             var scene = EditorSceneManager.GetActiveScene();
-            if (!scene.path.EndsWith("MainMenu.unity", System.StringComparison.OrdinalIgnoreCase))
+            if (!scene.path.EndsWith("MainMenu.unity", System.StringComparison.OrdinalIgnoreCase)
+                && !scene.path.EndsWith("GamePlay.unity", System.StringComparison.OrdinalIgnoreCase))
                 return;
             ValidateFromMenu();
         }
@@ -83,6 +84,24 @@ namespace CushionChallenge.Editor
                         scanned++;
                         if (sr.sprite == null && sr.enabled)
                             issues.Add($"{path} :: SpriteRenderer '{GetPath(root.transform, sr.transform)}'");
+                    }
+                    foreach (var raw in root.GetComponentsInChildren<RawImage>(true))
+                    {
+                        scanned++;
+                        if (raw.texture == null) issues.Add($"{path} :: RawImage '{GetPath(root.transform, raw.transform)}'");
+                    }
+                    foreach (var component in root.GetComponentsInChildren<MonoBehaviour>(true))
+                    {
+                        if (component == null) { issues.Add($"{path} :: Missing MonoBehaviour"); continue; }
+                        var serialized = new SerializedObject(component);
+                        var property = serialized.GetIterator();
+                        while (property.NextVisible(true))
+                        {
+                            if (property.propertyType != SerializedPropertyType.ObjectReference || property.type != "PPtr<Sprite>") continue;
+                            scanned++;
+                            if (property.objectReferenceValue == null)
+                                issues.Add($"{path} :: {component.GetType().Name}.{property.propertyPath}");
+                        }
                     }
                 }
                 finally

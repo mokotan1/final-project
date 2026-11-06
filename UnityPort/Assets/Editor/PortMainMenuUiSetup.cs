@@ -29,7 +29,7 @@ namespace CushionChallenge.Editor
             }
 
             var resourcesPrefab = resourcesDir + "/MainMenuCanvas.prefab";
-            AssetDatabase.CopyAsset(PrefabPath, resourcesPrefab);
+            PrefabUtility.SaveAsPrefabAsset(root, resourcesPrefab);
 
             WireMainMenuScene(prefab);
             AssetDatabase.SaveAssets();
@@ -221,6 +221,7 @@ namespace CushionChallenge.Editor
             go.transform.SetParent(parent, false);
             go.transform.SetAsFirstSibling();
             var img = go.AddComponent<Image>();
+            img.sprite = PortSettingsUiSetup.WhiteSprite();
             img.color = Color.black;
             img.raycastTarget = false;
             return img;
@@ -246,6 +247,7 @@ namespace CushionChallenge.Editor
         static Image Solid(Transform parent, string name, float x, float y, float w, float h, Color color)
         {
             var img = Box(parent, name, x, y, w, h).gameObject.AddComponent<Image>();
+            img.sprite = PortSettingsUiSetup.WhiteSprite();
             img.color = color;
             img.raycastTarget = false;
             return img;
@@ -276,6 +278,16 @@ namespace CushionChallenge.Editor
             var go = Box(parent, name, drawX, drawY, gmsPart.width * sx, gmsPart.height * sy).gameObject;
             var part = go.AddComponent<GameMakerMenuPartImage>();
             part.Setup(LoadEditorPartCanvas(path), gmsPart, drawX, drawY, sx, sy);
+            if (path.StartsWith("GameArt/Menu/"))
+            {
+                // Menu part draws address the full source canvas, never its tight Sprite mesh bounds.
+                var raw = go.GetComponent<RawImage>();
+                var texture = AssetDatabase.LoadAssetAtPath<Texture2D>($"Assets/Resources/{path}.png");
+                raw.texture = texture;
+                raw.uvRect = new Rect(gmsPart.x / texture.width,
+                    (texture.height - gmsPart.yMax) / texture.height,
+                    gmsPart.width / texture.width, gmsPart.height / texture.height);
+            }
             return part;
         }
 
@@ -336,6 +348,7 @@ namespace CushionChallenge.Editor
         static Image LayerImage(Transform parent, string name)
         {
             var img = Box(parent, name, 0, 0, 10, 10).gameObject.AddComponent<Image>();
+            img.sprite = PortSettingsUiSetup.WhiteSprite();
             img.raycastTarget = false;
             return img;
         }
@@ -346,6 +359,8 @@ namespace CushionChallenge.Editor
             var text = rt.gameObject.AddComponent<Text>();
             GameUiFonts.Apply(text, true);
             text.alignment = TextAnchor.MiddleCenter;
+            text.verticalOverflow = VerticalWrapMode.Overflow;
+            text.horizontalOverflow = HorizontalWrapMode.Overflow;
             text.raycastTarget = false;
             GameMakerMenuUiRect.Place(rt, 0, 0, 200, 40);
             return text;
@@ -353,14 +368,16 @@ namespace CushionChallenge.Editor
 
         static Text MenuText(Transform parent, string name, float x, float y, int scale, Color color, bool bold)
         {
-            var rt = Box(parent, name, x - 200, y - 20, 400, 40);
+            var rt = Box(parent, name, x - 300, y - 60, 600, 120);
             var text = rt.gameObject.AddComponent<Text>();
             GameUiFonts.Apply(text, bold);
             text.fontSize = GameMakerMenuUiRect.MenuFontSize(scale);
             text.color = color;
             text.alignment = TextAnchor.MiddleCenter;
+            text.verticalOverflow = VerticalWrapMode.Overflow;
+            text.horizontalOverflow = HorizontalWrapMode.Overflow;
             text.raycastTarget = false;
-            GameMakerMenuUiRect.Place(rt, x - 200, y - 20, 400, 40);
+            GameMakerMenuUiRect.Place(rt, x - 300, y - 60, 600, 120);
             return text;
         }
 

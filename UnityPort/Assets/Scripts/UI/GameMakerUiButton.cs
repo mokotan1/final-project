@@ -101,6 +101,12 @@ namespace CushionChallenge.UI
             return action;
         }
 
+        public void Cancel()
+        {
+            PressFrames = 0;
+            PressAction = "";
+        }
+
         public bool IsPressed(string action) => PressFrames > 0 && PressAction == action;
     }
 }

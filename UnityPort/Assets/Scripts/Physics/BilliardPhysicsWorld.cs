@@ -37,6 +37,7 @@ namespace CushionChallenge.Physics
 
         void FixedUpdate()
         {
+            if (UI.SettingsPanel.IsOpen) return;
             var balls = FindObjectsByType<BilliardBallMotor>(FindObjectsSortMode.None);
             if (balls.Length == 0)
                 return;

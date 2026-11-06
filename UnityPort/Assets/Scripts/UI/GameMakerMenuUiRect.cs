@@ -26,6 +26,7 @@ namespace CushionChallenge.UI
             return rt;
         }
 
-        public static int MenuFontSize(int gmsScale) => Mathf.RoundToInt(11f * gmsScale);
+        // GMS font_add takes points; Unity Text takes pixels (Windows 96 DPI / 72 points).
+        public static int MenuFontSize(int gmsScale) => 16 * gmsScale;
     }
 }

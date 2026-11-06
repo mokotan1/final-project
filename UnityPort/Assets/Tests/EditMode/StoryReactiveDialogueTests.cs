@@ -32,17 +32,21 @@ namespace CushionChallenge.Tests
             var session = new StoryVersusSession();
             session.BeginFiftyRoundMatch();
             session.AssignBreakBreaker(StoryTurnSide.Ai);
+            Assert.IsTrue(session.TryShowBreakAssignDialogue());
+            session.Dialogue.Skip();
             Assert.IsTrue(session.TryBeginShot(StoryTurnSide.Ai));
             session.OnTargetHit();
             session.EndShot();
             session.Tick(StoryConstants.TurnBannerSeconds + 0.1f);
             Assert.AreEqual(StoryTurnSide.Player, session.CurrentTurn);
+            while (session.Dialogue.Skip()) { }
 
             Assert.IsTrue(session.TryBeginShot(StoryTurnSide.Player));
             session.OnTargetHit();
             session.EndShot();
             session.Tick(StoryConstants.TurnBannerSeconds + 0.1f);
             Assert.AreEqual(StoryTurnSide.Ai, session.CurrentTurn);
+            while (session.Dialogue.Skip()) { }
 
             Assert.IsTrue(session.TryBeginShot(StoryTurnSide.Ai));
             session.OnTargetHit();

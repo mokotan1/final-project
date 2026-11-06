@@ -31,6 +31,7 @@ namespace CushionChallenge.UI
 
         void Update()
         {
+            if (SettingsPanel.IsOpen) return;
             if (_room == null)
                 return;
             Fx.Tick();
@@ -39,6 +40,13 @@ namespace CushionChallenge.UI
                 UiMessageTimerFrames--;
                 if (UiMessageTimerFrames <= 0)
                     UiMessage = "";
+            }
+
+            if (_room.Mode == GameModeKind.StoryFiftyRound
+                && (_room.DialogueInputConsumed || _room.StorySession.InputLocked()))
+            {
+                Press.Cancel();
+                return;
             }
 
             var ready = Press.PressTick();
@@ -136,7 +144,7 @@ namespace CushionChallenge.UI
         void HandleStoryShopInput()
         {
             var story = _room.StorySession;
-            if (story == null || story.MatchOver || !story.IsHumanTurn() || story.InputLocked())
+            if (story == null || !story.IntroMatch || story.MatchOver || !story.IsHumanTurn() || story.InputLocked())
                 return;
 
             var kb = Keyboard.current;
@@ -240,6 +248,9 @@ namespace CushionChallenge.UI
 
         public bool BlocksCueDrag()
         {
+            if (SettingsPanel.IsOpen) return true;
+            if (_room != null && (_room.DialogueInputConsumed
+                || _room.Mode == GameModeKind.StoryFiftyRound && _room.StorySession.InputLocked())) return true;
             if (_room == null)
                 return false;
             if (_room.Mode == GameModeKind.StoryFiftyRound)
@@ -269,13 +280,13 @@ namespace CushionChallenge.UI
 
         public void OnEndlessCushionHit(Vector2 roomPos, int count, bool risk)
         {
-            var gui = GameMakerDisplay.ToDisplay(roomPos);
+            var gui = roomPos;
             Fx.AddCushionHit(gui.x, gui.y, count, risk);
         }
 
         public void OnEndlessTargetHit(Vector2 roomPos, int creditedGain, int cushionCount, bool riskActive, int scoreBefore)
         {
-            var gui = GameMakerDisplay.ToDisplay(roomPos);
+            var gui = roomPos;
             var mult = riskActive ? Mathf.Pow(10f, cushionCount) : Mathf.Pow(2f, cushionCount);
             Fx.AddPayout(gui.x, gui.y, creditedGain, mult);
             if (creditedGain >= 1000)
@@ -284,7 +295,7 @@ namespace CushionChallenge.UI
 
         public void OnEndlessFoulHit(Vector2 roomPos, bool riskActive, int score, int pending)
         {
-            var gui = GameMakerDisplay.ToDisplay(roomPos);
+            var gui = roomPos;
             var from = riskActive ? score + pending : pending;
             Fx.StartScoreVoid(from, gui.x, gui.y);
         }

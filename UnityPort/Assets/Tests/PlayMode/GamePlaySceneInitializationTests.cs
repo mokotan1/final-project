@@ -18,10 +18,14 @@ namespace CushionChallenge.Tests.PlayMode
             SceneManager.LoadScene("GamePlay", LoadSceneMode.Single);
             yield return null;
             var room = Object.FindFirstObjectByType<GameRoomController>();
+            Assert.IsNotNull(room);
+            var visibleSpriteCount = 0;
             foreach (var renderer in room.GetComponentsInChildren<SpriteRenderer>(true))
             {
-                if (renderer.sprite == null)
+                // Ball physics roots keep a disabled source sprite. GmVisual is what is drawn.
+                if (renderer.sprite == null || !renderer.enabled || !renderer.gameObject.activeInHierarchy)
                     continue;
+                visibleSpriteCount++;
                 Assert.IsNotNull(renderer.sharedMaterial, renderer.gameObject.name);
                 var shaderName = renderer.sharedMaterial.shader.name;
                 Assert.That(
@@ -30,6 +34,21 @@ namespace CushionChallenge.Tests.PlayMode
                     Is.True,
                     renderer.gameObject.name);
             }
+            Assert.Greater(visibleSpriteCount, 1, "table and visible ball artwork must be checked");
+            var visibleBallCount = 0;
+            foreach (var ball in room.GetComponentsInChildren<BilliardBallView>())
+            {
+                var visual = ball.transform.Find("GmVisual");
+                Assert.IsNotNull(visual, ball.name);
+                var renderer = visual.GetComponent<SpriteRenderer>();
+                Assert.IsTrue(renderer.enabled, ball.name);
+                Assert.IsNotNull(renderer.sprite, ball.name);
+                Assert.AreEqual("CushionChallenge/GameMakerBallScroll", renderer.sharedMaterial.shader.name, ball.name);
+                Assert.AreSame(Resources.Load<Material>("GameArt/GameMakerBallScroll"), renderer.sharedMaterial,
+                    "serialized resource keeps the custom shader reachable in a standalone player");
+                visibleBallCount++;
+            }
+            Assert.Greater(visibleBallCount, 0, "at least one rendered ball must be checked");
         }
 
         [UnityTest]
@@ -78,6 +97,9 @@ namespace CushionChallenge.Tests.PlayMode
             var cueRenderer = cueVisual.GetComponent<SpriteRenderer>();
             Assert.IsNotNull(cueRenderer, "cue renderer");
             Assert.IsNotNull(cueRenderer.sprite, "cue sprite");
+            Assert.That(cueRenderer.sprite.rect, Is.EqualTo(new Rect(0, 0, 220, 16)), "Full GMS spr_cue frame, without automatic crop");
+            Assert.That(cueRenderer.sprite.pivot.x, Is.EqualTo(0f).Within(0.001f), "GMS cue origin x");
+            Assert.That(cueRenderer.sprite.pivot.y, Is.EqualTo(8f).Within(0.001f), "GMS cue origin y");
             Assert.IsTrue(cueRenderer.enabled, "cue visible when balls stopped");
             var tableOrder = room.transform.Find("Table").GetComponent<SpriteRenderer>().sortingOrder;
             Assert.Greater(cueRenderer.sortingOrder, tableOrder, "cue draw order above table");
@@ -96,6 +118,7 @@ namespace CushionChallenge.Tests.PlayMode
                 Assert.IsNotNull(sprite.sprite, ball.name + " sprite");
                 Assert.That(sprite.bounds.size.x, Is.EqualTo(36f).Within(0.1f), ball.name + " width");
                 Assert.Greater(sprite.sortingOrder, table.sortingOrder, ball.name + " sorting");
+                Assert.Greater(cueRenderer.sortingOrder, sprite.sortingOrder, "cue above " + ball.name);
             }
         }
 

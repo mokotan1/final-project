@@ -7,6 +7,25 @@ namespace CushionChallenge.Tests.EditMode
 {
     public class GameMakerGuiMatrixTests
     {
+        [TestCase(1280, 720, 640f, 212f)]
+        [TestCase(1920, 1080, 960f, 318f)]
+        [TestCase(1920, 1200, 960f, 378f)]
+        [TestCase(1024, 510, 512f, 150.16667f)]
+        public void ScreenToGui_UsesCurrentLetterboxWithoutOnGui(int width, int height, float x, float y)
+        {
+            GameMakerMenuScreenSize.SetCaptureSize(width, height);
+            try
+            {
+                var gui = GameMakerGuiMatrix.ScreenToGui(new Vector2(x, y));
+                Assert.That(gui.x, Is.EqualTo(640f).Within(0.001f));
+                Assert.That(gui.y, Is.EqualTo(508f).Within(0.001f));
+                Assert.True(GameMakerUiLayout.HitRect(new Rect(520, 478, 240, 60), gui), "RESUME hit box");
+                var outside = GameMakerGuiMatrix.ScreenToGui(new Vector2(0, height));
+                Assert.False(GameMakerUiLayout.HitRect(GameMakerUiLayout.StoryShopStripRect(1280), outside));
+            }
+            finally { GameMakerMenuScreenSize.ClearCaptureSize(); }
+        }
+
         [Test]
         public void Letterbox_1920x1080_UsesUniformScaleAndCentering()
         {

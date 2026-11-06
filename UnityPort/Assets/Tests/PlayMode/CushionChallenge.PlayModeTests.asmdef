@@ -2,7 +2,8 @@
     "name": "CushionChallenge.PlayModeTests",
     "rootNamespace": "CushionChallenge.Tests.PlayMode",
     "references": [
-        "CushionChallenge"
+        "CushionChallenge",
+        "Unity.InputSystem"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

@@ -59,6 +59,8 @@ namespace CushionChallenge.Story
             if (pick.Power <= 0f)
                 return new TurnPlan { PassTurn = true };
 
+            story.LastAiPredictedCushions = pick.Cushions;
+
             var dir = pick.DirectionDeg;
             if (story.AiDifficultyTier() == 0 && !story.AiRecoveryRiskPending)
                 dir += UnityEngine.Random.Range(-6f, 6f);

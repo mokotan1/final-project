@@ -45,7 +45,7 @@ namespace CushionChallenge.Gameplay
             if (mat != null)
                 _renderer.sharedMaterial = mat;
 
-            _renderer.sortingOrder = 2;
+            _renderer.sortingOrder = 3;
         }
 
         void LateUpdate()
@@ -71,6 +71,10 @@ namespace CushionChallenge.Gameplay
 
             var player = _aim.Player;
             if (player == null)
+                return false;
+
+            if (_room != null && (_room.Mode == GameModeKind.StoryFiftyRound
+                ? _room.StorySession.MatchOver : _room.EndlessRules.GameOver))
                 return false;
 
             if (!AllBallsStopped())

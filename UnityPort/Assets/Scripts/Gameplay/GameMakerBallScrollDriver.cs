@@ -10,7 +10,6 @@ namespace CushionChallenge.Gameplay
     {
         static readonly int ScrollId = Shader.PropertyToID("_Scroll");
         static readonly int UvBoundsId = Shader.PropertyToID("_UVBounds");
-        static Material _sharedMaterial;
 
         BilliardBallMotor _motor;
         SpriteRenderer _renderer;
@@ -20,15 +19,14 @@ namespace CushionChallenge.Gameplay
 
         public void Bind(SpriteRenderer renderer)
         {
-            _renderer = renderer;
-            if (_sharedMaterial == null)
-            {
-                var shader = Shader.Find("CushionChallenge/GameMakerBallScroll");
-                _sharedMaterial = new Material(shader);
-            }
-
-            _renderer.sharedMaterial = _sharedMaterial;
+            // A serialized Resources material retains its shader in standalone builds.
+            // Shader.Find alone works in the Editor but permits player shader stripping.
+            var material = Resources.Load<Material>("GameArt/GameMakerBallScroll");
+            if (material == null)
+                throw new System.InvalidOperationException("Missing GameArt/GameMakerBallScroll material.");
+            renderer.sharedMaterial = material;
             _block ??= new MaterialPropertyBlock();
+            _renderer = renderer;
         }
 
         void Awake() => _motor = GetComponent<BilliardBallMotor>();
@@ -39,7 +37,7 @@ namespace CushionChallenge.Gameplay
                 return;
 
             var circumference = Mathf.PI * 2f * GameConstants.BallRadius;
-            if (circumference > 0.0001f)
+            if (circumference > 0.0001f && !UI.SettingsPanel.IsOpen)
             {
                 _scroll.x += ScrollStrength * _motor.Velocity.x / circumference;
                 _scroll.y += ScrollStrength * _motor.Velocity.y / circumference;
@@ -59,7 +57,6 @@ namespace CushionChallenge.Gameplay
             _renderer.GetPropertyBlock(_block);
             _block.SetVector(ScrollId, new Vector4(_scroll.x, _scroll.y, 0f, 0f));
             _block.SetVector(UvBoundsId, uvBounds);
-            _block.SetColor("_Color", _renderer.color);
             _renderer.SetPropertyBlock(_block);
         }
     }

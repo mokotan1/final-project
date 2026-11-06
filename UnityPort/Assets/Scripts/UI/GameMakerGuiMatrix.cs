@@ -25,11 +25,11 @@ namespace CushionChallenge.UI
 
         public static Scope Begin(out Rect guiViewport)
         {
-            var sw = Screen.width;
-            var sh = Screen.height;
-            Scale = Mathf.Min(sw / GuiWidth, sh / GuiHeight);
-            OffsetX = (sw - GuiWidth * Scale) * 0.5f;
-            OffsetY = (sh - GuiHeight * Scale) * 0.5f;
+            GameMakerMenuScreenSize.Get(out var sw, out var sh);
+            ComputeLetterbox(sw, sh, out var scale, out var offsetX, out var offsetY);
+            Scale = scale;
+            OffsetX = offsetX;
+            OffsetY = offsetY;
             var previous = GUI.matrix;
             GUI.matrix = Matrix4x4.TRS(new Vector3(OffsetX, OffsetY, 0f), Quaternion.identity,
                 new Vector3(Scale, Scale, 1f));
@@ -39,8 +39,10 @@ namespace CushionChallenge.UI
 
         public static Vector2 ScreenToGui(Vector2 screenPosition)
         {
-            var yDown = Screen.height - screenPosition.y;
-            return new Vector2((screenPosition.x - OffsetX) / Scale, (yDown - OffsetY) / Scale);
+            // uGUI does not call Begin; derive the inverse from the current layout size on every input read.
+            GameMakerMenuScreenSize.Get(out var sw, out var sh);
+            ComputeLetterbox(sw, sh, out var scale, out var offsetX, out var offsetY);
+            return new Vector2((screenPosition.x - offsetX) / scale, (sh - screenPosition.y - offsetY) / scale);
         }
 
         public static void ComputeLetterbox(int screenWidth, int screenHeight, out float scale, out float offsetX,

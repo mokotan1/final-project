@@ -19,7 +19,7 @@ namespace CushionChallenge.Bootstrap
             cam.orthographic = true;
             cam.orthographicSize = GameConstants.TargetHeight * 0.5f;
             cam.transform.position = new Vector3(GameConstants.TargetWidth * 0.5f, GameConstants.TargetHeight * 0.5f, -10f);
-            cam.backgroundColor = Color.black;
+            cam.backgroundColor = new Color32(15, 15, 15, 255); // rm_game Background colour 0xff0f0f0f.
             return cam;
         }
 
@@ -30,6 +30,7 @@ namespace CushionChallenge.Bootstrap
             cam.orthographic = true;
             cam.orthographicSize = GameConstants.TargetHeight * 0.5f;
             cam.transform.position = new Vector3(GameConstants.TargetWidth * 0.5f, GameConstants.TargetHeight * 0.5f, -10f);
+            cam.backgroundColor = new Color32(15, 15, 15, 255);
             cam.backgroundColor = Color.black;
         }
     }
