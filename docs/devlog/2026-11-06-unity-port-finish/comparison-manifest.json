@@ -1,0 +1,149 @@
+[
+  {
+    "screen": "menu",
+    "captures": {
+      "gms": {
+        "file": "gms/menu.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "f1716f8f7bb139728f0a2f0a5463832b002976e23dfc4f66c8ae1279dde3b6e2"
+      },
+      "after": {
+        "file": "after/menu.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "3305962e5051405db506680ea0b041930967189837af7c13b18519f3cc910bb6"
+      }
+    }
+  },
+  {
+    "screen": "mode-select",
+    "captures": {
+      "gms": {
+        "file": "gms/mode-select.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "028f3ca223bf4272f66542fc9f1bb5465399fd0a2842e93f3e29fcca87c3dc66"
+      },
+      "after": {
+        "file": "after/mode-select.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "928d2ed9ee0fb655f8c3a16afbc2d495d188d961955ed7dd4ba19fddb21a0743"
+      }
+    }
+  },
+  {
+    "screen": "story-hud",
+    "captures": {
+      "gms": {
+        "file": "gms/story-hud.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "4becf22f7cca646ac2bc4e56cf67c5cd8f32606208d2e9a8e4841c31d07502cb"
+      },
+      "after": {
+        "file": "after/story-hud.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "6fdbccd12ddeea98af9f761397e55332c6cab0150cd37502a83baec90169e284"
+      }
+    }
+  },
+  {
+    "screen": "shop",
+    "captures": {
+      "gms": {
+        "file": "gms/shop.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "394e890dbb9c40cb9118de63f87ce4ea7e806b9b46e9ac829d48051afdb10e54"
+      },
+      "after": {
+        "file": "after/shop.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "f074b2475752f9a0de9734135eb3fb732fe780621d904c85a689af0b5fd279e7"
+      }
+    }
+  },
+  {
+    "screen": "inventory",
+    "captures": {
+      "gms": {
+        "file": "gms/inventory.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "53799d7155b0449978986ae896d4bc1318b1ea23f56ffeaee3a6774779a50f0d"
+      },
+      "after": {
+        "file": "after/inventory.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "1e9724b5df95f6a5ae42b735efa2127a095be11d57b9ac66822bcdcc7967fbf0"
+      }
+    }
+  },
+  {
+    "screen": "settings",
+    "captures": {
+      "gms": {
+        "file": "gms/settings.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "66fa2edf0c91e5b3c2f216c99b796c886fd7139cd74841d9f8cb0a72a4464019"
+      },
+      "after": {
+        "file": "after/settings.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "56807d3d475e5bd2772f4562acd019d91998da2500f1902ab2c5dae9951c5126"
+      }
+    }
+  },
+  {
+    "screen": "match-over",
+    "captures": {
+      "gms": {
+        "file": "gms/match-over.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "c0bcded99618398b5fbf1b3f738431af81ab338e0e4237eb0553552c59386f46"
+      },
+      "after": {
+        "file": "after/match-over.png",
+        "size": [
+          1280,
+          720
+        ],
+        "sha256": "9572560ea9cd6c1b28586794c4b8a606d52532498698c9b66f45951f1caa6f5d"
+      }
+    }
+  }
+]

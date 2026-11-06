@@ -1,0 +1,50 @@
+
+***************************************
+ *     GameMaker v2026.0.0.23    *
+***************************************
+Setting scheduler resolution to 1
+Attempting to use high process priority settings
+Set process priority to HIGH_PRIORITY_CLASS
+Set main thread priority to HIGHEST
+Registered with MMCSS 'Games' task
+Set MMCSS thread priority to CRITICAL
+Reading File C:\Users\user\AppData\Local\Temp\port-finish-gms-j39z23eb\final_project.win took 2 ms
+DirectX11: Using hardware device
+Collision Event time(microsecs)=4
+Variable_Global_Init()
+PrepareGame()
+Audio_Init()
+Audio group 0 -> Loaded
+Attempting to set gamepadcount to 12
+No gamepad mapping found for GUID 03000000160400004782000000000000
+No gamepad mapping found for GUID 03000000160400004782000000000000
+Game_Prepare()
+Script_Prepare() 
+TimeLine_Prepare() 
+Object_Prepare() 
+Room_Prepare() 
+Finished PrepareGame() 
+Run_Start
+Done g_EffectsManager.Init()
+Done RenderStateManager
+CreateColPairs took 0.000000s 3 usecs for 14 object types obj_col_numb=0 physobjcount=5 resizes 0 final size 20
+Done ObjectLists
+Done Extension_Initialize
+About to startroom
+Total memory used = 20740783 (0x013c7aaf) bytes 19.78MB
+Free memory = 6032696 (0x005c0d38) bytes 5.75MB
+Peak memory used = 20740783 (0x013c7aaf) bytes 19.78MB
+**********************************.
+Entering main loop.
+**********************************.
+PORT_CAPTURE menu
+PORT_CAPTURE mode-select
+PORT_CAPTURE story-hud
+PORT_CAPTURE shop
+PORT_CAPTURE match-over
+PORT_CAPTURE inventory
+PORT_CAPTURE settings
+###game_end###0
+Attempting to set gamepadcount to 0
+Script_Free called with 226 and global 10
+Unsetting previous scheduler resolution of 1

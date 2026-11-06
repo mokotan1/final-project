@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="11" result="Failed(Child)" total="11" passed="5" failed="6" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.0587524">
+  <test-suite type="TestSuite" id="1000" name="UnityPort" fullname="UnityPort" runstate="Runnable" testcasecount="69" result="Failed" site="Child" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.058752" total="11" passed="5" failed="6" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1097" name="CushionChallenge.EditModeTests.dll" fullname="D:/final_project/UnityPort/Library/ScriptAssemblies/CushionChallenge.EditModeTests.dll" runstate="Runnable" testcasecount="69" result="Failed" site="Child" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.053001" total="11" passed="5" failed="6" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="41884" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1098" name="CushionChallenge" fullname="CushionChallenge" runstate="Runnable" testcasecount="69" result="Failed" site="Child" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.052224" total="11" passed="5" failed="6" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1099" name="Tests" fullname="CushionChallenge.Tests" runstate="Runnable" testcasecount="69" result="Failed" site="Child" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.051293" total="11" passed="5" failed="6" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1100" name="EditMode" fullname="CushionChallenge.Tests.EditMode" runstate="Runnable" testcasecount="26" result="Failed" site="Child" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.042084" total="7" passed="3" failed="4" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1063" name="GameMakerGuiMatrixTests" fullname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests" classname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests" runstate="Runnable" testcasecount="7" result="Failed" site="Child" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.040059" total="7" passed="3" failed="4" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1071" name="GmsOrigin_TopLeftPivot_MatchesDrawExtAtZero" fullname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.GmsOrigin_TopLeftPivot_MatchesDrawExtAtZero" methodname="GmsOrigin_TopLeftPivot_MatchesDrawExtAtZero" classname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests" runstate="Runnable" seed="429150199" result="Passed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.021902" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1070" name="Letterbox_1024x510_PillarboxesHorizontally" fullname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.Letterbox_1024x510_PillarboxesHorizontally" methodname="Letterbox_1024x510_PillarboxesHorizontally" classname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests" runstate="Runnable" seed="216563941" result="Passed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.000277" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1069" name="Letterbox_1920x1080_UsesUniformScaleAndCentering" fullname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.Letterbox_1920x1080_UsesUniformScaleAndCentering" methodname="Letterbox_1920x1080_UsesUniformScaleAndCentering" classname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests" runstate="Runnable" seed="1316581184" result="Passed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.000110" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1068" name="ScreenToGui_UsesCurrentLetterboxWithoutOnGui" fullname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.ScreenToGui_UsesCurrentLetterboxWithoutOnGui" classname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.007144" total="4" passed="0" failed="4" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <failure>
+                  <message><![CDATA[One or more child tests had errors]]></message>
+                </failure>
+                <test-case id="1064" name="ScreenToGui_UsesCurrentLetterboxWithoutOnGui(1280,720,640.0f,212.0f)" fullname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.ScreenToGui_UsesCurrentLetterboxWithoutOnGui(1280,720,640.0f,212.0f)" methodname="ScreenToGui_UsesCurrentLetterboxWithoutOnGui" classname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests" runstate="Runnable" seed="1322017906" result="Failed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.004474" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: 508.0f +/- 0.00100000005f
+  But was:  268.0f
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.ScreenToGui_UsesCurrentLetterboxWithoutOnGui (System.Int32 width, System.Int32 height, System.Single x, System.Single y) [0x0003e] in D:\final_project\UnityPort\Assets\Tests\EditMode\GameMakerGuiMatrixTests.cs:21
+]]></stack-trace>
+                  </failure>
+                </test-case>
+                <test-case id="1065" name="ScreenToGui_UsesCurrentLetterboxWithoutOnGui(1920,1080,960.0f,318.0f)" fullname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.ScreenToGui_UsesCurrentLetterboxWithoutOnGui(1920,1080,960.0f,318.0f)" methodname="ScreenToGui_UsesCurrentLetterboxWithoutOnGui" classname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests" runstate="Runnable" seed="517465835" result="Failed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.000181" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: 640.0f +/- 0.00100000005f
+  But was:  960.0f
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.ScreenToGui_UsesCurrentLetterboxWithoutOnGui (System.Int32 width, System.Int32 height, System.Single x, System.Single y) [0x00015] in D:\final_project\UnityPort\Assets\Tests\EditMode\GameMakerGuiMatrixTests.cs:20
+]]></stack-trace>
+                  </failure>
+                </test-case>
+                <test-case id="1066" name="ScreenToGui_UsesCurrentLetterboxWithoutOnGui(1920,1200,960.0f,378.0f)" fullname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.ScreenToGui_UsesCurrentLetterboxWithoutOnGui(1920,1200,960.0f,378.0f)" methodname="ScreenToGui_UsesCurrentLetterboxWithoutOnGui" classname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests" runstate="Runnable" seed="1804140166" result="Failed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.000127" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: 640.0f +/- 0.00100000005f
+  But was:  960.0f
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.ScreenToGui_UsesCurrentLetterboxWithoutOnGui (System.Int32 width, System.Int32 height, System.Single x, System.Single y) [0x00015] in D:\final_project\UnityPort\Assets\Tests\EditMode\GameMakerGuiMatrixTests.cs:20
+]]></stack-trace>
+                  </failure>
+                </test-case>
+                <test-case id="1067" name="ScreenToGui_UsesCurrentLetterboxWithoutOnGui(1024,510,512.0f,150.1667f)" fullname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.ScreenToGui_UsesCurrentLetterboxWithoutOnGui(1024,510,512.0f,150.1667f)" methodname="ScreenToGui_UsesCurrentLetterboxWithoutOnGui" classname="CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests" runstate="Runnable" seed="1358985456" result="Failed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.000159" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: 640.0f +/- 0.00100000005f
+  But was:  512.0f
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.GameMakerGuiMatrixTests.ScreenToGui_UsesCurrentLetterboxWithoutOnGui (System.Int32 width, System.Int32 height, System.Single x, System.Single y) [0x00015] in D:\final_project\UnityPort\Assets\Tests\EditMode\GameMakerGuiMatrixTests.cs:20
+]]></stack-trace>
+                  </failure>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1052" name="StoryVersusBreakRulesTests" fullname="CushionChallenge.Tests.StoryVersusBreakRulesTests" classname="CushionChallenge.Tests.StoryVersusBreakRulesTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.003712" total="4" passed="2" failed="2" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1056" name="BreakFoulRulesSuppressed_MatchesGameMakerPredicate" fullname="CushionChallenge.Tests.StoryVersusBreakRulesTests.BreakFoulRulesSuppressed_MatchesGameMakerPredicate" methodname="BreakFoulRulesSuppressed_MatchesGameMakerPredicate" classname="CushionChallenge.Tests.StoryVersusBreakRulesTests" runstate="Runnable" seed="432611327" result="Passed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.000366" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1057" name="TryShowBreakAssignDialogue_UsesBreakAssignCopy" fullname="CushionChallenge.Tests.StoryVersusBreakRulesTests.TryShowBreakAssignDialogue_UsesBreakAssignCopy" methodname="TryShowBreakAssignDialogue_UsesBreakAssignCopy" classname="CushionChallenge.Tests.StoryVersusBreakRulesTests" runstate="Runnable" seed="1111374486" result="Passed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.000673" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1055" name="VisibleDialogue_BlocksShotAndShopUntilDismissed" fullname="CushionChallenge.Tests.StoryVersusBreakRulesTests.VisibleDialogue_BlocksShotAndShopUntilDismissed" classname="CushionChallenge.Tests.StoryVersusBreakRulesTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.001726" total="2" passed="0" failed="2" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1053" name="VisibleDialogue_BlocksShotAndShopUntilDismissed(False)" fullname="CushionChallenge.Tests.StoryVersusBreakRulesTests.VisibleDialogue_BlocksShotAndShopUntilDismissed(False)" methodname="VisibleDialogue_BlocksShotAndShopUntilDismissed" classname="CushionChallenge.Tests.StoryVersusBreakRulesTests" runstate="Runnable" seed="2088352393" result="Failed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.000937" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Expected: True
+  But was:  False
+]]></message>
+                  <stack-trace><![CDATA[at CushionChallenge.Tests.StoryVersusBreakRulesTests.VisibleDialogue_BlocksShotAndShopUntilDismissed (System.Boolean reaction) [0x00081] in D:\final_project\UnityPort\Assets\Tests\EditMode\StoryVersusBreakRulesTests.cs:19
+]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-case id="1054" name="VisibleDialogue_BlocksShotAndShopUntilDismissed(True)" fullname="CushionChallenge.Tests.StoryVersusBreakRulesTests.VisibleDialogue_BlocksShotAndShopUntilDismissed(True)" methodname="VisibleDialogue_BlocksShotAndShopUntilDismissed" classname="CushionChallenge.Tests.StoryVersusBreakRulesTests" runstate="Runnable" seed="261493087" result="Failed" start-time="2026-11-06 06:19:17Z" end-time="2026-11-06 06:19:17Z" duration="0.000327" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Expected: True
+  But was:  False
+]]></message>
+                  <stack-trace><![CDATA[at CushionChallenge.Tests.StoryVersusBreakRulesTests.VisibleDialogue_BlocksShotAndShopUntilDismissed (System.Boolean reaction) [0x00081] in D:\final_project\UnityPort\Assets\Tests\EditMode\StoryVersusBreakRulesTests.cs:19
+]]></stack-trace>
+                </failure>
+                <output><![CDATA[Saving results to: C:/Users/user/AppData/LocalLow/DefaultCompany/UnityPort\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
