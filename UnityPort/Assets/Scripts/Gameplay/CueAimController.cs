@@ -11,6 +11,7 @@ namespace CushionChallenge.Gameplay
         public BilliardBallView Player => _player;
         public float DragPower => _charge;
         public bool IsDragging => _dragging;
+        public float AimDirectionDeg => _aimDirectionDeg;
         Camera _cam;
         GameRoomController _room;
         GameMakerGameplayUi _ui;
@@ -204,7 +205,21 @@ namespace CushionChallenge.Gameplay
             _charge = 0f;
             _dragging = false;
             _pendingShotPower = 0f;
-            PortAudio.PlaySfx("snd_shot");
+            CushionHitPresentation.PlayShotSfx();
+        }
+
+        /// <summary>GMS obj_cue Draw_0 guide while dragging with drag_power &gt; 0.</summary>
+        public bool TryGetAimGuide(out CueAimGuideMath.Result guide)
+        {
+            guide = default;
+            if (_player == null || !_dragging || _charge <= 0f)
+                return false;
+            return CueAimGuideMath.TryCompute(
+                (Vector2)_player.transform.position,
+                _aimDirectionDeg,
+                _charge,
+                out guide,
+                dragging: true);
         }
     }
 }

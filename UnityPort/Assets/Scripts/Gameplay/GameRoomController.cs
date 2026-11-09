@@ -196,6 +196,8 @@ namespace CushionChallenge.Gameplay
 
             if (cueGo.GetComponent<GameMakerCueVisual>() == null)
                 cueGo.AddComponent<GameMakerCueVisual>();
+            if (cueGo.GetComponent<GameMakerCueAimGuide>() == null)
+                cueGo.AddComponent<GameMakerCueAimGuide>();
 
             var dialogueTransform = transform.Find("StoryDialogue");
             if (dialogueTransform != null)
@@ -348,15 +350,25 @@ namespace CushionChallenge.Gameplay
                     else if (!_rules.ShotActive || _rules.ShotScored || _rules.ShotPenalized)
                         return;
 
+                    var previous = _storyMode ? _story.ShotCushionCount : _rules.ShotCushionCount;
                     _cushionsThisShot++;
+                    if (_cushionsThisShot <= previous)
+                        return;
+
+                    var risk = _storyMode ? _story.RiskShotActive : _rules.RiskShotActive;
                     if (_storyMode)
                         _story.OnCushionHit(_cushionsThisShot);
                     else
-                    {
                         _rules.OnCushionHit(_cushionsThisShot);
-                        _gameUi?.OnEndlessCushionHit(_playerBall.transform.position, _cushionsThisShot,
-                            _rules.RiskShotActive);
-                    }
+
+                    var accepted = (_storyMode ? _story.ShotCushionCount : _rules.ShotCushionCount) >= _cushionsThisShot;
+                    var ui = _gameUi ?? GameMakerGameplayUi.Ensure(this);
+                    CushionHitPresentation.TryPresent(
+                        acceptedByRules: accepted,
+                        cushionCount: _cushionsThisShot,
+                        risk: risk,
+                        roomPos: motor.transform.position,
+                        fx: ui.Fx);
                 };
             }
 
@@ -434,9 +446,24 @@ namespace CushionChallenge.Gameplay
                     return;
                 _story.OnCushionHit(_cushionsThisShot);
                 if (otherBall.Role == BallRole.Target)
+                {
+                    var scoredBefore = _story.ShotScored;
+                    var pendingBefore = _story.ShotPendingPoints;
                     _story.OnTargetHit();
+                    // GMS: snd_payout only when rules succeed and score_gain_fx is not active (>=1000).
+                    if (_story.ShotScored && !scoredBefore && !_story.ShotPenalized
+                        && _story.ShotPendingPoints > pendingBefore
+                        && _story.ShotPendingPoints < 1000)
+                        CushionHitPresentation.PlayTargetPayoutSfx();
+                }
                 else if (otherBall.Role == BallRole.Foul)
+                {
+                    var risk = _story.RiskShotActive;
+                    var penalizedBefore = _story.ShotPenalized;
                     _story.OnFoulHit();
+                    if (_story.ShotPenalized && !penalizedBefore)
+                        CushionHitPresentation.PlayFoulSfx(risk);
+                }
                 RefreshHud();
                 return;
             }
@@ -447,16 +474,26 @@ namespace CushionChallenge.Gameplay
             if (otherBall.Role == BallRole.Target)
             {
                 var scoreBefore = _rules.Score;
+                var scoredBefore = _rules.ShotScored;
+                var pendingBefore = _rules.ShotPendingPoints;
                 _rules.OnTargetHit(_cushionsThisShot);
                 _gameUi?.OnEndlessTargetHit(otherBall.transform.position, _rules.ShotPendingPoints,
                     _rules.ShotCushionCount, _rules.RiskShotActive, scoreBefore);
+                if (_rules.ShotScored && !scoredBefore && !_rules.ShotPenalized
+                    && _rules.ShotPendingPoints > pendingBefore
+                    && _rules.ShotPendingPoints < 1000)
+                    CushionHitPresentation.PlayTargetPayoutSfx();
             }
             else if (otherBall.Role == BallRole.Foul)
             {
                 var pending = _rules.ShotPendingPoints;
                 var score = _rules.Score;
-                _rules.OnFoulHit(_rules.RiskShotActive);
-                _gameUi?.OnEndlessFoulHit(_playerBall.transform.position, _rules.RiskShotActive, score, pending);
+                var risk = _rules.RiskShotActive;
+                var penalizedBefore = _rules.ShotPenalized;
+                _rules.OnFoulHit(risk);
+                _gameUi?.OnEndlessFoulHit(_playerBall.transform.position, risk, score, pending);
+                if (_rules.ShotPenalized && !penalizedBefore)
+                    CushionHitPresentation.PlayFoulSfx(risk);
             }
 
             RefreshHud();
@@ -799,7 +836,7 @@ namespace CushionChallenge.Gameplay
                 var dir = Rotate(baseDir.normalized, side * UnityEngine.Random.Range(5f, 6f));
                 var power = UnityEngine.Random.Range(26f, 30f);
                 _aiBall.Motor.Shoot(dir, power);
-                PortAudio.PlaySfx("snd_shot");
+                CushionHitPresentation.PlayShotSfx();
                 return;
             }
 
@@ -826,7 +863,7 @@ namespace CushionChallenge.Gameplay
 
             var shotDir = AngleToVector(plan.DirectionDeg);
             _aiBall.Motor.Shoot(shotDir, plan.Power);
-            PortAudio.PlaySfx("snd_shot");
+            CushionHitPresentation.PlayShotSfx();
         }
 
         void TryRelocateAiIfPending()

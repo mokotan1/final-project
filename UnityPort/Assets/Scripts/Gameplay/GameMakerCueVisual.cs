@@ -85,16 +85,22 @@ namespace CushionChallenge.Gameplay
 
             if (_cam == null)
                 _cam = Camera.main;
-            if (_cam == null)
-                return false;
 
-            var mouse = Mouse.current;
-            if (mouse == null)
-                return false;
-
-            var world = _cam.ScreenToWorldPoint(mouse.position.ReadValue());
-            var roomMouse = (Vector2)GameMakerDisplay.ToRoom(world);
             var playerPos = (Vector2)player.transform.position;
+            Vector2 roomMouse;
+            var mouse = Mouse.current;
+            if (mouse != null && _cam != null)
+            {
+                var world = _cam.ScreenToWorldPoint(mouse.position.ReadValue());
+                roomMouse = (Vector2)GameMakerDisplay.ToRoom(world);
+            }
+            else if (_aim.IsDragging)
+            {
+                // Capture/tests: reconstruct mouse from aim (mouse→player) so cue stays visible.
+                roomMouse = playerPos - GameConstants.LengthDir(_aim.AimDirectionDeg, 160f);
+            }
+            else
+                return false;
 
             var playerDisp = (Vector2)GameMakerDisplay.ToDisplay(playerPos);
             var mouseDisp = (Vector2)GameMakerDisplay.ToDisplay(roomMouse);
