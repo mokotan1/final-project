@@ -1,0 +1,1 @@
+BEFORE: guide component disabled; cushion UI FX injected without cushion SFX wiring.
