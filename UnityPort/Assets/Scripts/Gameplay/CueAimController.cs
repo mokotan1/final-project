@@ -15,10 +15,34 @@ namespace CushionChallenge.Gameplay
         GameRoomController _room;
         GameMakerGameplayUi _ui;
         float _charge;
+        float _aimDirectionDeg;
+        float _pendingShotPower;
+        Vector2 _pendingShotDir;
         const float MaxPower = 18f;
         const float PowerPerPixel = 0.075f;
 
         public static float PowerForDragDistance(float distance) => Mathf.Clamp(distance * PowerPerPixel, 0f, MaxPower);
+
+        /// <summary>GameMaker point_direction(from, to) in y-down room space (0=right, 90=up).</summary>
+        public static float PointDirectionDegrees(Vector2 from, Vector2 to) =>
+            Mathf.Atan2(from.y - to.y, to.x - from.x) * Mathf.Rad2Deg;
+
+        /// <summary>obj_cue aim_direction = point_direction(mouse, player).</summary>
+        public static float AimDirectionDegrees(Vector2 roomPointer, Vector2 playerRoomPos) =>
+            PointDirectionDegrees(roomPointer, playerRoomPos);
+
+        /// <summary>
+        /// Room-space direction for <see cref="Physics.BilliardBallMotor.Shoot"/> matching
+        /// GMS lengthdir of point_direction(mouse, player).
+        /// </summary>
+        public static Vector2 ShotDirectionRoom(Vector2 roomPointer, Vector2 playerRoomPos) =>
+            GameConstants.LengthDir(AimDirectionDegrees(roomPointer, playerRoomPos), 1f);
+
+        public static Vector2 ScreenPointerToRoom(Camera cam, Vector2 screenPosition)
+        {
+            var world = cam.ScreenToWorldPoint(screenPosition);
+            return GameMakerDisplay.ToRoom(world);
+        }
 
         public bool WantsShoot { get; private set; }
 
@@ -34,7 +58,11 @@ namespace CushionChallenge.Gameplay
             if (_player == null)
                 return;
             _dragging = true;
-            _charge = PowerForDragDistance(Vector2.Distance(roomPointer, (Vector2)_player.transform.position));
+            var playerPos = (Vector2)_player.transform.position;
+            _charge = PowerForDragDistance(Vector2.Distance(roomPointer, playerPos));
+            _aimDirectionDeg = AimDirectionDegrees(roomPointer, playerPos);
+            _pendingShotPower = _charge;
+            _pendingShotDir = GameConstants.LengthDir(_aimDirectionDeg, 1f);
         }
 
         bool _dragging;
@@ -55,6 +83,26 @@ namespace CushionChallenge.Gameplay
             if (_player == null || _cam == null)
                 return;
 
+            var mouse = Mouse.current;
+            if (mouse == null)
+                return;
+
+            ProcessRoomPointer(
+                ScreenPointerToRoom(_cam, mouse.position.ReadValue()),
+                mouse.leftButton.wasPressedThisFrame,
+                mouse.leftButton.isPressed,
+                mouse.leftButton.wasReleasedThisFrame);
+        }
+
+        /// <summary>
+        /// GMS obj_cue Step_0 pointer path in room space. Update() feeds screen→room mouse here.
+        /// </summary>
+        public void ProcessRoomPointer(Vector2 roomMouse, bool pressedThisFrame, bool held, bool releasedThisFrame)
+        {
+            WantsShoot = false;
+            if (_player == null)
+                return;
+
             if (!CanDragCue())
             {
                 _dragging = false;
@@ -62,15 +110,10 @@ namespace CushionChallenge.Gameplay
                 return;
             }
 
-            var mouse = Mouse.current;
-            if (mouse == null)
-                return;
-
-            var world = _cam.ScreenToWorldPoint(mouse.position.ReadValue());
-            var roomMouse = (Vector2)GameMakerDisplay.ToRoom(world);
             var playerPos = (Vector2)_player.transform.position;
-            var aimAngle = Mathf.Atan2(playerPos.y - roomMouse.y, roomMouse.x - playerPos.x) * Mathf.Rad2Deg;
-            var rad = aimAngle * Mathf.Deg2Rad;
+            // Cue stick angle: point_direction(player, mouse) — same as GMS _cue_angle.
+            var cueAngle = PointDirectionDegrees(playerPos, roomMouse);
+            var rad = cueAngle * Mathf.Deg2Rad;
             var cueNearX = playerPos.x + Mathf.Cos(rad) * 28f;
             var cueNearY = playerPos.y - Mathf.Sin(rad) * 28f;
             var mouseDx = roomMouse.x - cueNearX;
@@ -79,22 +122,32 @@ namespace CushionChallenge.Gameplay
             var cueAcross = mouseDx * Mathf.Sin(rad) + mouseDy * Mathf.Cos(rad);
             var cueHit = cueAlong >= -4f && cueAlong <= 223f && Mathf.Abs(cueAcross) <= 10f;
 
-            if (mouse.leftButton.wasPressedThisFrame && cueHit)
+            // Always track aim like GMS Step_0 before the drag branch.
+            _aimDirectionDeg = AimDirectionDegrees(roomMouse, playerPos);
+
+            if (pressedThisFrame && cueHit)
                 _dragging = true;
 
-            if (_dragging && mouse.leftButton.isPressed)
+            if (_dragging && held)
             {
                 var dist = Vector2.Distance(roomMouse, playerPos);
                 _charge = PowerForDragDistance(dist);
+                _aimDirectionDeg = AimDirectionDegrees(roomMouse, playerPos);
             }
 
-            if (_dragging && mouse.leftButton.wasReleasedThisFrame)
+            if (_dragging && releasedThisFrame)
             {
-                if (_charge > 0.5f)
+                // Capture power/direction at release like GMS before clearing drag state.
+                _pendingShotPower = _charge;
+                _pendingShotDir = GameConstants.LengthDir(_aimDirectionDeg, 1f);
+                if (_pendingShotPower > 0.5f)
                     WantsShoot = true;
                 _dragging = false;
                 if (!WantsShoot)
+                {
                     _charge = 0f;
+                    _pendingShotPower = 0f;
+                }
             }
         }
 
@@ -127,12 +180,20 @@ namespace CushionChallenge.Gameplay
         {
             if (_player?.Motor == null)
                 return;
-            var mouse = Mouse.current;
-            if (mouse == null)
+            if (_pendingShotPower > 0f)
+            {
+                ExecuteShot(_pendingShotDir, _pendingShotPower);
+                _pendingShotPower = 0f;
                 return;
-            var world = _cam.ScreenToWorldPoint(mouse.position.ReadValue());
-            var dir = (Vector2)GameMakerDisplay.ToRoom(world) - (Vector2)_player.transform.position;
-            ExecuteShot(dir, _charge);
+            }
+
+            // Fallback for callers that charge via ApplyCaptureDrag without a mouse release.
+            var mouse = Mouse.current;
+            if (mouse == null || _cam == null)
+                return;
+            var roomMouse = ScreenPointerToRoom(_cam, mouse.position.ReadValue());
+            var playerPos = (Vector2)_player.transform.position;
+            ExecuteShot(ShotDirectionRoom(roomMouse, playerPos), _charge);
         }
 
         public void ExecuteShot(Vector2 direction, float power)
@@ -142,6 +203,7 @@ namespace CushionChallenge.Gameplay
             _player.Motor.Shoot(direction, power);
             _charge = 0f;
             _dragging = false;
+            _pendingShotPower = 0f;
             PortAudio.PlaySfx("snd_shot");
         }
     }
