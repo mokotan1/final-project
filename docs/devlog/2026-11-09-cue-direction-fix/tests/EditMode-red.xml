@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="13" result="Failed(Child)" total="13" passed="4" failed="9" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.0367448">
+  <test-suite type="TestSuite" id="1000" name="UnityPort" fullname="UnityPort" runstate="Runnable" testcasecount="92" result="Failed" site="Child" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.036745" total="13" passed="4" failed="9" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1128" name="CushionChallenge.EditModeTests.dll" fullname="D:/final_project/UnityPort/Library/ScriptAssemblies/CushionChallenge.EditModeTests.dll" runstate="Runnable" testcasecount="92" result="Failed" site="Child" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.032191" total="13" passed="4" failed="9" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="26392" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1129" name="CushionChallenge" fullname="CushionChallenge" runstate="Runnable" testcasecount="92" result="Failed" site="Child" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.031816" total="13" passed="4" failed="9" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1130" name="Tests" fullname="CushionChallenge.Tests" runstate="Runnable" testcasecount="92" result="Failed" site="Child" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.031556" total="13" passed="4" failed="9" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1131" name="EditMode" fullname="CushionChallenge.Tests.EditMode" runstate="Runnable" testcasecount="49" result="Failed" site="Child" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.030756" total="13" passed="4" failed="9" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1061" name="CueAimDirectionParityTests" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" testcasecount="13" result="Failed" site="Child" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.029837" total="13" passed="4" failed="9" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-suite type="ParameterizedMethod" id="1066" name="CardinalAim_MatchesGmsPointDirectionMouseToPlayer" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.CardinalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.017849" total="4" passed="0" failed="4" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <failure>
+                  <message><![CDATA[One or more child tests had errors]]></message>
+                </failure>
+                <test-case id="1062" name="East_DragWest" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.East_DragWest" methodname="CardinalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="475790436" result="Failed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.013595" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: 12.0d +/- 0.0010000000474974513d
+  But was:  -12.0d
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.AssertShotVelocity (UnityEngine.Vector2 mouse, System.Single expectedDeg, System.Single power) [0x0004d] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:105
+at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.CardinalAim_MatchesGmsPointDirectionMouseToPlayer (System.Single dragDx, System.Single dragDy, System.Single expectedDeg) [0x0003e] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:27
+]]></stack-trace>
+                  </failure>
+                </test-case>
+                <test-case id="1063" name="North_DragSouth" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.North_DragSouth" methodname="CardinalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="872554647" result="Failed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.000228" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: -12.0d +/- 0.0010000000474974513d
+  But was:  12.0d
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.AssertShotVelocity (UnityEngine.Vector2 mouse, System.Single expectedDeg, System.Single power) [0x0006e] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:106
+at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.CardinalAim_MatchesGmsPointDirectionMouseToPlayer (System.Single dragDx, System.Single dragDy, System.Single expectedDeg) [0x0003e] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:27
+]]></stack-trace>
+                  </failure>
+                </test-case>
+                <test-case id="1064" name="West_DragEast" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.West_DragEast" methodname="CardinalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="1582320945" result="Failed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.000161" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: -12.0d +/- 0.0010000000474974513d
+  But was:  12.0d
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.AssertShotVelocity (UnityEngine.Vector2 mouse, System.Single expectedDeg, System.Single power) [0x0004d] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:105
+at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.CardinalAim_MatchesGmsPointDirectionMouseToPlayer (System.Single dragDx, System.Single dragDy, System.Single expectedDeg) [0x0003e] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:27
+]]></stack-trace>
+                  </failure>
+                </test-case>
+                <test-case id="1065" name="South_DragNorth" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.South_DragNorth" methodname="CardinalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="218893183" result="Failed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.000149" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: 12.0d +/- 0.0010000000474974513d
+  But was:  -12.0d
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.AssertShotVelocity (UnityEngine.Vector2 mouse, System.Single expectedDeg, System.Single power) [0x0006e] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:106
+at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.CardinalAim_MatchesGmsPointDirectionMouseToPlayer (System.Single dragDx, System.Single dragDy, System.Single expectedDeg) [0x0003e] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:27
+]]></stack-trace>
+                  </failure>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1071" name="DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.001424" total="4" passed="0" failed="4" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <failure>
+                  <message><![CDATA[One or more child tests had errors]]></message>
+                </failure>
+                <test-case id="1067" name="NE_DragSW" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.NE_DragSW" methodname="DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="719079307" result="Failed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.000294" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: 6.3639607429504395d +/- 0.0010000000474974513d
+  But was:  -6.3639607429504395d
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.AssertShotVelocity (UnityEngine.Vector2 mouse, System.Single expectedDeg, System.Single power) [0x0004d] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:105
+at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.DiagonalAim_MatchesGmsPointDirectionMouseToPlayer (System.Single dragDx, System.Single dragDy, System.Single expectedDeg) [0x0003e] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:39
+]]></stack-trace>
+                  </failure>
+                </test-case>
+                <test-case id="1068" name="NW_DragSE" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.NW_DragSE" methodname="DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="372416078" result="Failed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.000168" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: -6.3639607429504395d +/- 0.0010000000474974513d
+  But was:  6.3639607429504395d
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.AssertShotVelocity (UnityEngine.Vector2 mouse, System.Single expectedDeg, System.Single power) [0x0004d] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:105
+at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.DiagonalAim_MatchesGmsPointDirectionMouseToPlayer (System.Single dragDx, System.Single dragDy, System.Single expectedDeg) [0x0003e] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:39
+]]></stack-trace>
+                  </failure>
+                </test-case>
+                <test-case id="1069" name="SW_DragNE" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.SW_DragNE" methodname="DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="1237430994" result="Failed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.000151" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: -6.3639612197875977d +/- 0.0010000000474974513d
+  But was:  6.3639607429504395d
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.AssertShotVelocity (UnityEngine.Vector2 mouse, System.Single expectedDeg, System.Single power) [0x0004d] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:105
+at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.DiagonalAim_MatchesGmsPointDirectionMouseToPlayer (System.Single dragDx, System.Single dragDy, System.Single expectedDeg) [0x0003e] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:39
+]]></stack-trace>
+                  </failure>
+                </test-case>
+                <test-case id="1070" name="SE_DragNW" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.SE_DragNW" methodname="DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="1518046530" result="Failed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.000144" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <failure>
+                    <message><![CDATA[  Expected: 6.363959789276123d +/- 0.0010000000474974513d
+  But was:  -6.3639607429504395d
+]]></message>
+                    <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.AssertShotVelocity (UnityEngine.Vector2 mouse, System.Single expectedDeg, System.Single power) [0x0004d] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:105
+at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.DiagonalAim_MatchesGmsPointDirectionMouseToPlayer (System.Single dragDx, System.Single dragDy, System.Single expectedDeg) [0x0003e] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:39
+]]></stack-trace>
+                  </failure>
+                </test-case>
+              </test-suite>
+              <test-case id="1072" name="DragReleaseShotDirection_UsesMouseToPlayerNotPlayerToMouse" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.DragReleaseShotDirection_UsesMouseToPlayerNotPlayerToMouse" methodname="DragReleaseShotDirection_UsesMouseToPlayerNotPlayerToMouse" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="529402347" result="Failed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.001571" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Release must shoot away from the drag (mouse→player), not toward the mouse.
+  Expected: greater than 0.0f
+  But was:  -160.0f
+]]></message>
+                  <stack-trace><![CDATA[at CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.DragReleaseShotDirection_UsesMouseToPlayerNotPlayerToMouse () [0x0002a] in D:\final_project\UnityPort\Assets\Tests\EditMode\CueAimDirectionParityTests.cs:48
+]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1077" name="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.004443" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1073" name="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1280,720)" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1280,720)" methodname="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="387584552" result="Passed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.003265" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1074" name="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1920,1080)" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1920,1080)" methodname="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="1649197525" result="Passed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.000099" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1075" name="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1600,900)" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1600,900)" methodname="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="1801489306" result="Passed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.000069" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1076" name="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1280,800)" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1280,800)" methodname="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="891376286" result="Passed" start-time="2026-11-09 02:01:18Z" end-time="2026-11-09 02:01:18Z" duration="0.000057" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Saving results to: C:/Users/user/AppData/LocalLow/DefaultCompany/UnityPort\TestResults.xml
+]]></output>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

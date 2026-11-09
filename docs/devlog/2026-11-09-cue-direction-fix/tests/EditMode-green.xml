@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="13" result="Passed" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.0436304">
+  <test-suite type="TestSuite" id="1000" name="UnityPort" fullname="UnityPort" runstate="Runnable" testcasecount="92" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.043630" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1128" name="CushionChallenge.EditModeTests.dll" fullname="D:/final_project/UnityPort/Library/ScriptAssemblies/CushionChallenge.EditModeTests.dll" runstate="Runnable" testcasecount="92" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.037610" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="40840" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1129" name="CushionChallenge" fullname="CushionChallenge" runstate="Runnable" testcasecount="92" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.036517" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1130" name="Tests" fullname="CushionChallenge.Tests" runstate="Runnable" testcasecount="92" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.035552" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1131" name="EditMode" fullname="CushionChallenge.Tests.EditMode" runstate="Runnable" testcasecount="49" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.030876" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1061" name="CueAimDirectionParityTests" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.027634" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="1066" name="CardinalAim_MatchesGmsPointDirectionMouseToPlayer" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.CardinalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.015814" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1062" name="East_DragWest" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.East_DragWest" methodname="CardinalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="134581879" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.010746" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1063" name="North_DragSouth" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.North_DragSouth" methodname="CardinalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="842820093" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.000211" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1064" name="West_DragEast" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.West_DragEast" methodname="CardinalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="1417329216" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.000116" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1065" name="South_DragNorth" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.South_DragNorth" methodname="CardinalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="838322943" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.000117" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1071" name="DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.001401" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1067" name="NE_DragSW" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.NE_DragSW" methodname="DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="341334908" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.000237" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1068" name="NW_DragSE" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.NW_DragSE" methodname="DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="991603245" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.000109" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1069" name="SW_DragNE" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.SW_DragNE" methodname="DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="1037032802" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.000099" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1070" name="SE_DragNW" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.SE_DragNW" methodname="DiagonalAim_MatchesGmsPointDirectionMouseToPlayer" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="1345583645" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.000090" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1072" name="DragReleaseShotDirection_UsesMouseToPlayerNotPlayerToMouse" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.DragReleaseShotDirection_UsesMouseToPlayerNotPlayerToMouse" methodname="DragReleaseShotDirection_UsesMouseToPlayerNotPlayerToMouse" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="948844730" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.001986" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1077" name="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.002945" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1073" name="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1280,720)" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1280,720)" methodname="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="411072097" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.001434" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1074" name="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1920,1080)" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1920,1080)" methodname="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="1207275949" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.000134" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1075" name="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1600,900)" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1600,900)" methodname="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="1495436013" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.000147" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1076" name="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1280,800)" fullname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests.ScreenToRoomAim_PreservesCardinalShotUnderViewScaling(1280,800)" methodname="ScreenToRoomAim_PreservesCardinalShotUnderViewScaling" classname="CushionChallenge.Tests.EditMode.CueAimDirectionParityTests" runstate="Runnable" seed="924244249" result="Passed" start-time="2026-11-09 02:02:55Z" end-time="2026-11-09 02:02:55Z" duration="0.000180" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Saving results to: C:/Users/user/AppData/LocalLow/DefaultCompany/UnityPort\TestResults.xml
+]]></output>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
