@@ -112,6 +112,8 @@ namespace CushionChallenge.Gameplay
             _result = MatchResultPanel.Create(transform, ReturnToMenu);
             SettingsPanel.Create(transform);
             gameObject.AddComponent<GameMakerAudioDebugPanel>();
+            // Capture/tests may load GamePlay without sitting on the main menu.
+            MenuPreload.EnsureComplete();
             RefreshHud();
         }
 

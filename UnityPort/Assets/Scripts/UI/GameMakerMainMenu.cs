@@ -47,7 +47,12 @@ namespace CushionChallenge.UI
                 _view = GetComponentInChildren<GameMakerMainMenuView>(true);
         }
 
-        void Start() => RefreshVisuals();
+        void Start()
+        {
+            // Background warmup while the menu is visible (no loading screen).
+            MenuPreload.EnsureStarted();
+            RefreshVisuals();
+        }
 
         void Update()
         {

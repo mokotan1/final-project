@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="8" result="Passed" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-10 04:02:53Z" end-time="2026-11-10 04:02:55Z" duration="1.5969995">
+  <test-suite type="TestSuite" id="1000" name="UnityPort" fullname="UnityPort" runstate="Runnable" testcasecount="154" result="Passed" start-time="2026-11-10 04:02:53Z" end-time="2026-11-10 04:02:55Z" duration="1.597000" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1202" name="CushionChallenge.EditModeTests.dll" fullname="D:/final_project/UnityPort/Library/ScriptAssemblies/CushionChallenge.EditModeTests.dll" runstate="Runnable" testcasecount="154" result="Passed" start-time="2026-11-10 04:02:53Z" end-time="2026-11-10 04:02:55Z" duration="1.590492" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="45312" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1203" name="CushionChallenge" fullname="CushionChallenge" runstate="Runnable" testcasecount="154" result="Passed" start-time="2026-11-10 04:02:53Z" end-time="2026-11-10 04:02:55Z" duration="1.589436" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1204" name="Tests" fullname="CushionChallenge.Tests" runstate="Runnable" testcasecount="154" result="Passed" start-time="2026-11-10 04:02:53Z" end-time="2026-11-10 04:02:55Z" duration="1.588689" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1205" name="EditMode" fullname="CushionChallenge.Tests.EditMode" runstate="Runnable" testcasecount="111" result="Passed" start-time="2026-11-10 04:02:53Z" end-time="2026-11-10 04:02:55Z" duration="1.587537" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1179" name="MenuPreloadTests" fullname="CushionChallenge.Tests.EditMode.MenuPreloadTests" classname="CushionChallenge.Tests.EditMode.MenuPreloadTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-10 04:02:53Z" end-time="2026-11-10 04:02:55Z" duration="1.585835" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1183" name="EnsureComplete_FromGameplayFallback_Completes" fullname="CushionChallenge.Tests.EditMode.MenuPreloadTests.EnsureComplete_FromGameplayFallback_Completes" methodname="EnsureComplete_FromGameplayFallback_Completes" classname="CushionChallenge.Tests.EditMode.MenuPreloadTests" runstate="Runnable" seed="1018264143" result="Passed" start-time="2026-11-10 04:02:53Z" end-time="2026-11-10 04:02:55Z" duration="1.560260" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1180" name="FlushRemaining_LoadsAllSfx_IntoCache_AndLoadStateLoaded" fullname="CushionChallenge.Tests.EditMode.MenuPreloadTests.FlushRemaining_LoadsAllSfx_IntoCache_AndLoadStateLoaded" methodname="FlushRemaining_LoadsAllSfx_IntoCache_AndLoadStateLoaded" classname="CushionChallenge.Tests.EditMode.MenuPreloadTests" runstate="Runnable" seed="1895489282" result="Passed" start-time="2026-11-10 04:02:55Z" end-time="2026-11-10 04:02:55Z" duration="0.005951" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1182" name="FlushRemaining_Twice_IsIdempotent" fullname="CushionChallenge.Tests.EditMode.MenuPreloadTests.FlushRemaining_Twice_IsIdempotent" methodname="FlushRemaining_Twice_IsIdempotent" classname="CushionChallenge.Tests.EditMode.MenuPreloadTests" runstate="Runnable" seed="1179653807" result="Passed" start-time="2026-11-10 04:02:55Z" end-time="2026-11-10 04:02:55Z" duration="0.001118" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1185" name="FontWarmup_RequestsExpectedCharsAndSizes" fullname="CushionChallenge.Tests.EditMode.MenuPreloadTests.FontWarmup_RequestsExpectedCharsAndSizes" methodname="FontWarmup_RequestsExpectedCharsAndSizes" classname="CushionChallenge.Tests.EditMode.MenuPreloadTests" runstate="Runnable" seed="1719235750" result="Passed" start-time="2026-11-10 04:02:55Z" end-time="2026-11-10 04:02:55Z" duration="0.001754" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1181" name="PlaySfx_AfterPreload_IsCacheHit" fullname="CushionChallenge.Tests.EditMode.MenuPreloadTests.PlaySfx_AfterPreload_IsCacheHit" methodname="PlaySfx_AfterPreload_IsCacheHit" classname="CushionChallenge.Tests.EditMode.MenuPreloadTests" runstate="Runnable" seed="359184881" result="Passed" start-time="2026-11-10 04:02:55Z" end-time="2026-11-10 04:02:55Z" duration="0.000649" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1186" name="SilentWarmup_DoesNotPollutePlayProbes" fullname="CushionChallenge.Tests.EditMode.MenuPreloadTests.SilentWarmup_DoesNotPollutePlayProbes" methodname="SilentWarmup_DoesNotPollutePlayProbes" classname="CushionChallenge.Tests.EditMode.MenuPreloadTests" runstate="Runnable" seed="287848411" result="Passed" start-time="2026-11-10 04:02:55Z" end-time="2026-11-10 04:02:55Z" duration="0.000448" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1187" name="StartingPreloadTwice_IsSafe" fullname="CushionChallenge.Tests.EditMode.MenuPreloadTests.StartingPreloadTwice_IsSafe" methodname="StartingPreloadTwice_IsSafe" classname="CushionChallenge.Tests.EditMode.MenuPreloadTests" runstate="Runnable" seed="1367173891" result="Passed" start-time="2026-11-10 04:02:55Z" end-time="2026-11-10 04:02:55Z" duration="0.000599" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1184" name="TickBudget_EventuallyCompletes" fullname="CushionChallenge.Tests.EditMode.MenuPreloadTests.TickBudget_EventuallyCompletes" methodname="TickBudget_EventuallyCompletes" classname="CushionChallenge.Tests.EditMode.MenuPreloadTests" runstate="Runnable" seed="584021844" result="Passed" start-time="2026-11-10 04:02:55Z" end-time="2026-11-10 04:02:55Z" duration="0.000671" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/user/AppData/LocalLow/DefaultCompany/UnityPort\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
