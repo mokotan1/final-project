@@ -63,7 +63,7 @@ Focused new coverage: `BallScrollMathTests` (3), `ScoreGainSlotAudioTests` (3) �
 
 1. `937ee43` — Verify ball UV scroll math against GMS and record moving-ball frames.
 2. `f743245` — Add GMS-timed slot spin/payout SFX during big score-gain FX.
-3. `d99f20a` — Add cue-drag capture harness, full suite evidence, and shader-slot REPORT.
+3. `dfed51b` — Add cue-drag capture harness, full suite evidence, and shader-slot REPORT.
 
 ## Scope notes
 
