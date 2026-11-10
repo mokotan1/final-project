@@ -632,6 +632,8 @@ namespace CushionChallenge.Gameplay
 
             if (!_rules.ResultReady)
                 return;
+            // GMS obj_game Step_0: stop slot spin/payout when result overlay opens.
+            UI.ScoreGainSlotAudio.StopAll();
             _result.ShowEndless(_rules);
             _resultShown = true;
         }

@@ -30,7 +30,10 @@ namespace CushionChallenge.UI
         public void Show()
         {
             if (_view == null) return;
-            IsOpen = true; _view.gameObject.SetActive(true); Refresh();
+            IsOpen = true; _view.gameObject.SetActive(true);
+            // GMS obj_game KeyPress_27: stop slot voices when opening settings (ESC).
+            ScoreGainSlotAudio.StopAll();
+            Refresh();
         }
         public void Hide()
         {

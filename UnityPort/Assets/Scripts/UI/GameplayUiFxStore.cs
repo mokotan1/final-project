@@ -57,6 +57,7 @@ namespace CushionChallenge.UI
             ScoreVoidFx.Active = false;
             PayoutFx.Clear();
             CushionFx.Clear();
+            ScoreGainSlotAudio.StopAll();
         }
 
         public void Tick()
@@ -94,6 +95,9 @@ namespace CushionChallenge.UI
                 if (ScoreGainFx.Age >= ScoreGainFx.Life)
                     ScoreGainFx.Active = false;
             }
+
+            // GMS obj_ui Step_0: age score_gain_fx first, then drive slot spin/payout voices.
+            ScoreGainSlotAudio.Sync(ScoreGainFx);
         }
 
         public void AddCushionHit(float guiX, float guiY, int count, bool risk)
@@ -151,6 +155,7 @@ namespace CushionChallenge.UI
             ScoreGainFx.Active = false;
             PayoutFx.Clear();
             CushionFx.Clear();
+            ScoreGainSlotAudio.StopAll();
         }
 
         public int ResolveDisplayScore(int score, int shotPendingPoints)
