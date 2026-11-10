@@ -1,0 +1,7 @@
+Unity score FX captures — Endless seed 4242, PlaceMode cleared.
+Injected via GameMakerGameplayUi.OnEndlessTargetHit / OnEndlessFoulHit (same path GameRoomController uses after rules accept).
+gain-small-payout: +400 x4 PAYOUT float age~18
+gain-big-mid: BIG SCORE overlay age~24, gain 1600 from 2400
+gain-big-payout-title: remaining<=50 → PAYOUT! title
+loss-void-mid: FOUL! void from pending 800 age~16
+loss-risk-wipe-mid: FOUL! risk wipe from 2400 age~12
