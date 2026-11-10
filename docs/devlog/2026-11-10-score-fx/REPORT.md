@@ -78,7 +78,7 @@ Open-Editor `ScoreFxTestRunner` (batchmode avoided while Editor holds project lo
 ## Commits
 
 1. `df1ce63` — Wire score gain/void FX triggers and GMS gold overlay colors.
-2. `cb8d5fc` — Score FX captures, suite evidence, REPORT.
+2. `806313e` — Score FX captures, suite evidence, REPORT.
 
 ## Scope notes
 
