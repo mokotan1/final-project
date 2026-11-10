@@ -82,4 +82,5 @@ Copy of this report: `C:\Users\user\score-fx-timing\REPORT.md` (parent CopyToBox
 
 ## Commits
 
-(filled after commit)
+1. `c016999` — Advance score FX on GMS 60 Hz wall clock, not render FPS.
+2. (this note) — Point REPORT at the evidence commit hash.
