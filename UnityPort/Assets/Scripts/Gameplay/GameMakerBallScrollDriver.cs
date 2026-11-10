@@ -17,6 +17,21 @@ namespace CushionChallenge.Gameplay
         Vector2 _scroll;
         const float ScrollStrength = 1f;
 
+        public Vector2 Scroll => _scroll;
+
+        /// <summary>GMS Step_0: scroll += strength * vel / (2πr); wrap via floor.</summary>
+        public static Vector2 AdvanceScroll(Vector2 scroll, Vector2 velocity, float radius, float strength = 1f)
+        {
+            var circumference = Mathf.PI * 2f * radius;
+            if (circumference <= 0.0001f)
+                return scroll;
+            scroll.x += strength * velocity.x / circumference;
+            scroll.y += strength * velocity.y / circumference;
+            scroll.x -= Mathf.Floor(scroll.x);
+            scroll.y -= Mathf.Floor(scroll.y);
+            return scroll;
+        }
+
         public void Bind(SpriteRenderer renderer)
         {
             // A serialized Resources material retains its shader in standalone builds.
@@ -36,14 +51,8 @@ namespace CushionChallenge.Gameplay
             if (_renderer == null || _renderer.sprite == null)
                 return;
 
-            var circumference = Mathf.PI * 2f * GameConstants.BallRadius;
-            if (circumference > 0.0001f && !UI.SettingsPanel.IsOpen)
-            {
-                _scroll.x += ScrollStrength * _motor.Velocity.x / circumference;
-                _scroll.y += ScrollStrength * _motor.Velocity.y / circumference;
-                _scroll.x -= Mathf.Floor(_scroll.x);
-                _scroll.y -= Mathf.Floor(_scroll.y);
-            }
+            if (!UI.SettingsPanel.IsOpen)
+                _scroll = AdvanceScroll(_scroll, _motor.Velocity, GameConstants.BallRadius, ScrollStrength);
 
             var sprite = _renderer.sprite;
             var tex = sprite.texture;

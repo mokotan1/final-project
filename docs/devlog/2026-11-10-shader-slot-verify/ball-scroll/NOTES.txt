@@ -1,0 +1,9 @@
+Endless seed=4242; player at 640,360; Shoot(right, 12); friction=0.
+Expect UV scroll via GameMakerBallScroll + soft shadow present.
+gmVisual.material=GameMakerBallScroll
+gmVisual.shader=CushionChallenge/GameMakerBallScroll
+shadow=True scrollDriver=True
+frame_00: pos=(664.0,360.0) vel=(12.00,0.00) scroll=(0.0743,0.0000)
+frame_01: pos=(712.0,360.0) vel=(12.00,0.00) scroll=(0.0292,0.0000)
+frame_02: pos=(748.0,360.0) vel=(12.00,0.00) scroll=(0.9842,0.0000)
+frame_03: pos=(784.0,360.0) vel=(12.00,0.00) scroll=(0.9391,0.0000)
