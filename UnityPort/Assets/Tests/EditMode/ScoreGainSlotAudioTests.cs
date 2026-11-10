@@ -84,5 +84,59 @@ namespace CushionChallenge.Tests.EditMode
             Assert.IsFalse(ScoreGainSlotAudio.SpinPlaying);
             Assert.IsFalse(ScoreGainSlotAudio.PayoutStarted);
         }
+
+        [TestCase(1f / 60f)]
+        [TestCase(1f / 144f)]
+        [TestCase(1f / 30f)]
+        public void RealtimeTick_SlotPayoutFiresWhenRemainingCrosses60(float dt)
+        {
+            var fx = new GameplayUiFxStore();
+            fx.StartScoreGain(0, 1000);
+            var life = fx.ScoreGainFx.Life;
+            Assert.AreEqual(150, life);
+
+            // Spin while remaining > 60 → age < 90. Drive to remaining == 61 (age 89).
+            var t = 0f;
+            var target = 89f / 60f;
+            while (t + 1e-8f < target)
+            {
+                var slice = System.Math.Min(dt, target - t);
+                fx.Tick(slice);
+                t += slice;
+            }
+
+            Assert.AreEqual(89, fx.ScoreGainFx.Age);
+            Assert.AreEqual(61, life - fx.ScoreGainFx.Age);
+            Assert.IsTrue(ScoreGainSlotAudio.SpinPlaying);
+            PortAudio.ResetPlayProbe();
+
+            // One more GMS step: remaining 60 → stop spin, one-shot payout.
+            fx.Tick(1f / 60f);
+            Assert.AreEqual(60, life - fx.ScoreGainFx.Age);
+            Assert.IsFalse(ScoreGainSlotAudio.SpinPlaying);
+            Assert.IsTrue(ScoreGainSlotAudio.PayoutStarted);
+            Assert.AreEqual(ScoreGainSlotAudio.PayoutName, PortAudio.LastPlayedName);
+
+            var plays = PortAudio.PlayProbeCount;
+            fx.Tick(dt);
+            fx.Tick(dt);
+            Assert.AreEqual(plays, PortAudio.PlayProbeCount, "payout must not double-fire across realtime ticks");
+        }
+
+        [Test]
+        public void LargeRealtimeDt_DoesNotSkipPayoutThreshold()
+        {
+            var fx = new GameplayUiFxStore();
+            fx.StartScoreGain(0, 1000);
+            // Jump across many steps including remaining==60 in one call; Sync per step.
+            // 2.0s = 120 frames into life 150 → still active, but past the payout trigger.
+            fx.Tick(2.0f);
+            Assert.IsTrue(ScoreGainSlotAudio.PayoutStarted);
+            Assert.IsFalse(ScoreGainSlotAudio.SpinPlaying);
+            Assert.IsTrue(fx.ScoreGainFx.Active);
+            Assert.AreEqual(120, fx.ScoreGainFx.Age);
+            fx.Tick(0.5f); // remaining 30 frames → end
+            Assert.IsFalse(fx.ScoreGainFx.Active);
+        }
     }
 }

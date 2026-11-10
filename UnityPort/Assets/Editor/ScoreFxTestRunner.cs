@@ -9,7 +9,7 @@ namespace CushionChallenge.Editor
 {
     public static class ScoreFxTestRunner
     {
-        const string OutDir = @"D:\final_project\docs\devlog\2026-11-10-score-fx\tests";
+        const string OutDir = @"D:\final_project\docs\devlog\2026-11-10-score-fx-timing\tests";
         static TestRunnerApi _api;
 
         [MenuItem("CushionChallenge/Score FX/Run Focused EditMode Tests")]

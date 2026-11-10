@@ -34,7 +34,8 @@ namespace CushionChallenge.UI
             if (SettingsPanel.IsOpen) return;
             if (_room == null)
                 return;
-            Fx.Tick();
+            // GMS obj_ui ages FX once per Step at option_game_speed 60 — not once per render frame.
+            Fx.Tick(Time.deltaTime);
             if (UiMessageTimerFrames > 0)
             {
                 UiMessageTimerFrames--;

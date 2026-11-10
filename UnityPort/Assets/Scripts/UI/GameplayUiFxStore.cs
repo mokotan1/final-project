@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using CushionChallenge.Core;
 using UnityEngine;
 
 namespace CushionChallenge.UI
@@ -51,16 +52,44 @@ namespace CushionChallenge.UI
         public ScoreGainFxState ScoreGainFx;
         public ScoreVoidFxState ScoreVoidFx;
 
+        /// <summary>Fractional GMS frames accrued from realtime deltas (1.0 == one Step).</summary>
+        double _gmsFrameCredit;
+
         public void ClearShotFx()
         {
             ScoreGainFx.Active = false;
             ScoreVoidFx.Active = false;
             PayoutFx.Clear();
             CushionFx.Clear();
+            _gmsFrameCredit = 0d;
             ScoreGainSlotAudio.StopAll();
         }
 
-        public void Tick()
+        /// <summary>Advance exactly one GMS Step (1/60 s). Used by EditMode tests and capture menus.</summary>
+        public void Tick() => AdvanceOneGmsStep();
+
+        /// <summary>
+        /// Advance Age/life on the GMS 60 Hz wall clock, independent of render FPS.
+        /// Accrues <c>deltaSeconds * TargetFps</c> frame credit and consumes whole steps,
+        /// carrying the fractional remainder. Syncs slot audio after every consumed step.
+        /// </summary>
+        public void Tick(float deltaSeconds)
+        {
+            if (deltaSeconds < 0f)
+                deltaSeconds = 0f;
+            // Promote float dt through double so e.g. 0.7f*60 does not stall at 41.99999 frames.
+            _gmsFrameCredit += (double)deltaSeconds * GameConstants.TargetFps;
+            const double wholeFrameEpsilon = 1e-4d;
+            // Cap steps per call so a huge hitch cannot spin forever; leftover stays in credit.
+            var maxSteps = 600;
+            while (_gmsFrameCredit + wholeFrameEpsilon >= 1d && maxSteps-- > 0)
+            {
+                _gmsFrameCredit = Math.Max(0d, _gmsFrameCredit - 1d);
+                AdvanceOneGmsStep();
+            }
+        }
+
+        void AdvanceOneGmsStep()
         {
             for (var i = CushionFx.Count - 1; i >= 0; i--)
             {
