@@ -1,4 +1,4 @@
-# Score FX timing parity (2026-11-10)
+﻿# Score FX timing parity (2026-11-10)
 
 Branch: `unity-gms-report`. Unity 6000.3.10f1. Tool: **Cursor CLI** (`cursor-agent`). GMS remains source of truth (read-only). No push.
 
@@ -83,4 +83,4 @@ Copy of this report: `C:\Users\user\score-fx-timing\REPORT.md` (parent CopyToBox
 ## Commits
 
 1. `c016999` — Advance score FX on GMS 60 Hz wall clock, not render FPS.
-2. (this note) — Point REPORT at the evidence commit hash.
+2. `5df2bd9` — Point REPORT at the evidence commit hash.
