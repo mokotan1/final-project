@@ -1,0 +1,26 @@
+FxParityTestRunner CueDirection-final-play 2026-11-10T01:14:02.0315806Z
+RunStarted count=23
+Passed: Fixture_312x15_PlayModeFixedUpdate_MatchesEditModeStepTrace — 
+Passed: Fixture_312x15_LiveProbe_MatchesEditModeLiveTrace — 
+Passed: DragRelease_Diagonal_MatchesGmsAim — 
+Passed: DragRelease_NorthPull_ShootsSouth — 
+Passed: DragRelease_ShootsAwayFromMouse_LikeGmsObjCue — 
+Passed: UpdateScreenPath_WestPullShootsEast_WhenCameraMaps — 
+Passed: AimGuide_VisibleOnlyWhileDraggingWithPower — 
+Passed: BallShadowsMatchGmsEllipsesFollowBallsAndReleaseMeshes — 
+Passed: BallDisplayTracksGameMakerCoordinatesWithoutMovingPhysics — 
+Passed: ScreenWorldAndGameMakerRoomCoordinatesAreInverses — 
+Passed: TableBoundsMatchGameMakerRoomBackground — 
+Passed: ExistingSceneBallsReceiveKinematicRigidbodiesAndRoomInitializes — 
+Passed: GameArtUsesUnlitMaterialWithoutSceneLighting — 
+Passed: RuntimeSpritesAreReleasedOnSceneUnload — 
+Passed: StoryModeAiBallUsesGmsTintAndEndlessDoesNotSpawnAi — 
+Passed: SettingsFreezeBallMotionAndBlockCueUntilClosed — 
+Passed: StoryDialogueBlocksCueAndMatchOverHidesIt — 
+Passed: ClassicStartsGame — 
+Passed: EndlessStartsGame — 
+Passed: MainMenuCanvasHasSprites — 
+Passed: SettingsOpenAndVolumeAdjust — 
+Passed: StoryStartsGame — 
+Passed: IntroShowsDialogueThenSeparateOpeningPrompt — 
+RunFinished result=Passed pass=23 fail=0 skip=0

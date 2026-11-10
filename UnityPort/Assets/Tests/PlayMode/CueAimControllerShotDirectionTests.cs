@@ -144,6 +144,28 @@ namespace CushionChallenge.Tests.PlayMode
             cue.ProcessRoomPointer(dragRoom, pressedThisFrame: false, held: true, releasedThisFrame: false);
             Assert.Greater(cue.DragPower, 0.5f);
 
+            // The visible cue body points toward the mouse; its tip pushes in the
+            // opposite direction, which must match both guide and shot velocity.
+            var visual = cue.GetComponent<GameMakerCueVisual>();
+            Assert.NotNull(visual);
+            visual.SendMessage("LateUpdate");
+            var sprite = cue.transform.Find("GmVisual").GetComponent<SpriteRenderer>();
+            Assert.IsTrue(sprite.enabled);
+            var expectedPush = GameConstants.LengthDir(expectedDeg, 1f);
+            var cueNear = (Vector2)GameMakerDisplay.ToRoom(sprite.transform.position);
+            var cueBody = (cueNear - playerRoom).normalized;
+            Assert.That(Vector2.Dot(cueBody, -expectedPush), Is.GreaterThan(0.999f), "Cue must be on the mouse side");
+            var displayBody = (Vector2)(sprite.transform.rotation * Vector3.right);
+            var expectedDisplayBody = new Vector2(-expectedPush.x, expectedPush.y);
+            Assert.That(Vector2.Dot(displayBody, expectedDisplayBody), Is.GreaterThan(0.999f), "Sprite body must extend away from its tip");
+            Assert.IsTrue(cue.TryGetAimGuide(out var guide));
+            Assert.That(Vector2.Dot((guide.End - guide.Start).normalized, expectedPush), Is.GreaterThan(0.999f), "Guide must follow the push");
+
+            // GMS point_direction(player, player) returns 0 even while dragging.
+            cue.ProcessRoomPointer(playerRoom, false, true, false);
+            visual.SendMessage("LateUpdate");
+            Assert.That(Mathf.Abs(Mathf.DeltaAngle(0f, sprite.transform.eulerAngles.z)), Is.LessThan(0.01f), "Zero-distance cue angle must match GMS");
+            cue.ProcessRoomPointer(dragRoom, false, true, false);
             cue.ProcessRoomPointer(dragRoom, pressedThisFrame: false, held: false, releasedThisFrame: true);
             Assert.True(cue.WantsShoot, "Release with power must request a shot.");
 

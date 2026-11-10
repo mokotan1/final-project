@@ -1,0 +1,7 @@
+CueAimController ProcessRoomPointer path.
+player=(640,360) press=(600.00, 360.00) drag=(460.00, 360.00)
+expected aim degrees=0 (east / away from mouse)
+dragging=True dragPower=13.500 aimDegWhileDrag=0.00
+wantsShoot=True power=13.500
+velocity after release=(13.500,0.000)
+expected vel=(13.500,0.000)

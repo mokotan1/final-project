@@ -87,32 +87,26 @@ namespace CushionChallenge.Gameplay
                 _cam = Camera.main;
 
             var playerPos = (Vector2)player.transform.position;
-            Vector2 roomMouse;
-            var mouse = Mouse.current;
-            if (mouse != null && _cam != null)
+            float cueAngle;
+            if (_aim.IsDragging)
             {
-                var world = _cam.ScreenToWorldPoint(mouse.position.ReadValue());
-                roomMouse = (Vector2)GameMakerDisplay.ToRoom(world);
-            }
-            else if (_aim.IsDragging)
-            {
-                // Capture/tests: reconstruct mouse from aim (mouse→player) so cue stays visible.
-                roomMouse = playerPos - GameConstants.LengthDir(_aim.AimDirectionDeg, 160f);
+                // The controller owns the sampled drag aim used by the guide and shot.
+                // The sprite extends from its tip toward the mouse, opposite the push.
+                cueAngle = _aim.DragPower == 0f ? 0f : _aim.AimDirectionDeg + 180f;
             }
             else
-                return false;
+            {
+                var mouse = Mouse.current;
+                if (mouse == null || _cam == null)
+                    return false;
+                var roomMouse = CueAimController.ScreenPointerToRoom(_cam, mouse.position.ReadValue());
+                cueAngle = CueAimController.PointDirectionDegrees(playerPos, roomMouse);
+            }
 
-            var playerDisp = (Vector2)GameMakerDisplay.ToDisplay(playerPos);
-            var mouseDisp = (Vector2)GameMakerDisplay.ToDisplay(roomMouse);
-            angleDeg = Mathf.Atan2(mouseDisp.y - playerDisp.y, mouseDisp.x - playerDisp.x) * Mathf.Rad2Deg;
-
-            var roomAngle = Mathf.Atan2(roomMouse.y - playerPos.y, roomMouse.x - playerPos.x) * Mathf.Rad2Deg;
-            var rad = roomAngle * Mathf.Deg2Rad;
+            // GMS degrees and Unity display-space rotation both have positive Y up.
+            angleDeg = cueAngle;
             var pullback = _aim.IsDragging ? _aim.DragPower * PullbackPerPower : 0f;
-            var dist = NearOffset + pullback;
-            nearRoom = new Vector2(
-                playerPos.x + Mathf.Cos(rad) * dist,
-                playerPos.y + Mathf.Sin(rad) * dist);
+            nearRoom = playerPos + GameConstants.LengthDir(cueAngle, NearOffset + pullback);
             return _renderer.sprite != null;
         }
 

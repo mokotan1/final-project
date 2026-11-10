@@ -1,0 +1,32 @@
+{
+  "external_project": "C:\\Users\\user\\AppData\\Local\\Temp\\fx-parity-gms-462mz5ay",
+  "game": "C:\\Users\\user\\AppData\\Local\\Temp\\fx-parity-gms-462mz5ay\\final_project.win",
+  "runtime": "C:\\ProgramData\\GameMakerStudio2-LTS2026\\Cache\\runtimes\\runtime-2026.0.0.23",
+  "source_file_count": 2357,
+  "source_changed": [],
+  "fixture_save_filename": "fx-parity-gms-462mz5ay.ini",
+  "runner_exit": 0,
+  "missing": [],
+  "screenshots": {
+    "aim-guide-drag": "8457cd4869fb04c056690eeb16da6131c9147b647b10a047fcd5a8975d154206",
+    "after-release": "3422d8eeb0e09c4e40f2f7f270626d21c507ebd23ea0229793df3ae60e05e566"
+  },
+  "fixture": {
+    "mode": "endless",
+    "player": [
+      640,
+      360
+    ],
+    "target": [
+      820,
+      300
+    ],
+    "pointer": [
+      460,
+      360
+    ],
+    "drag_power": 13.5,
+    "shot_direction_degrees": 0,
+    "release": "injected physics_shoot at capture age 30; screenshot at 32"
+  }
+}

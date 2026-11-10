@@ -1,0 +1,45 @@
+
+***************************************
+ *     GameMaker v2026.0.0.23    *
+***************************************
+Setting scheduler resolution to 1
+Attempting to use high process priority settings
+Set process priority to HIGH_PRIORITY_CLASS
+Set main thread priority to HIGHEST
+Registered with MMCSS 'Games' task
+Set MMCSS thread priority to CRITICAL
+Reading File C:\Users\user\AppData\Local\Temp\fx-parity-gms-462mz5ay\final_project.win took 2 ms
+DirectX11: Using hardware device
+Collision Event time(microsecs)=4
+Variable_Global_Init()
+PrepareGame()
+Audio_Init()
+Audio group 0 -> Loaded
+Attempting to set gamepadcount to 12
+No gamepad mapping found for GUID 03000000160400004782000000000000
+No gamepad mapping found for GUID 03000000160400004782000000000000
+Game_Prepare()
+Script_Prepare() 
+TimeLine_Prepare() 
+Object_Prepare() 
+Room_Prepare() 
+Finished PrepareGame() 
+Run_Start
+Done g_EffectsManager.Init()
+Done RenderStateManager
+CreateColPairs took 0.000000s 3 usecs for 14 object types obj_col_numb=0 physobjcount=5 resizes 0 final size 20
+Done ObjectLists
+Done Extension_Initialize
+About to startroom
+Total memory used = 42256143 (0x0284c70f) bytes 40.30MB
+Free memory = 5977920 (0x005b3740) bytes 5.70MB
+Peak memory used = 42256143 (0x0284c70f) bytes 40.30MB
+**********************************.
+Entering main loop.
+**********************************.
+FX_PARITY_CAPTURE aim-guide-drag
+FX_PARITY_CAPTURE after-release
+###game_end###0
+Attempting to set gamepadcount to 0
+Script_Free called with 226 and global 10
+Unsetting previous scheduler resolution of 1
