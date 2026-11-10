@@ -128,9 +128,10 @@ namespace CushionChallenge.UI
 
         public void StartScoreGain(int fromScore, int gain)
         {
-            var extraLife = gain >= 1000
-                ? Math.Min(180, (int)Math.Round(45 * Math.Log10(gain / 1000f)))
-                : 0;
+            // GMS rules_on_target_hit / story_versus_on_target_hit: big overlay only when gain >= 1000.
+            if (gain < 1000)
+                return;
+            var extraLife = Math.Min(180, (int)Math.Round(45 * Math.Log10(gain / 1000f)));
             ScoreGainFx = new ScoreGainFxState
             {
                 Active = true,

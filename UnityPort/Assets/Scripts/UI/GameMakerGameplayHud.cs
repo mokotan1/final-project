@@ -172,12 +172,14 @@ namespace CushionChallenge.UI
                 new Color(9f / 255f, 23f / 255f, 27f / 255f, 0.86f * bigAlpha), false);
             _draw.DrawRoundRect(guiW * 0.5f - 260f, bigY - 92f, guiW * 0.5f + 260f, bigY + 96f,
                 new Color(1f, 207f / 255f, 78f / 255f, bigAlpha), true);
+            // GMS Draw_64: title + gain number keep make_color_rgb(255, 207, 78); TOTAL is white.
+            var gold = new Color(255f / 255f, 207f / 255f, 78f / 255f, bigAlpha);
             var title = big.Life - big.Age <= 60 ? "PAYOUT!" : "BIG SCORE";
-            _draw.DrawScaled(guiW * 0.5f, bigY - 62f, title, 1.4f, new Color(1, 1, 1, bigAlpha), anchor: TextAnchor.MiddleCenter);
+            _draw.DrawScaled(guiW * 0.5f, bigY - 62f, title, 1.4f, gold, anchor: TextAnchor.MiddleCenter);
             var numberScale = 2.85f + 1.05f * burst;
             _draw.DrawScaled(guiW * 0.5f, bigY - 6f,
                 "+" + Mathf.RoundToInt(big.Gain * bigEased), numberScale,
-                new Color(1, 1, 1, bigAlpha), true, TextAnchor.MiddleCenter);
+                gold, true, TextAnchor.MiddleCenter);
             _draw.DrawScaled(guiW * 0.5f, bigY + 62f,
                 "TOTAL " + (big.From + Mathf.RoundToInt(big.Gain * bigEased)), 1.25f,
                 new Color(1, 1, 1, bigAlpha), anchor: TextAnchor.MiddleCenter);

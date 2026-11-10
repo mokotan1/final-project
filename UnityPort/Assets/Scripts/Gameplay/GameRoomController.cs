@@ -449,20 +449,34 @@ namespace CushionChallenge.Gameplay
                 {
                     var scoredBefore = _story.ShotScored;
                     var pendingBefore = _story.ShotPendingPoints;
+                    var scoreBefore = _story.CurrentTurn == StoryTurnSide.Player
+                        ? _story.PlayerScore : _story.AiScore;
                     _story.OnTargetHit();
-                    // GMS: snd_payout only when rules succeed and score_gain_fx is not active (>=1000).
+                    // GMS: payout/gain FX + snd_payout only when rules newly succeed; no snd_payout under big gain FX.
                     if (_story.ShotScored && !scoredBefore && !_story.ShotPenalized
-                        && _story.ShotPendingPoints > pendingBefore
-                        && _story.ShotPendingPoints < 1000)
-                        CushionHitPresentation.PlayTargetPayoutSfx();
+                        && _story.ShotPendingPoints > pendingBefore)
+                    {
+                        _gameUi?.OnStoryTargetHit(otherBall.transform.position, _story.ShotPendingPoints,
+                            _story.ShotCushionCount, _story.RiskShotActive, scoreBefore);
+                        if (_story.ShotPendingPoints < 1000)
+                            CushionHitPresentation.PlayTargetPayoutSfx();
+                    }
                 }
                 else if (otherBall.Role == BallRole.Foul)
                 {
                     var risk = _story.RiskShotActive;
+                    var pending = _story.ShotPendingPoints;
+                    var score = _story.CurrentTurn == StoryTurnSide.Player
+                        ? _story.PlayerScore : _story.AiScore;
                     var penalizedBefore = _story.ShotPenalized;
+                    var foulPos = Striker != null ? (Vector2)Striker.transform.position
+                        : (Vector2)_playerBall.transform.position;
                     _story.OnFoulHit();
                     if (_story.ShotPenalized && !penalizedBefore)
+                    {
+                        _gameUi?.OnEndlessFoulHit(foulPos, risk, score, pending);
                         CushionHitPresentation.PlayFoulSfx(risk);
+                    }
                 }
                 RefreshHud();
                 return;
@@ -477,12 +491,15 @@ namespace CushionChallenge.Gameplay
                 var scoredBefore = _rules.ShotScored;
                 var pendingBefore = _rules.ShotPendingPoints;
                 _rules.OnTargetHit(_cushionsThisShot);
-                _gameUi?.OnEndlessTargetHit(otherBall.transform.position, _rules.ShotPendingPoints,
-                    _rules.ShotCushionCount, _rules.RiskShotActive, scoreBefore);
+                // GMS rules_on_target_hit returns false after first score — only then push payout/gain FX.
                 if (_rules.ShotScored && !scoredBefore && !_rules.ShotPenalized
-                    && _rules.ShotPendingPoints > pendingBefore
-                    && _rules.ShotPendingPoints < 1000)
-                    CushionHitPresentation.PlayTargetPayoutSfx();
+                    && _rules.ShotPendingPoints > pendingBefore)
+                {
+                    _gameUi?.OnEndlessTargetHit(otherBall.transform.position, _rules.ShotPendingPoints,
+                        _rules.ShotCushionCount, _rules.RiskShotActive, scoreBefore);
+                    if (_rules.ShotPendingPoints < 1000)
+                        CushionHitPresentation.PlayTargetPayoutSfx();
+                }
             }
             else if (otherBall.Role == BallRole.Foul)
             {
@@ -491,9 +508,11 @@ namespace CushionChallenge.Gameplay
                 var risk = _rules.RiskShotActive;
                 var penalizedBefore = _rules.ShotPenalized;
                 _rules.OnFoulHit(risk);
-                _gameUi?.OnEndlessFoulHit(_playerBall.transform.position, risk, score, pending);
                 if (_rules.ShotPenalized && !penalizedBefore)
+                {
+                    _gameUi?.OnEndlessFoulHit(_playerBall.transform.position, risk, score, pending);
                     CushionHitPresentation.PlayFoulSfx(risk);
+                }
             }
 
             RefreshHud();
@@ -566,6 +585,7 @@ namespace CushionChallenge.Gameplay
                 {
                     if (!_story.TryBeginShot(strikerSide))
                         return;
+                    _gameUi?.OnEndlessShotBegin();
                     _cushionsThisShot = 0;
                     _shotInProgress = true;
                     _endShotHandled = false;

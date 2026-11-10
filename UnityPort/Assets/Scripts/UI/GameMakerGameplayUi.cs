@@ -293,6 +293,20 @@ namespace CushionChallenge.UI
                 Fx.StartScoreGain(scoreBefore, creditedGain);
         }
 
+        /// <summary>GMS story_versus_on_target_hit payout_fx + optional score_gain_fx (fifty-round mult).</summary>
+        public void OnStoryTargetHit(Vector2 roomPos, int creditedGain, int cushionCount, bool riskActive, int scoreBefore)
+        {
+            var gui = roomPos;
+            float mult;
+            if (riskActive)
+                mult = cushionCount <= 0 ? 1f : Mathf.Pow(10f, Mathf.Min(6, cushionCount));
+            else
+                mult = creditedGain / 100f;
+            Fx.AddPayout(gui.x, gui.y, creditedGain, mult);
+            if (creditedGain >= 1000)
+                Fx.StartScoreGain(scoreBefore, creditedGain);
+        }
+
         public void OnEndlessFoulHit(Vector2 roomPos, bool riskActive, int score, int pending)
         {
             var gui = roomPos;
