@@ -1,5 +1,13 @@
 {
   "dependencies": {
+    "com.local.spark-reload": {
+      "version": "file:com.local.spark-reload",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.nuget.mono-cecil": "1.10.1"
+      }
+    },
     "com.unity.2d.animation": {
       "version": "13.0.4",
       "depth": 0,

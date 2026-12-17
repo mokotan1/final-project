@@ -1,0 +1,214 @@
+Whisky.png
+size: 4089,2101
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+background_00
+  bounds: 2,2,1672,941
+character_00
+  bounds: 1678,2,1240,875
+rolled_sleeve_00
+  bounds: 2922,2,689,421
+wrist_decanter_00
+  bounds: 2,947,585,419
+stream_61
+  bounds: 591,947,102,330
+stream_62
+  bounds: 697,947,80,323
+stream_04
+  bounds: 781,947,96,321
+stream_13
+  bounds: 881,947,110,321
+stream_12
+  bounds: 995,947,105,320
+stream_14
+  bounds: 1104,947,94,320
+stream_16
+  bounds: 1202,947,102,320
+stream_17
+  bounds: 1308,947,106,320
+stream_18
+  bounds: 1418,947,101,320
+stream_60
+  bounds: 1523,947,99,320
+stream_15
+  bounds: 1626,947,98,319
+stream_05
+  bounds: 1728,947,103,318
+stream_11
+  bounds: 1835,947,100,318
+stream_19
+  bounds: 1939,947,104,318
+stream_06
+  bounds: 2047,947,110,317
+stream_20
+  bounds: 2161,947,110,317
+stream_22
+  bounds: 2275,947,100,317
+stream_07
+  bounds: 2379,947,114,316
+stream_21
+  bounds: 2497,947,96,316
+stream_23
+  bounds: 2597,947,103,316
+stream_10
+  bounds: 2704,947,106,315
+stream_24
+  bounds: 2814,947,106,315
+stream_08
+  bounds: 2924,947,98,312
+stream_09
+  bounds: 3026,947,100,312
+stream_25
+  bounds: 3130,947,100,312
+stream_28
+  bounds: 3234,947,98,312
+stream_26
+  bounds: 3336,947,106,311
+stream_27
+  bounds: 3446,947,113,311
+stream_29
+  bounds: 3563,947,100,311
+stream_59
+  bounds: 3667,947,95,311
+stream_30
+  bounds: 3766,947,103,309
+stream_31
+  bounds: 3873,947,107,307
+stream_32
+  bounds: 3984,947,103,307
+stream_33
+  bounds: 2,1370,109,307
+stream_34
+  bounds: 115,1370,115,307
+stream_58
+  bounds: 234,1370,104,306
+stream_35
+  bounds: 342,1370,98,305
+stream_57
+  bounds: 444,1370,102,305
+stream_36
+  bounds: 550,1370,100,302
+stream_37
+  bounds: 654,1370,104,302
+stream_38
+  bounds: 762,1370,99,302
+stream_39
+  bounds: 865,1370,106,302
+stream_56
+  bounds: 975,1370,100,302
+stream_40
+  bounds: 1079,1370,111,301
+stream_41
+  bounds: 1194,1370,116,299
+stream_55
+  bounds: 1314,1370,98,298
+stream_42
+  bounds: 1416,1370,98,297
+stream_44
+  bounds: 1518,1370,107,297
+stream_45
+  bounds: 1629,1370,102,297
+stream_43
+  bounds: 1735,1370,102,296
+stream_46
+  bounds: 1841,1370,107,296
+stream_47
+  bounds: 1952,1370,111,294
+stream_51
+  bounds: 2067,1370,109,294
+stream_48
+  bounds: 2180,1370,117,293
+stream_50
+  bounds: 2301,1370,105,293
+stream_52
+  bounds: 2410,1370,102,293
+stream_54
+  bounds: 2516,1370,112,293
+stream_49
+  bounds: 2632,1370,102,292
+stream_53
+  bounds: 2738,1370,107,292
+stream_63
+  bounds: 2849,1370,77,286
+stream_64
+  bounds: 2930,1370,66,224
+stream_03
+  bounds: 3000,1370,64,217
+whisky_level_00
+  bounds: 3068,1370,282,139
+whisky_level_01
+  bounds: 3354,1370,282,139
+whisky_level_02
+  bounds: 3640,1370,282,139
+whisky_level_03
+  bounds: 2,1681,282,139
+whisky_level_04
+  bounds: 288,1681,282,139
+whisky_level_05
+  bounds: 574,1681,282,139
+whisky_level_06
+  bounds: 860,1681,282,139
+whisky_level_07
+  bounds: 1146,1681,282,139
+whisky_level_08
+  bounds: 1432,1681,282,139
+whisky_level_09
+  bounds: 1718,1681,282,139
+whisky_level_10
+  bounds: 2004,1681,282,139
+whisky_level_11
+  bounds: 2290,1681,282,139
+whisky_level_12
+  bounds: 2576,1681,282,139
+whisky_level_13
+  bounds: 2862,1681,282,139
+whisky_level_14
+  bounds: 3148,1681,282,139
+whisky_level_15
+  bounds: 3434,1681,282,139
+whisky_level_16
+  bounds: 3720,1681,282,139
+whisky_level_17
+  bounds: 2,1824,282,139
+whisky_level_18
+  bounds: 288,1824,282,139
+whisky_level_19
+  bounds: 574,1824,282,139
+whisky_level_20
+  bounds: 860,1824,282,139
+whisky_level_21
+  bounds: 1146,1824,282,139
+whisky_level_22
+  bounds: 1432,1824,282,139
+whisky_level_23
+  bounds: 1718,1824,282,139
+whisky_level_24
+  bounds: 2004,1824,282,139
+whisky_level_25
+  bounds: 2290,1824,282,139
+whisky_level_26
+  bounds: 2576,1824,282,139
+whisky_level_27
+  bounds: 2862,1824,282,139
+whisky_level_28
+  bounds: 3148,1824,282,139
+whisky_level_29
+  bounds: 3434,1824,282,139
+whisky_level_30
+  bounds: 3720,1824,282,139
+stream_65
+  bounds: 4006,1824,75,136
+stream_02
+  bounds: 2,1967,53,132
+blink_01
+  bounds: 59,1967,365,114
+blink_00
+  bounds: 428,1967,365,102
+stream_01
+  bounds: 797,1967,37,67
+stream_66
+  bounds: 838,1967,69,43
+stream_00
+  bounds: 911,1967,23,26
+

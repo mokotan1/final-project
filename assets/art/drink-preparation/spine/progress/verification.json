@@ -1,0 +1,188 @@
+{
+  "Cocktail": {
+    "width": 1672,
+    "height": 941,
+    "psdLayers": 2,
+    "foregroundPixels": 844734,
+    "portraitRgbDiff": 0,
+    "layerChannelDiff": 0,
+    "compositeDiff": 0,
+    "samples": 193,
+    "bones": 4,
+    "regions": 79,
+    "blinkStart": 0.5833333333333334,
+    "blinkEnd": 0.7333333333333333,
+    "firstStream": 1.4833333333333334,
+    "lastStream": 2.9166666666666665,
+    "events": [
+      {
+        "name": "shake",
+        "time": 0.08
+      },
+      {
+        "name": "shake",
+        "time": 0.32
+      },
+      {
+        "name": "shake",
+        "time": 0.5599999999999999
+      },
+      {
+        "name": "shake",
+        "time": 0.7999999999999999
+      },
+      {
+        "name": "shake",
+        "time": 1.04
+      },
+      {
+        "name": "pour_start",
+        "time": 1.48
+      },
+      {
+        "name": "pour_stop",
+        "time": 2.8
+      },
+      {
+        "name": "ready",
+        "time": 3.2
+      }
+    ]
+  },
+  "Beer": {
+    "width": 1672,
+    "height": 941,
+    "psdLayers": 2,
+    "foregroundPixels": 1098894,
+    "portraitRgbDiff": 0,
+    "layerChannelDiff": 0,
+    "compositeDiff": 0,
+    "samples": 193,
+    "bones": 5,
+    "regions": 102,
+    "blinkStart": 1.4166666666666667,
+    "blinkEnd": 1.5833333333333333,
+    "firstStream": 0.5,
+    "lastStream": 2.6166666666666667,
+    "events": [
+      {
+        "name": "tap_open",
+        "time": 0.5
+      },
+      {
+        "name": "pour_start",
+        "time": 0.5
+      },
+      {
+        "name": "tap_close",
+        "time": 2.55
+      },
+      {
+        "name": "pour_stop",
+        "time": 2.55
+      },
+      {
+        "name": "ready",
+        "time": 3.2
+      }
+    ]
+  },
+  "Whisky": {
+    "width": 1672,
+    "height": 941,
+    "psdLayers": 2,
+    "foregroundPixels": 972418,
+    "portraitRgbDiff": 0,
+    "layerChannelDiff": 0,
+    "compositeDiff": 0,
+    "samples": 193,
+    "bones": 3,
+    "regions": 104,
+    "blinkStart": 0.8833333333333333,
+    "blinkEnd": 1.0333333333333334,
+    "firstStream": 0.5,
+    "lastStream": 2.716666666666667,
+    "events": [
+      {
+        "name": "pour_start",
+        "time": 0.5
+      },
+      {
+        "name": "pour_stop",
+        "time": 2.55
+      },
+      {
+        "name": "ready",
+        "time": 3.2
+      }
+    ]
+  },
+  "Vodka": {
+    "width": 1672,
+    "height": 941,
+    "psdLayers": 2,
+    "foregroundPixels": 880517,
+    "portraitRgbDiff": 0,
+    "layerChannelDiff": 0,
+    "compositeDiff": 0,
+    "samples": 193,
+    "bones": 3,
+    "regions": 105,
+    "blinkStart": 1.9666666666666666,
+    "blinkEnd": 2.1166666666666667,
+    "firstStream": 0.5,
+    "lastStream": 2.716666666666667,
+    "events": [
+      {
+        "name": "pour_start",
+        "time": 0.5
+      },
+      {
+        "name": "pour_stop",
+        "time": 2.55
+      },
+      {
+        "name": "wristSettle",
+        "time": 2.82
+      },
+      {
+        "name": "ready",
+        "time": 3.2
+      }
+    ]
+  },
+  "Gin": {
+    "width": 1672,
+    "height": 941,
+    "psdLayers": 2,
+    "foregroundPixels": 849973,
+    "portraitRgbDiff": 0,
+    "layerChannelDiff": 0,
+    "compositeDiff": 0,
+    "samples": 193,
+    "bones": 4,
+    "regions": 76,
+    "blinkStart": 2.55,
+    "blinkEnd": 2.7,
+    "firstStream": 0.3333333333333333,
+    "lastStream": 1.7,
+    "events": [
+      {
+        "name": "pour_start",
+        "time": 0.32
+      },
+      {
+        "name": "pour_stop",
+        "time": 1.56
+      },
+      {
+        "name": "stir",
+        "time": 1.97
+      },
+      {
+        "name": "ready",
+        "time": 3.2
+      }
+    ]
+  }
+}

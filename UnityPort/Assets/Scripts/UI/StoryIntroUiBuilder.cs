@@ -1,6 +1,6 @@
-using CushionChallenge.Core;
 using UnityEngine;
 using UnityEngine.UI;
+using static CushionChallenge.UI.GameMakerMenuUiRect;
 
 namespace CushionChallenge.UI
 {
@@ -9,135 +9,163 @@ namespace CushionChallenge.UI
         public const string IntroCanvasName = "IntroCanvas";
         public const string SpeakerName = "SpeakerText";
         public const string BodyName = "BodyText";
-        static readonly Color Cream = new Color32(241, 228, 195, 255);
-        static readonly Color Brass = new Color32(214, 169, 82, 255);
+        static readonly Color Cream = new Color32(248, 235, 206, 255);
+        static readonly Color Brass = new Color32(255, 207, 120, 255);
 
         public static bool HasIntroUi(Transform root) => root != null && root.Find(IntroCanvasName) != null;
 
-        public static void Build(Transform root, out Text speaker, out Text body)
+        internal static void AddRiverWindow(Transform room) =>
+            Art(room, "RiverWindow", "Menu/BarRiverWindow", 650, 32, 468, 408);
+
+        internal static CounterBartenderRig AddCounterScene(Transform room, out RectTransform top)
         {
-            var old = root.Find(IntroCanvasName);
-            var existingDialogue = old != null ? old.Find("DialogueScreen") : null;
-            if (existingDialogue != null && old.Find("OpeningScreen") != null)
-            {
-                speaker = existingDialogue.Find(SpeakerName).GetComponent<Text>();
-                body = existingDialogue.Find(BodyName).GetComponent<Text>();
-                return;
-            }
-            var go = old != null ? old.gameObject : new GameObject(IntroCanvasName);
-            if (old == null) go.transform.SetParent(root, false);
-            var canvas = go.GetComponent<Canvas>();
-            if (canvas == null) canvas = go.AddComponent<Canvas>();
-            canvas.renderMode = RenderMode.ScreenSpaceOverlay;
-            var scaler = go.GetComponent<CanvasScaler>();
-            if (scaler == null) scaler = go.AddComponent<CanvasScaler>();
-            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
-            scaler.referenceResolution = new Vector2(1280, 720);
-            scaler.matchWidthOrHeight = 0.5f;
-            if (go.GetComponent<GraphicRaycaster>() == null) go.AddComponent<GraphicRaycaster>();
+            var actor = Box(room, "CounterBartender", 86, 90, 512, 512);
+            actor.localScale = new Vector3(.837f, .837f, 1);
+            top = BarEntrySequence.AddCounter(room);
+            return actor.gameObject.AddComponent<CounterBartenderRig>();
+        }
 
-            var dialogue = Group(go.transform, "DialogueScreen");
-            var bg = go.transform.Find("Bg");
-            if (bg != null)
+        public static StoryIntroView Build(Transform root, out Text speaker, out Text body)
+        {
+            var canvas = root.Find(IntroCanvasName);
+            if (canvas == null)
             {
-                bg.SetParent(dialogue, false); bg.name = "Night";
-                Place((RectTransform)bg, 0, 0, 1280, 720);
-                var image = bg.GetComponent<Image>();
-                if (image == null) image = bg.gameObject.AddComponent<Image>();
-                var texture = Resources.Load<Texture2D>("GameArt/Opening/intro_night_background");
-                if (texture != null && Application.isPlaying)
-                {
-                    var sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), new Vector2(0.5f, 0.5f));
-                    image.sprite = sprite;
-                    var owner = bg.gameObject.AddComponent<IntroGeneratedSpriteOwner>();
-                    owner.sprite = sprite;
-                }
-                else if (texture != null)
-                {
-                    var sprites = Resources.LoadAll<Sprite>("GameArt/Opening/intro_night_background");
-                    if (sprites.Length > 0) image.sprite = sprites[0];
-                }
-                image.color = Color.white; image.enabled = true; image.raycastTarget = false;
+                canvas = new GameObject(IntroCanvasName, typeof(Canvas)).transform;
+                canvas.SetParent(root, false);
+                canvas.gameObject.AddComponent<CanvasScaler>();
             }
-            else AddTexture(dialogue, "Night", "GameArt/Opening/intro_night_background", 0, 0, 1280, 720);
-            AddRect(dialogue, "Dim", 0, 0, 1280, 720, new Color(0, 0, 0, 0.42f));
-            AddTexture(dialogue, "Bartender", "GameArt/Opening/intro_bartender", 893.72f, 109.76f, 232.56f, 522.24f);
-            AddRect(dialogue, "Panel", 92, 440, 1096, 242, new Color32(15, 35, 32, 240));
-            AddRect(dialogue, "Border", 92, 440, 1096, 6, Brass);
-            speaker = MakeText(dialogue, SpeakerName, 130, 473, 930, 34, 24, Brass, go.transform.Find(SpeakerName));
-            body = MakeText(dialogue, BodyName, 130, 526, 1000, 80, 24, Cream, go.transform.Find(BodyName));
-            MakeText(dialogue, "HintText", 130, 640, 600, 28, 13, Cream, go.transform.Find("HintText")).text = "클릭 또는 ENTER";
-            MakeText(dialogue, "CounterText", 1040, 639, 120, 28, 13, Brass);
+            var view = canvas.GetComponent<StoryIntroView>();
+            if (view == null)
+            {
+                // Retire the static portrait and labels from older authored scenes.
+                foreach (Transform child in canvas)
+                {
+                    child.gameObject.SetActive(false);
+                    child.name = "Legacy" + child.name;
+                }
+                canvas.GetComponent<Canvas>().renderMode = RenderMode.ScreenSpaceOverlay;
+                var scaler = canvas.GetComponent<CanvasScaler>() ?? canvas.gameObject.AddComponent<CanvasScaler>();
+                scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+                scaler.referenceResolution = new Vector2(Width, Height);
+                scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
+                view = canvas.gameObject.AddComponent<StoryIntroView>();
+                Populate(view);
+            }
+            speaker = view.Speaker;
+            body = view.Body;
+            return view;
+        }
 
-            var opening = Group(go.transform, "OpeningScreen");
-            AddTexture(opening, "OpeningImage", "GameArt/Opening/spr_story_opening", 0, 0, 1280, 720);
-            AddRect(opening, "HintBackground", 18, 660, 392, 48, new Color(0, 0, 0, 0.75f));
-            MakeText(opening, "HintText", 32, 676, 378, 30, 13, Cream).text = "클릭 / ENTER: 시작";
-            var prompt = MakeText(opening, "StartPrompt", 410, 650, 460, 50, 24, Cream);
-            prompt.alignment = TextAnchor.MiddleCenter;
-            prompt.text = "시작하려면 클릭하세요";
-            opening.gameObject.SetActive(false);
+        static void Populate(StoryIntroView v)
+        {
+            var room = Group(v.transform, "DialogueScreen");
+            v.Room = room.gameObject;
+            Art(room, "BarInterior", "Menu/spr_mode_select_bg", 0, 0, Width, Height);
+            AddRiverWindow(room);
+            v.Actor = AddCounterScene(room, out _);
+            v.Coaster = Art(room, "Coaster", "Menu/DrinkMat", 345, 524, 180, 68);
+            v.Menu = Box(room, "OrderMenu", 0, 0, 472, 440);
+            Art(v.Menu, "Shadow", "Menu/OrderCover", 9, 12, 472, 440).color = new Color(0, 0, 0, .56f);
+            v.Cover = Art(v.Menu, "Cover", "Menu/OrderCover", 0, 0, 472, 440);
+            v.Page = Art(v.Menu, "Page", "Menu/OrderCard", 0, 0, 472, 440);
+            var heading = Label(v.Page.transform, "MenuTitle", 56, 48, 360, 54, 28, Brass, true);
+            heading.text = "오늘의 한 잔";
+            heading.alignment = TextAnchor.MiddleCenter;
+            v.Drink = Art(room, "Drink", null, 0, 0, 128, 153.6f);
+            v.Coaster.enabled = v.Drink.enabled = false;
+
+            var panel = Box(room, "Panel", 506, 482, 730, 194);
+            panel.gameObject.AddComponent<TavernDialogueFrame>();
+            v.Panel = panel.gameObject;
+            v.Speaker = Label(room, SpeakerName, 544, 501, 530, 36, 24, Brass, true);
+            v.Body = Label(room, BodyName, 544, 544, 658, 76, 26, Cream);
+            v.Body.horizontalOverflow = HorizontalWrapMode.Wrap;
+            v.Hint = Label(room, "HintText", 544, 635, 490, 28, 16, Cream);
+            v.Action = Label(room, "ActionText", 1034, 635, 164, 28, 16, Brass);
+            v.Action.alignment = TextAnchor.UpperRight;
+
+            // The answers sit immediately above the conversation, on the player's side.
+            var replies = Box(room, "Replies", 844, 332, 392, 140);
+            replies.gameObject.AddComponent<TavernDialogueFrame>();
+            v.Replies = replies.gameObject;
+            v.Replies.SetActive(false);
+
+            for (int i = 0; i < 7; i++)
+            {
+                bool order = i < 5;
+                int index = order ? i : i - 5;
+                float y = order ? 110 + index * 54 : 16 + index * 56;
+                var row = Box(order ? v.Page.transform : replies, "Choice" + i, order ? 66 : 26, y, 340, 48);
+                v.Rows[i] = row;
+                v.Highlights[i] = Art(row, "Focus", "Menu/BarChoice", 0, 0, 340, 48);
+                var key = Label(row, "Key", 18, 0, 30, 48, 18, Brass);
+                key.alignment = TextAnchor.MiddleCenter;
+                key.text = (index + 1).ToString();
+                if (order)
+                {
+                    var art = StoryIntroView.Drinks[i].Art;
+                    v.Icons[i] = Art(row, art, "Menu/Drink" + art, 88, 3, 35, 42);
+                }
+                var label = Label(row, "ChoiceText", order ? 141 : 56, 0, order ? 150 : 244, 48,
+                    order ? 24 : 20, Cream, true);
+                label.alignment = TextAnchor.MiddleLeft;
+                if (order) label.text = StoryIntroView.Drinks[i].Name;
+                else v.Answers[index] = label;
+                row.gameObject.SetActive(false);
+            }
+            var film = Art(room, "LessonB", null, 0, 0, Width, Height);
+            film.enabled = false;
+            v.Lesson = film.gameObject.AddComponent<StoryLesson>();
+            var controls = Label(film.transform, "LessonControls", 634, 561, 400, 36, 17, Cream);
+            controls.text = "SPACE  건너뛰기    /    ESC  설정";
+            controls.alignment = TextAnchor.MiddleRight;
+            controls.enabled = false;
+            v.Lesson.Controls = controls;
+            v.Fade = Box(room, "OrderFade", 0, 0, Width, Height).gameObject.AddComponent<Image>();
+            v.Fade.color = Color.clear;
+            v.Fade.raycastTarget = false;
+
+            var opening = Group(v.transform, "OpeningScreen");
+            v.Opening = opening.gameObject;
+            Art(opening, "OpeningImage", "Opening/spr_story_opening", 0, 0, Width, Height);
+            var rail = Box(opening, "StartRail", 54, 560, 486, 128);
+            rail.gameObject.AddComponent<TavernDialogueFrame>();
+            var guest = Label(rail, "Guest", 26, 15, 434, 26, 18, Brass, true);
+            guest.text = "플레이어";
+            v.Acceptance = Label(rail, "Acceptance", 26, 44, 434, 36, 24, Cream);
+            v.Prompt = Label(rail, "StartPrompt", 26, 86, 434, 26, 16, Brass);
+            v.Prompt.alignment = TextAnchor.MiddleRight;
+            v.Prompt.text = "ESC  설정      클릭  /  ENTER    경기 시작";
+            v.Opening.SetActive(false);
         }
 
         static Transform Group(Transform parent, string name)
         {
-            var g = new GameObject(name, typeof(RectTransform));
-            g.transform.SetParent(parent, false);
-            var r = (RectTransform)g.transform;
-            r.anchorMin = Vector2.zero; r.anchorMax = Vector2.one;
-            r.offsetMin = Vector2.zero; r.offsetMax = Vector2.zero;
-            return g.transform;
-        }
-        static RectTransform Box(Transform parent, string name, float x, float y, float w, float h)
-        {
-            var g = new GameObject(name, typeof(RectTransform));
-            g.transform.SetParent(parent, false);
-            var r = (RectTransform)g.transform;
-            Place(r, x, y, w, h);
+            var r = Box(parent, name, 0, 0, Width, Height);
+            r.anchorMin = r.anchorMax = r.pivot = new Vector2(.5f, .5f);
             return r;
         }
-        static void Place(RectTransform r, float x, float y, float w, float h)
-        {
-            r.anchorMin = r.anchorMax = new Vector2(0, 1); r.pivot = new Vector2(0, 1);
-            r.anchoredPosition = new Vector2(x, -y); r.sizeDelta = new Vector2(w, h);
-        }
-        static void AddRect(Transform parent, string name, float x, float y, float w, float h, Color color)
-        {
-            var image = Box(parent, name, x, y, w, h).gameObject.AddComponent<Image>();
-            image.color = color; image.raycastTarget = false;
-        }
-        static void AddTexture(Transform parent, string name, string path, float x, float y, float w, float h)
+
+        static RawImage Art(Transform parent, string name, string path, float x, float y, float w, float h)
         {
             var image = Box(parent, name, x, y, w, h).gameObject.AddComponent<RawImage>();
-            image.texture = Resources.Load<Texture2D>(path);
+            if (path != null) image.texture = Resources.Load<Texture2D>("GameArt/" + path);
             image.raycastTarget = false;
+            return image;
         }
-        static Text MakeText(Transform parent, string name, float x, float y, float w, float h, int size, Color color, Transform existing = null)
+
+        static Text Label(Transform parent, string name, float x, float y, float w, float h, int size,
+            Color color, bool bold = false)
         {
-            RectTransform rect;
-            if (existing != null)
-            {
-                existing.SetParent(parent, false);
-                rect = (RectTransform)existing;
-                Place(rect, x, y, w, h);
-            }
-            else rect = Box(parent, name, x, y, w, h);
-            var text = rect.GetComponent<Text>();
-            if (text == null) text = rect.gameObject.AddComponent<Text>();
-            GameUiFonts.Apply(text); text.fontSize = size; text.color = color;
-            text.alignment = TextAnchor.UpperLeft; text.raycastTarget = false;
+            var text = Box(parent, name, x, y, w, h).gameObject.AddComponent<Text>();
+            GameUiFonts.Apply(text, bold);
+            text.fontSize = size;
+            text.color = color;
+            text.alignment = TextAnchor.UpperLeft;
+            text.raycastTarget = false;
             text.horizontalOverflow = HorizontalWrapMode.Overflow;
             text.verticalOverflow = VerticalWrapMode.Overflow;
             return text;
-        }
-    }
-
-    public class IntroGeneratedSpriteOwner : MonoBehaviour
-    {
-        public Sprite sprite;
-        void OnDestroy()
-        {
-            if (sprite != null) Destroy(sprite);
         }
     }
 }

@@ -7,6 +7,9 @@ namespace CushionChallenge.Core
     {
         static AudioSource _source;
         static AudioSource _silentWarm;
+        static AudioSource _settingsFeedback;
+        static readonly List<AudioSource> PausedIntroVoices = new();
+        static readonly List<(AudioSource source, float gain)> EffectVoices = new();
         static readonly Dictionary<string, AudioClip> ClipCache = new();
         static readonly Dictionary<string, AudioSource> Loops = new();
         static readonly HashSet<string> ActiveLoops = new();
@@ -69,6 +72,7 @@ namespace CushionChallenge.Core
                     Object.DontDestroyOnLoad(go);
                 _source = go.AddComponent<AudioSource>();
                 _source.playOnAwake = false;
+                _source.volume = SfxScale;
                 return _source;
             }
         }
@@ -89,7 +93,28 @@ namespace CushionChallenge.Core
             }
         }
 
-        static float VolumeScale => PortSaveStore.AudioVolumePercent / 100f;
+        static float MasterScale => PortSaveStore.AudioVolumePercent / 100f;
+        internal static float SfxScale => MasterScale * (PortSaveStore.SfxVolumePercent / 100f);
+
+        internal static float MusicScale => .22f * MasterScale * (PortSaveStore.BgmVolumePercent / 100f);
+
+        internal static void ApplyVolumes()
+        {
+            PortMusic.ApplyVolume();
+            var effects = SfxScale;
+            if (_source != null) _source.volume = effects;
+            foreach (var (source, gain) in EffectVoices)
+                if (source != null) source.volume = gain * effects;
+        }
+
+        // Pitched hits and loops have their own sources. Retain the original gain
+        // so a muted voice can be restored while it is still playing.
+        static void SetEffectGain(AudioSource source, float gain)
+        {
+            EffectVoices.RemoveAll(voice => voice.source == null);
+            EffectVoices.Add((source, gain));
+            source.volume = gain * SfxScale;
+        }
 
         /// <summary>
         /// Resolve clip from cache or Resources.Load once. Cache miss loads and stores.
@@ -155,6 +180,33 @@ namespace CushionChallenge.Core
                 warm.Stop();
         }
 
+        // Keep the music and settings feedback audible while the intro is frozen.
+        internal static void PauseIntro(AudioSource feedback)
+        {
+            _settingsFeedback = feedback;
+            PauseVoice(_source);
+            foreach (var (source, _) in EffectVoices) PauseVoice(source);
+
+            static void PauseVoice(AudioSource voice)
+            {
+                if (voice == null || !voice.isPlaying) return;
+                PausedIntroVoices.Add(voice);
+                voice.Pause();
+            }
+        }
+
+        internal static void EndIntroPause(bool resume)
+        {
+            _settingsFeedback = null;
+            foreach (var voice in PausedIntroVoices)
+            {
+                if (voice == null) continue;
+                if (resume) voice.UnPause();
+                else voice.Stop();
+            }
+            PausedIntroVoices.Clear();
+        }
+
         public static void PlaySfx(string resourceName, float scale = 1f, float pitch = 1f)
         {
             if (!SilentWarmupMode)
@@ -169,10 +221,15 @@ namespace CushionChallenge.Core
             var clip = ResolveClip(resourceName);
             if (clip == null)
                 return;
-            if (!SilentWarmupMode && VolumeScale <= 0f)
+            if (!SilentWarmupMode && SfxScale <= 0f)
                 return;
 
-            var volume = SilentWarmupMode ? 0f : Mathf.Clamp01(scale) * VolumeScale;
+            var volume = SilentWarmupMode ? 0f : Mathf.Clamp01(scale);
+            if (_settingsFeedback != null && resourceName == "snd_ui_click")
+            {
+                _settingsFeedback.PlayOneShot(clip, volume * SfxScale);
+                return;
+            }
             if (Mathf.Approximately(pitch, 1f))
             {
                 Source.PlayOneShot(clip, volume);
@@ -186,7 +243,7 @@ namespace CushionChallenge.Core
             var src = go.AddComponent<AudioSource>();
             src.playOnAwake = false;
             src.clip = clip;
-            src.volume = volume;
+            SetEffectGain(src, volume);
             src.pitch = Mathf.Clamp(pitch, 0.01f, 3f);
             src.Play();
             if (Application.isPlaying)
@@ -223,9 +280,9 @@ namespace CushionChallenge.Core
             src.playOnAwake = false;
             src.clip = clip;
             src.loop = true;
-            var volume = SilentWarmupMode ? 0f : Mathf.Clamp01(scale) * VolumeScale;
-            src.volume = volume;
-            if (volume > 0f)
+            var gain = SilentWarmupMode ? 0f : Mathf.Clamp01(scale);
+            SetEffectGain(src, gain);
+            if (gain > 0f)
                 src.Play();
             Loops[resourceName] = src;
         }

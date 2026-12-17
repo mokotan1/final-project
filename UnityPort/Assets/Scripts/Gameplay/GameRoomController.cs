@@ -45,6 +45,7 @@ namespace CushionChallenge.Gameplay
         readonly Dictionary<int, int> _ruleContactLocks = new();
         readonly List<Sprite> _runtimeSprites = new();
         Material _gameplayMaterial;
+        AudioSource _roll;
 
         const int RuleContactLockFrames = 30;
 
@@ -426,6 +427,16 @@ namespace CushionChallenge.Gameplay
 
         void OnBallContact(BilliardBallMotor self, BilliardBallMotor other)
         {
+            // The live solver has already exchanged the normal velocities.
+            // A grazing touch has low separation speed even on a powerful shot.
+            Vector2 normal = other.transform.position - self.transform.position;
+            float separation = Vector2.Dot(other.Velocity - self.Velocity, normal.normalized);
+            if (separation > .15f)
+            {
+                float impact = Mathf.Sqrt(Mathf.Clamp01(separation / 15f));
+                PortAudio.PlaySfx("snd_ball_hit", .13f + .57f * impact, .93f + .13f * impact);
+            }
+
             var selfView = self.GetComponent<BilliardBallView>();
             var otherView = other.GetComponent<BilliardBallView>();
             if (selfView == null || otherView == null)
@@ -433,6 +444,41 @@ namespace CushionChallenge.Gameplay
 
             TryApplyBallRules(selfView, otherView);
             TryApplyBallRules(otherView, selfView);
+        }
+
+        static float SpeedSquared(BilliardBallView ball) =>
+            ball != null && ball.isActiveAndEnabled && ball.Motor.IsMoving
+                ? ball.Motor.Velocity.sqrMagnitude : 0f;
+
+        void LateUpdate()
+        {
+            // One scene-local loop for the fastest ball keeps a busy break from
+            // stacking identical waveforms. Removed foul balls are silent.
+            float speed2 = Mathf.Max(SpeedSquared(_playerBall), SpeedSquared(_aiBall));
+            speed2 = Mathf.Max(speed2, SpeedSquared(_targetBall));
+            foreach (var ball in _foulBalls)
+                speed2 = Mathf.Max(speed2, SpeedSquared(ball));
+            if (speed2 == 0f || SettingsPanel.IsOpen)
+            {
+                if (_roll != null && _roll.isPlaying) _roll.Stop();
+                return;
+            }
+            if (_roll == null)
+            {
+                _roll = gameObject.AddComponent<AudioSource>();
+                _roll.playOnAwake = false;
+                _roll.loop = true;
+                _roll.clip = PortAudio.ResolveClip("snd_ball_roll");
+            }
+            float speed = Mathf.Clamp01(Mathf.Sqrt(speed2) / 18f);
+            _roll.pitch = Mathf.Lerp(.62f, 1.2f, speed);
+            _roll.volume = .145f * Mathf.Sqrt(speed) * PortAudio.SfxScale;
+            if (!_roll.isPlaying && _roll.clip != null) _roll.Play();
+        }
+
+        void OnDisable()
+        {
+            if (_roll != null) _roll.Stop();
         }
 
         void TryApplyBallRules(BilliardBallView strikerSide, BilliardBallView otherBall)

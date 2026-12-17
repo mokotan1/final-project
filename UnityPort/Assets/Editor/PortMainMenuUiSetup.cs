@@ -145,8 +145,12 @@ namespace CushionChallenge.Editor
             view.btnStory = ModeButton(view.modeSelectRoot.transform, "Story", "STORY", 695, 90);
             view.btnEndless = ModeButton(view.modeSelectRoot.transform, "Endless", "ENDLESS", 695, 197);
             view.btnClassic = ModeButton(view.modeSelectRoot.transform, "Classic", "CLASSIC", 695, 304);
-            view.btnBack = ModeButton(view.modeSelectRoot.transform, "Back", "BACK", 20, 590, GameMakerUiButton.MediumW, GameMakerUiButton.MediumH);
-            view.btnStart = ModeButton(view.modeSelectRoot.transform, "Start", "START", 780, 590, GameMakerUiButton.MediumW, GameMakerUiButton.MediumH);
+            const float sideMargin = 44f, buttonY = 590f;
+            view.btnBack = ModeButton(view.modeSelectRoot.transform, "Back", "BACK", sideMargin, buttonY,
+                GameMakerUiButton.MediumW, GameMakerUiButton.MediumH);
+            view.btnStart = ModeButton(view.modeSelectRoot.transform, "Start", "START",
+                GameMakerMenuUiRect.Width - sideMargin - GameMakerUiButton.MediumW, buttonY,
+                GameMakerUiButton.MediumW, GameMakerUiButton.MediumH);
             BuildInfoPanel(view);
 
             view.storyOpeningRoot = Group(guiRoot, "StoryOpening");

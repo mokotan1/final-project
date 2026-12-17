@@ -223,6 +223,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MenuCanvas
       objectReference: {fileID: 0}
+    - target: {fileID: 156826756825058699, guid: 229109d77b826c948bd9139cfaf185cd, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 771075404492987423, guid: 229109d77b826c948bd9139cfaf185cd, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -303,6 +307,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5706667983648460426, guid: 229109d77b826c948bd9139cfaf185cd, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5742453946002450412, guid: 229109d77b826c948bd9139cfaf185cd, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6967039391381403890, guid: 229109d77b826c948bd9139cfaf185cd, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -377,8 +393,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0
@@ -467,6 +483,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: CushionChallenge::CushionChallenge.UI.GameMakerMainMenu
   _view: {fileID: 1142912556}
+  _visitMode: 1
 --- !u!1 &1413979300
 GameObject:
   m_ObjectHideFlags: 0

@@ -14,9 +14,13 @@ namespace CushionChallenge.UI
         GameRoomController _room;
         GameMakerGameplayUi _ui;
         CueAimController _cue;
+        bool CueDragging => _cue != null && _cue.IsDragging;
         float _powerNormalized;
         [SerializeField] GameMakerGameplayCanvasView _view;
         GameMakerGameplayPainter _draw;
+        TavernDialogueFrame _dialogueFrame;
+        BartenderRig _bartender;
+        BartenderRig _resultBartender;
         static readonly int[] ShopPrices = { 200, 800, 400 };
         static readonly string[] ShopNames = { "이동", "위험", "제거" };
 
@@ -46,6 +50,16 @@ namespace CushionChallenge.UI
                 _view.name = "GameplayCanvas";
             }
             _draw = new GameMakerGameplayPainter(_view);
+            // A regenerated prefab can already contain the editor preview. Reuse it.
+            _resultBartender = _view.layers[(int)GameplayCanvasLayer.MatchOver].root.GetComponentInChildren<BartenderRig>(true);
+            if (_resultBartender != null) _resultBartender.gameObject.SetActive(false);
+            var root = _view.layers[(int)GameplayCanvasLayer.Dialogue].root;
+            _dialogueFrame = root.GetComponentInChildren<TavernDialogueFrame>(true);
+            if (_dialogueFrame != null)
+            {
+                _bartender = _dialogueFrame.GetComponentInChildren<BartenderRig>(true);
+                _dialogueFrame.gameObject.SetActive(false);
+            }
         }
 
         void Update()
@@ -61,6 +75,13 @@ namespace CushionChallenge.UI
         {
             if (_room == null || _ui == null || _view == null) return;
             _view.BeginFrame();
+            var story = _room.StorySession;
+            if (_resultBartender != null && _resultBartender.gameObject.activeSelf &&
+                (_room.Mode != GameModeKind.StoryFiftyRound || !story.MatchOver))
+                _resultBartender.gameObject.SetActive(false);
+            if (_dialogueFrame != null && _dialogueFrame.gameObject.activeSelf &&
+                (_room.Mode != GameModeKind.StoryFiftyRound || !story.IntroMatch || story.MatchOver || !story.Dialogue.HasVisibleDialogue))
+                _dialogueFrame.gameObject.SetActive(false);
             DrawFxLayer(GameConstants.TargetWidth, GameConstants.TargetHeight);
             if (_room.Mode == GameModeKind.StoryFiftyRound)
                 DrawStoryHud(GameConstants.TargetWidth, GameConstants.TargetHeight, _room.StorySession);
@@ -296,7 +317,7 @@ namespace CushionChallenge.UI
                         _ui.UiMessage, 1, Color.white);
                 if (rules.RewardChoiceOpen)
                     DrawRewardChoice(guiW, rules.Inventory.Count);
-                DrawItemTooltip(guiW, rules);
+                if (!CueDragging) DrawItemTooltip(guiW, rules);
             }
         }
 
@@ -328,7 +349,7 @@ namespace CushionChallenge.UI
             {
                 var slot = GameMakerUiLayout.InventorySlotRect(guiW, i);
                 var index = _ui.InventoryPage * GameMakerUiLayout.SlotCount + i;
-                var hover = GameMakerUiButton.Hit(gui.x, gui.y, slot.x, slot.y, slot.width, slot.height);
+                var hover = !CueDragging && GameMakerUiButton.Hit(gui.x, gui.y, slot.x, slot.y, slot.width, slot.height);
                 var state = index >= invLength
                     ? GameMakerUiButtonState.Disabled
                     : GameMakerUiButton.Resolve(hover, _ui.Press.IsPressed("inv" + index));
@@ -550,7 +571,7 @@ namespace CushionChallenge.UI
                 var slot = GameMakerUiLayout.StoryShopSlotRect(guiW, i);
                 var canBuy = shopActive && !story.ItemUsedThisTurn && story.PlayerScore >= prices[i]
                              && (i != 2 || story.FoulBallCountOnTable > 0);
-                var hover = canBuy && GameMakerUiButton.Hit(gui.x, gui.y, slot.x, slot.y, slot.width, slot.height);
+                var hover = !CueDragging && canBuy && GameMakerUiButton.Hit(gui.x, gui.y, slot.x, slot.y, slot.width, slot.height);
                 var state = !canBuy
                     ? GameMakerUiButtonState.Disabled
                     : GameMakerUiButton.Resolve(hover, _ui.Press.IsPressed("shop" + (i + 1)));
@@ -573,35 +594,46 @@ namespace CushionChallenge.UI
             if (!story.Dialogue.HasVisibleDialogue)
                 return;
             story.Dialogue.TryGetDisplay(out var speaker, out var line);
-            _draw.DrawSolidRect(170f, 84f, 1110f, 234f, new Color(13f / 255f, 37f / 255f, 32f / 255f, 0.96f));
-            _draw.DrawOutlineRect(170f, 84f, 1110f, 234f, new Color(205f / 255f, 165f / 255f, 80f / 255f));
-            _draw.DrawSolidRect(178f, 92f, 322f, 226f, new Color(33f / 255f, 66f / 255f, 53f / 255f));
             var dialogueId = story.Dialogue.MainDialogueId;
             if (string.IsNullOrEmpty(dialogueId))
                 dialogueId = story.Dialogue.ActiveReactionId;
-            var portraitFrame = StoryVersusPortraitFrame.Resolve(dialogueId);
-            var portrait = _view.Portrait(portraitFrame);
-            if (portrait != null)
-                _draw.DrawPartExt(portrait, new Rect(0f, 0f, 342f, 380f), 192f, 94f, 0.34f, 0.34f, Color.white);
-            _draw.DrawFit(346f, 99f, "바텐더", 200f, 1.6f, new Color(232f / 255f, 189f / 255f, 104f / 255f), true);
+            bool guest = speaker == "플레이어" || speaker == "손님" || speaker == "Player";
+            if (_dialogueFrame == null)
+            {
+                var layer = _view.layers[(int)GameplayCanvasLayer.Dialogue];
+                var panel = GameMakerMenuUiRect.Box(layer.root.transform, "DialogueFrame", 110, 86, 1060, 142);
+                panel.SetAsFirstSibling();
+                _dialogueFrame = panel.gameObject.AddComponent<TavernDialogueFrame>();
+                _dialogueFrame.Compact = true;
+                var portrait = GameMakerMenuUiRect.Box(panel, "PortraitWindow", 10, 10, 160, 118);
+                portrait.gameObject.AddComponent<UnityEngine.UI.RectMask2D>();
+                _bartender = BartenderRig.Create(portrait, -5, -1, 0.51f);
+            }
+            if (!_dialogueFrame.gameObject.activeSelf) _dialogueFrame.gameObject.SetActive(true);
+            _bartender.SetLine(dialogueId, line, !guest);
+            _draw.DrawFit(310, 102, guest ? "손님" : "바텐더", 200, 1.6f, new Color32(255, 207, 120, 255), true);
             if (story.Dialogue.SkippableActive)
-                _draw.DrawScaled(1088, 102, "클릭 / ENTER", 1, new Color(232f / 255f, 189f / 255f, 104f / 255f), anchor: TextAnchor.UpperRight, maxWidth: 200);
-            _draw.DrawScaled(346, 132, line ?? "", 2, new Color(239f / 255f, 225f / 255f, 193f / 255f), maxWidth: 735, wrap: true, height: 94);
+                _draw.DrawScaled(1136, 107, "클릭  /  ENTER   다음", 1, new Color32(232, 189, 104, 255), anchor: TextAnchor.UpperRight, maxWidth: 220);
+            _draw.DrawScaled(310, 142, line ?? "", 1.8f, new Color32(248, 235, 206, 255), maxWidth: 830, wrap: true, height: 76);
         }
 
         void DrawStoryMatchOver(float guiW, StoryVersusSession story)
         {
             _draw.Layer(GameplayCanvasLayer.MatchOver);
             _draw.DrawSolidRect(120f, 580f, 1160f, 710f, new Color(12f / 255f, 34f / 255f, 30f / 255f, 0.92f));
-            var assistant = _view.portrait0;
-            if (assistant != null)
-                _draw.DrawExt(assistant, 1063f, 704f, 0.1f, 0.1f, Color.white);
             var scoreLine = "손님 " + story.PlayerScore + "  ·  바텐더 " + story.AiScore + "  ·  " + story.CompletedPairs + "합";
             _draw.DrawMenuTextCentered(640f, 598f, scoreLine, 1, new Color(239f / 255f, 225f / 255f, 193f / 255f), baseFontSize: 11);
             story.Dialogue.TryGetDisplay(out _, out var line);
             var result = string.IsNullOrEmpty(story.ResultDialogue.Text)
                 ? StoryVersusSession.BuildResultDialogue(story.Winner) : story.ResultDialogue;
             if (string.IsNullOrEmpty(line)) line = result.Text;
+            if (_resultBartender == null)
+            {
+                var layer = _view.layers[(int)GameplayCanvasLayer.MatchOver];
+                _resultBartender = BartenderRig.Create(layer.root.transform, 1002, 586, .32f);
+            }
+            if (!_resultBartender.gameObject.activeSelf) _resultBartender.gameObject.SetActive(true);
+            _resultBartender.SetLine(result.Id, line, true);
             _draw.DrawMenuTextCentered(640f, 628f, "바텐더: " + line, 1, Color.white, baseFontSize: 11);
             _draw.DrawMenuTextCentered(640f, 658f, result.Discount, 1, Color.white, baseFontSize: 11);
             _draw.DrawMenuTextCentered(640f, 688f, "ENTER 또는 클릭: 메뉴로", 1, Color.white, baseFontSize: 11);
@@ -636,7 +668,7 @@ namespace CushionChallenge.UI
             DrawRewardChoice(1280, 6);
             var story = new StoryVersusSession();
             story.BeginFiftyRoundMatch();
-            story.Dialogue.ShowMain("BREAK-ASSIGN", "바텐더", "바텐더가 브레이크를 칩니다.", 10);
+            story.Dialogue.ShowMain("BREAK-ASSIGN", "바텐더", "첫 공은 제가 칠게요. 잘 보세요.", 10);
             DrawStoryHud(1280, 720, story);
             story.Dialogue.Skip();
             DrawStoryMatchOver(1280, story);

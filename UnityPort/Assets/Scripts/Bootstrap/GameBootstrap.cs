@@ -1,4 +1,3 @@
-using CushionChallenge.Core;
 using CushionChallenge.Gameplay;
 using CushionChallenge.UI;
 using UnityEngine;
@@ -26,16 +25,7 @@ namespace CushionChallenge.Bootstrap
             if (scene.name != PortScenes.SampleScene)
                 return;
 
-            if (PortSaveStore.StoryIntroSeen || PortSaveStore.StoryFirstMatchDone)
-            {
-                var go = new GameObject("MainMenu");
-                go.AddComponent<MainMenuController>();
-            }
-            else
-            {
-                var intro = new GameObject("StoryIntro");
-                intro.AddComponent<StoryIntroController>();
-            }
+            SceneFlow.LoadMainMenu();
         }
     }
 }

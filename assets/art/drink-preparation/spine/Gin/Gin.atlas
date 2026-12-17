@@ -1,0 +1,158 @@
+Gin.png
+size: 4044,2537
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+background_00
+  bounds: 2,2,1672,941
+portrait_00
+  bounds: 1678,2,1323,941
+pourHand_00
+  bounds: 2,947,2172,724
+glass_00
+  bounds: 2178,947,329,511
+stirringHand_00
+  bounds: 2511,947,470,447
+stream_04
+  bounds: 2985,947,138,350
+stream_05
+  bounds: 3127,947,144,340
+stream_06
+  bounds: 3275,947,150,329
+stream_07
+  bounds: 3429,947,155,325
+stream_08
+  bounds: 3588,947,139,321
+stream_09
+  bounds: 3731,947,141,318
+stream_10
+  bounds: 3876,947,145,317
+stream_11
+  bounds: 2,1675,141,313
+stream_12
+  bounds: 147,1675,145,311
+stream_13
+  bounds: 296,1675,149,306
+barSpoon_00
+  bounds: 449,1675,83,305
+stream_14
+  bounds: 536,1675,137,301
+stream_15
+  bounds: 677,1675,141,296
+stream_16
+  bounds: 822,1675,143,291
+stream_17
+  bounds: 969,1675,147,286
+stream_18
+  bounds: 1120,1675,141,280
+stream_19
+  bounds: 1265,1675,146,273
+stream_20
+  bounds: 1415,1675,151,267
+stream_21
+  bounds: 1570,1675,140,262
+stream_22
+  bounds: 1714,1675,144,257
+stream_03
+  bounds: 1862,1675,98,256
+stream_23
+  bounds: 1964,1675,144,251
+stream_24
+  bounds: 2112,1675,147,245
+stream_37
+  bounds: 2263,1675,127,243
+stream_36
+  bounds: 2394,1675,133,241
+stream_25
+  bounds: 2531,1675,143,239
+stream_26
+  bounds: 2678,1675,149,233
+stream_35
+  bounds: 2831,1675,134,232
+stream_27
+  bounds: 2969,1675,155,229
+stream_34
+  bounds: 3128,1675,152,226
+stream_28
+  bounds: 3284,1675,142,223
+stream_32
+  bounds: 3430,1675,147,220
+stream_29
+  bounds: 3581,1675,145,219
+stream_33
+  bounds: 3730,1675,152,219
+stream_30
+  bounds: 3886,1675,145,218
+stream_31
+  bounds: 2,1992,141,217
+stream_38
+  bounds: 147,1992,98,211
+level_00
+  bounds: 249,1992,273,178
+level_01
+  bounds: 526,1992,273,178
+level_02
+  bounds: 803,1992,273,178
+level_03
+  bounds: 1080,1992,273,178
+level_04
+  bounds: 1357,1992,273,178
+level_05
+  bounds: 1634,1992,273,178
+level_06
+  bounds: 1911,1992,273,178
+level_07
+  bounds: 2188,1992,273,178
+level_08
+  bounds: 2465,1992,273,178
+level_09
+  bounds: 2742,1992,273,178
+level_10
+  bounds: 3019,1992,273,178
+level_11
+  bounds: 3296,1992,273,178
+level_12
+  bounds: 3573,1992,273,178
+level_13
+  bounds: 2,2213,273,178
+level_14
+  bounds: 279,2213,273,178
+level_15
+  bounds: 556,2213,273,178
+level_16
+  bounds: 833,2213,273,178
+level_17
+  bounds: 1110,2213,273,178
+level_18
+  bounds: 1387,2213,273,178
+level_19
+  bounds: 1664,2213,273,178
+level_20
+  bounds: 1941,2213,273,178
+level_21
+  bounds: 2218,2213,273,178
+level_22
+  bounds: 2495,2213,273,178
+level_23
+  bounds: 2772,2213,273,178
+level_24
+  bounds: 3049,2213,273,178
+level_25
+  bounds: 3326,2213,273,178
+level_26
+  bounds: 3603,2213,273,178
+stream_02
+  bounds: 3880,2213,76,160
+stream_39
+  bounds: 3960,2213,82,154
+blink_01
+  bounds: 2,2395,293,140
+blink_00
+  bounds: 299,2395,293,127
+stream_01
+  bounds: 596,2395,55,85
+stream_40
+  bounds: 655,2395,71,73
+stream_00
+  bounds: 730,2395,33,37
+

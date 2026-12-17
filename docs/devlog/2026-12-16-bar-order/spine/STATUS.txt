@@ -1,0 +1,2 @@
+PASS
+Spine 4.3 · chestTap / menuOffer · 24 fps · 60 Hz audit

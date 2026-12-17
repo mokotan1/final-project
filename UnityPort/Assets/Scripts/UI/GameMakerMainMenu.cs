@@ -19,14 +19,28 @@ namespace CushionChallenge.UI
 
         [SerializeField] GameMakerMainMenuView _view;
 
+        public enum VisitMode
+        {
+            [InspectorName("저장 기록 따르기")] Saved,
+            [InspectorName("첫 플레이 강제")] First,
+            [InspectorName("재방문 강제")] Returning
+        }
+
+        [Header("첫 게임 플레이 여부")]
+        [Tooltip("첫 플레이는 주문과 대화로, 재방문은 모드 선택으로 이어집니다. 강제 설정에서는 방문 기록을 저장하지 않습니다.")]
+        [SerializeField] VisitMode _visitMode = VisitMode.Saved;
+
         int _viewIndex;
         bool _storyOpening;
         bool _settingsOpen;
-        bool _settingsDragging;
+        SettingsTabs _tabs;
         GameModeKind _selectedMode = GameModeKind.Endless;
         bool _selectedStory;
-        int _idleTick;
-        int _talkTick = -1;
+        CounterBartenderRig _counter;
+        RectTransform _room, _counterTop;
+        BarEntrySequence _entry;
+        SettingsPanel _introSettings;
+        bool _explainMode;
         int _inputLock = 20;
 
         bool _hoverPlay;
@@ -37,12 +51,18 @@ namespace CushionChallenge.UI
         bool _hoverClassic;
         bool _hoverStart;
         bool _hoverBack;
-        bool _hoverSettingsDone;
 
-        public bool SettingsOpen => _settingsOpen;
+        public bool SettingsOpen => _settingsOpen || (_introSettings != null && SettingsPanel.IsOpen);
+        bool NeedsStoryIntro => _visitMode switch
+        {
+            VisitMode.First => true,
+            VisitMode.Returning => false,
+            _ => !PortSaveStore.StoryIntroSeen && !PortSaveStore.StoryFirstMatchDone
+        };
 
         void Awake()
         {
+            PortSaveStore.PreviewVisit = false;
             if (_view == null)
                 _view = GetComponentInChildren<GameMakerMainMenuView>(true);
         }
@@ -58,6 +78,13 @@ namespace CushionChallenge.UI
         {
             if (_view == null)
                 return;
+
+            if (_introSettings != null && _introSettings.BlocksIntro) return;
+            if (_entry != null)
+            {
+                UpdateEntry(Time.deltaTime, WasConfirmPressed());
+                return;
+            }
 
             if (_inputLock > 0)
             {
@@ -78,26 +105,18 @@ namespace CushionChallenge.UI
 
             if (_storyOpening)
             {
-                if (Keyboard.current?.escapeKey.wasPressedThisFrame == true)
+                if (Keyboard.current?.backspaceKey.wasPressedThisFrame == true)
+                {
                     _storyOpening = false;
+                    _introSettings.enabled = false;
+                }
                 else if (WasConfirmPressed())
-                    StartStoryGame();
+                    StartModeGame(GameModeKind.StoryFiftyRound);
                 RefreshVisuals();
                 return;
             }
 
             var gui = GameMakerUiLayout.GuiMouse();
-
-            if (_viewIndex == 1)
-            {
-                _idleTick = (_idleTick + 1) % 161;
-                if (_talkTick >= 0)
-                {
-                    _talkTick++;
-                    if (_talkTick >= 72)
-                        _talkTick = -1;
-                }
-            }
 
             if (Keyboard.current?.escapeKey.wasPressedThisFrame == true)
             {
@@ -111,7 +130,7 @@ namespace CushionChallenge.UI
 
             if (_settingsOpen)
             {
-                UpdateSettingsInput(gui, GameConstants.TargetWidth * 0.5f);
+                if (_tabs.Tick(gui) == "close") _settingsOpen = false;
                 RefreshVisuals();
                 return;
             }
@@ -122,20 +141,16 @@ namespace CushionChallenge.UI
 
             if (_viewIndex == 0)
             {
-                if (Mouse.current?.leftButton.wasPressedThisFrame == true)
+                bool clicked = Mouse.current?.leftButton.wasPressedThisFrame == true;
+                if ((clicked && _hoverPlay) || Keyboard.current?.enterKey.wasPressedThisFrame == true)
                 {
-                    if (_hoverPlay)
-                        _viewIndex = 1;
-                    else if (_hoverSettings)
-                        _settingsOpen = true;
-                    else if (_hoverQuit)
-                        QuitGame();
+                    BeginEntry();
+                    return;
                 }
-
-                if (Keyboard.current?.enterKey.wasPressedThisFrame == true)
-                    _viewIndex = 1;
-                if (Keyboard.current?.sKey.wasPressedThisFrame == true)
+                if ((clicked && _hoverSettings) || Keyboard.current?.sKey.wasPressedThisFrame == true)
                     _settingsOpen = true;
+                else if (clicked && _hoverQuit)
+                    QuitGame();
                 RefreshVisuals();
                 return;
             }
@@ -143,10 +158,13 @@ namespace CushionChallenge.UI
             _hoverStory = HitRect(695f, 90f, 1076f, 190f, gui);
             _hoverEndless = HitRect(695f, 197f, 1076f, 297f, gui);
             _hoverClassic = HitRect(695f, 304f, 1076f, 404f, gui);
-            _hoverStart = HitRect(780f, 590f, 1066f, 675f, gui);
-            _hoverBack = HitRect(20f, 590f, 306f, 675f, gui);
+            _hoverStart = _view.btnStart.GuiBounds.Contains(gui);
+            _hoverBack = _view.btnBack.GuiBounds.Contains(gui);
 
+            bool wasStory = _selectedStory;
+            var previousMode = _selectedMode;
             HandleModeSelectKeyboard();
+            if (wasStory != _selectedStory || previousMode != _selectedMode) _explainMode = true;
 
             if (Mouse.current?.leftButton.wasPressedThisFrame == true)
             {
@@ -174,6 +192,8 @@ namespace CushionChallenge.UI
             var showStory = _storyOpening;
             var showTitle = _viewIndex == 0 && !showStory;
             var showMode = _viewIndex == 1 && !showStory;
+            if (v.titleViewRoot != null && v.titleViewRoot.activeSelf != showTitle)
+                PortMusic.Select(showTitle ? PortMusic.Street : PortMusic.Bar);
 
             if (v.sharedBackgroundRoot != null)
                 v.sharedBackgroundRoot.SetActive(!showStory);
@@ -183,8 +203,16 @@ namespace CushionChallenge.UI
                 v.modeSelectRoot.SetActive(showMode);
             if (v.storyOpeningRoot != null)
                 v.storyOpeningRoot.SetActive(showStory);
-            if (v.settingsRoot != null)
+            if (v.settingsRoot.activeSelf != _settingsOpen)
+            {
                 v.settingsRoot.SetActive(_settingsOpen);
+                if (_settingsOpen)
+                {
+                    _tabs ??= new SettingsTabs(v.settingsRoot.transform, false);
+                    _tabs.Open();
+                }
+                else _tabs?.Close();
+            }
 
             if (!showStory && (showTitle || showMode))
                 RefreshBackgroundLayers();
@@ -195,8 +223,6 @@ namespace CushionChallenge.UI
                 RefreshModeSelect();
             if (showStory)
                 RefreshStoryOpening();
-            if (_settingsOpen)
-                RefreshSettings();
         }
 
         void RefreshBackgroundLayers()
@@ -237,29 +263,47 @@ namespace CushionChallenge.UI
                 shadow.color = Color.black;
         }
 
+        void BeginEntry()
+        {
+            EnsureRoom();
+            _introSettings = SettingsPanel.ForIntro(transform);
+            _view.titleViewRoot.SetActive(false);
+            _entry = new BarEntrySequence(_view, _room, _counterTop, NeedsStoryIntro);
+        }
+
+        void UpdateEntry(float delta, bool skip)
+        {
+            if (!_entry.Advance(delta, skip)) return;
+            PortMusic.Select(PortMusic.Bar);
+            if (_entry.FirstVisit)
+            {
+                _entry.OpenStory();
+                _entry = null;
+                OpenIntro();
+                return;
+            }
+            _entry.ShowModes();
+            _entry = null;
+            _introSettings.enabled = false;
+            _viewIndex = 1;
+            RefreshVisuals();
+        }
+
+        void EnsureRoom()
+        {
+            if (_room != null) return;
+            _room = GameMakerMenuUiRect.Box(_view.modeSelectRoot.transform, "BarRoom", 0, 0, 1280, 720);
+            _room.SetAsFirstSibling();
+            _view.modeSelectBg.transform.SetParent(_room, false);
+            _view.bartenderIdle.gameObject.SetActive(false);
+            _view.bartenderTalk.gameObject.SetActive(false);
+            _view.modeSelectForeground.gameObject.SetActive(false);
+            _counter = StoryIntroUiBuilder.AddCounterScene(_room, out _counterTop);
+        }
+
         void RefreshModeSelect()
         {
-            var idleFrame = _idleTick >= 60 ? (_idleTick >= 65 ? 2 : 1) : 0;
-            if (_view.bartenderIdle != null)
-            {
-                var sprite = GameMakerGuiSprites.LoadFrame("GameArt/Opening/spr_assistant_bar_idle", idleFrame);
-                if (sprite != null)
-                    _view.bartenderIdle.sprite = sprite;
-            }
-
-            if (_view.bartenderTalk != null)
-            {
-                var talking = _talkTick >= 0;
-                _view.bartenderTalk.gameObject.SetActive(talking);
-                if (talking)
-                {
-                    var talkPose = new[] { 2, 3, 2, 4, 2, 5 };
-                    var talkFrame = talkPose[Mathf.Min(5, _talkTick / 12)];
-                    var talkCanvas = GameMakerGuiSprites.LoadFrame("GameArt/Opening/spr_assistant_desk_talk", talkFrame);
-                    _view.bartenderTalk.Setup(talkCanvas, new Rect(238f, 208f, 32f, 27f),
-                        300f + (238f - 256f) * 0.8f + 2f, 500f + (208f - 512f) * 0.8f + 4f, 0.8f, 0.8f);
-                }
-            }
+            EnsureRoom();
 
             var endlessSelected = !_selectedStory && _selectedMode == GameModeKind.Endless;
             ApplyModeButton(_view.btnStory, "story", _selectedStory, _hoverStory);
@@ -271,10 +315,16 @@ namespace CushionChallenge.UI
             if (_view.infoTitle != null)
                 _view.infoTitle.text = _selectedStory ? "스토리"
                     : _selectedMode == GameModeKind.Endless ? "무한" : "클래식";
-            if (_view.infoBody != null)
-                _view.infoBody.text = _selectedStory ? "술값 내기로 이야기를 시작해요."
-                    : _selectedMode == GameModeKind.Endless ? "아이템을 모아 최고 기록에 도전해요."
-                    : "순수한 샷. 파울 한도 4.";
+            string description = _selectedStory
+                    ? (NeedsStoryIntro ? "큐가 필요하시면 빌려 드릴게요." : "술값 걸고 한 판 더 하실래요?")
+                    : _selectedMode == GameModeKind.Endless ? "아이템으로 기록 깨 볼까요?"
+                    : "흰 공은 네 개까지 나와요.";
+            if (_view.infoBody != null) _view.infoBody.text = description;
+            if (_explainMode)
+            {
+                _counter.Speak(description, _selectedStory, endlessSelected);
+                _explainMode = false;
+            }
         }
 
         void ApplyModeButton(GameMakerUiButtonGraphic btn, string action, bool selected, bool hover, float w = 0, float h = 0)
@@ -307,65 +357,37 @@ namespace CushionChallenge.UI
             }
         }
 
-        void RefreshSettings()
-        {
-            var on = PortSaveStore.AudioVolumePercent > 0;
-            if (_view.settingsArtOn != null)
-                _view.settingsArtOn.enabled = on;
-            if (_view.settingsArtOff != null)
-                _view.settingsArtOff.enabled = !on;
-
-            var cx = GameConstants.TargetWidth * 0.5f;
-            var volume = PortSaveStore.AudioVolumePercent / 100f;
-            var barL = cx - 240f;
-            var barR = cx + 240f;
-            if (_view.settingsBarFill != null)
-            {
-                var w = (barR - barL) * volume;
-                GameMakerMenuUiRect.Place(_view.settingsBarFill.rectTransform, barL, 320f, w, 24f);
-            }
-
-            if (_view.settingsBarThumb != null)
-            {
-                var thumbX = barL + (barR - barL) * volume - 8f;
-                GameMakerMenuUiRect.Place(_view.settingsBarThumb.rectTransform, thumbX, 312f, 16f, 40f);
-            }
-
-            if (_view.settingsPercent != null)
-                _view.settingsPercent.text = Mathf.RoundToInt(volume * 100f) + "%";
-
-            ApplyModeButton(_view.btnSettingsDone, "done", false, _hoverSettingsDone, GameMakerUiButton.SmallW, GameMakerUiButton.SmallH);
-        }
-
         void HandleUiAction(string action)
         {
             switch (action)
             {
-                case "done":
-                    _settingsOpen = false;
-                    break;
                 case "story":
                     _selectedStory = true;
-                    _talkTick = 0;
+                    _explainMode = true;
                     break;
                 case "endless":
                     _selectedStory = false;
                     _selectedMode = GameModeKind.Endless;
-                    _talkTick = 0;
+                    _explainMode = true;
                     break;
                 case "classic":
                     _selectedStory = false;
                     _selectedMode = GameModeKind.Classic;
-                    _talkTick = 0;
+                    _explainMode = true;
                     break;
                 case "back":
                     _viewIndex = 0;
                     break;
                 case "start":
-                    if (_selectedStory)
-                        _storyOpening = true;
-                    else
+                    if (!_selectedStory)
                         StartModeGame(_selectedMode);
+                    else if (NeedsStoryIntro)
+                        OpenIntro();
+                    else
+                    {
+                        _storyOpening = true;
+                        _introSettings = SettingsPanel.ForIntro(transform);
+                    }
                     break;
             }
         }
@@ -417,52 +439,17 @@ namespace CushionChallenge.UI
                 _selectedStory = true;
         }
 
-        void UpdateSettingsInput(Vector2 gui, float cx)
+        void OpenIntro()
         {
-            var primary = SettingsPrimaryRect(cx);
-            _hoverSettingsDone = GameMakerUiButton.Hit(gui.x, gui.y, primary.x, primary.y, primary.width, primary.height);
-            var sliderLeft = cx - 240f;
-            var sliderRight = cx + 240f;
-            const float sliderTop = 320f;
-            const float sliderBottom = 368f;
-
-            if (Mouse.current?.leftButton.isPressed == true && _settingsDragging)
-                SetVolumeFromMouse(gui.x, sliderLeft, sliderRight);
-
-            if (Mouse.current?.leftButton.wasPressedThisFrame == true)
-            {
-                if (HitRect(sliderLeft - 24f, sliderTop - 18f, sliderRight + 24f, sliderBottom + 18f, gui))
-                {
-                    _settingsDragging = true;
-                    SetVolumeFromMouse(gui.x, sliderLeft, sliderRight);
-                }
-                else if (_hoverSettingsDone)
-                    _press.PressStart("done");
-            }
-
-            if (Mouse.current?.leftButton.isPressed != true)
-                _settingsDragging = false;
-        }
-
-        static Rect SettingsPrimaryRect(float cx) =>
-            new(cx - GameMakerUiButton.SmallW * 0.5f, 478f, GameMakerUiButton.SmallW, GameMakerUiButton.SmallH);
-
-        static void SetVolumeFromMouse(float mouseX, float sliderLeft, float sliderRight)
-        {
-            var t = Mathf.Clamp01((mouseX - sliderLeft) / (sliderRight - sliderLeft));
-            PortSaveStore.AudioVolumePercent = Mathf.RoundToInt(t * 100f);
+            PortSaveStore.PreviewVisit = _visitMode != VisitMode.Saved;
+            SceneFlow.LoadStoryIntro();
         }
 
         void StartModeGame(GameModeKind mode)
         {
-            SessionRequest.StoryIntroMatch = mode == GameModeKind.StoryFiftyRound && !PortSaveStore.StoryFirstMatchDone;
+            PortSaveStore.PreviewVisit = _visitMode != VisitMode.Saved;
+            SessionRequest.StoryIntroMatch = mode == GameModeKind.StoryFiftyRound;
             SceneFlow.LoadGamePlay(mode);
-        }
-
-        void StartStoryGame()
-        {
-            SessionRequest.StoryIntroMatch = true;
-            SceneFlow.LoadGamePlay(GameModeKind.StoryFiftyRound);
         }
 
         static void QuitGame()
@@ -503,15 +490,10 @@ namespace CushionChallenge.UI
             _viewIndex = 1;
             _storyOpening = false;
             _settingsOpen = false;
-            if (mode == GameModeKind.StoryFiftyRound)
-            {
-                StartStoryGame();
-                return;
-            }
-
-            _selectedStory = false;
-            _selectedMode = mode;
-            StartModeGame(mode);
+            _selectedStory = mode == GameModeKind.StoryFiftyRound;
+            if (!_selectedStory) _selectedMode = mode;
+            HandleUiAction("start");
+            if (_storyOpening) StartModeGame(GameModeKind.StoryFiftyRound);
         }
 
         public void TestOpenSettings()
@@ -528,9 +510,8 @@ namespace CushionChallenge.UI
 
         public void TestAdjustVolume(float guiX, float guiY)
         {
-            _settingsOpen = true;
-            SetVolumeFromMouse(guiX, GameConstants.TargetWidth * 0.5f - 240f, GameConstants.TargetWidth * 0.5f + 240f);
-            RefreshVisuals();
+            TestOpenSettings();
+            _tabs.SetVolume(0, Mathf.RoundToInt((guiX - 400f) * 100f / 480f));
         }
     }
 }

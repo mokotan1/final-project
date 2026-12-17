@@ -1,0 +1,128 @@
+{
+  "version": "4.3.27",
+  "rate": 60,
+  "clips": {
+    "meeting": {
+      "duration": 32,
+      "samples": 1921,
+      "peakFlipped": 0,
+      "worstFrame": null,
+      "maxInitialFinalBoneDistance": 0,
+      "active": [
+        "body/body",
+        "body/present"
+      ],
+      "activeRegions": [
+        "lip/lip",
+        "lip/smile",
+        "lip/round",
+        "blink/blink"
+      ],
+      "controls": {}
+    },
+    "counter": {
+      "duration": 20,
+      "samples": 1201,
+      "peakFlipped": 0,
+      "worstFrame": null,
+      "maxInitialFinalBoneDistance": 0,
+      "active": [
+        "body/body",
+        "body/present"
+      ],
+      "activeRegions": [
+        "lip/lip",
+        "lip/smile",
+        "lip/round",
+        "blink/blink"
+      ],
+      "controls": {}
+    },
+    "lesson": {
+      "duration": 20,
+      "samples": 1201,
+      "peakFlipped": 0,
+      "worstFrame": null,
+      "maxInitialFinalBoneDistance": 0,
+      "active": [
+        "body/body",
+        "body/present"
+      ],
+      "activeRegions": [
+        "lip/lip",
+        "lip/smile",
+        "lip/round",
+        "blink/blink"
+      ],
+      "controls": {}
+    },
+    "tab": {
+      "duration": 24,
+      "samples": 1441,
+      "peakFlipped": 0,
+      "worstFrame": null,
+      "maxInitialFinalBoneDistance": 0,
+      "active": [
+        "body/body",
+        "body/present"
+      ],
+      "activeRegions": [
+        "lip/lip",
+        "lip/smile",
+        "lip/round",
+        "blink/blink"
+      ],
+      "controls": {}
+    },
+    "chestTap": {
+      "duration": 3,
+      "samples": 181,
+      "peakFlipped": 0,
+      "worstFrame": null,
+      "maxInitialFinalBoneDistance": 29.94017797660747,
+      "active": [
+        "body/rest",
+        "body/base",
+        "pose/tap0",
+        "pose/tap1",
+        "pose/tap2",
+        "pose/tap3",
+        "pose/tap4"
+      ],
+      "activeRegions": [
+        "lip/round",
+        "lip/smile",
+        "blink/blink"
+      ],
+      "controls": {}
+    },
+    "menuOffer": {
+      "duration": 3,
+      "samples": 181,
+      "peakFlipped": 0,
+      "worstFrame": null,
+      "maxInitialFinalBoneDistance": 380.19872145861854,
+      "active": [
+        "body/rest",
+        "body/base",
+        "pose/offer0",
+        "pose/offer1",
+        "thumb/thumb1",
+        "pose/offer2",
+        "thumb/thumb2",
+        "pose/offer3",
+        "thumb/thumb3",
+        "pose/offer4"
+      ],
+      "activeRegions": [
+        "lip/round",
+        "book/cover",
+        "lip/smile",
+        "book/card",
+        "ink/labels",
+        "blink/blink"
+      ],
+      "controls": {}
+    }
+  }
+}

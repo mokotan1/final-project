@@ -36,12 +36,12 @@ namespace CushionChallenge.Story
                     if (counters.PlayerFoul % 2 == 0)
                     {
                         id = "EVT-PLAYER-FOUL-01";
-                        text = "붉은 공에 닿았네요. 승부가 저한테 기울겠는데요?";
+                        text = "아, 흰 공에 닿았어요.";
                     }
                     else
                     {
                         id = "EVT-PLAYER-FOUL-02";
-                        text = "아쉬운 실수예요. 제가 그 틈을 놓칠 것 같나요?";
+                        text = "흰 공부터 보고 길을 잡아 보세요.";
                     }
 
                     counters.PlayerFoul++;
@@ -51,12 +51,12 @@ namespace CushionChallenge.Story
                     if (counters.PlayerMiss % 2 == 0)
                     {
                         id = "EVT-PLAYER-MISS-01";
-                        text = "빈손이네요? 제 차례엔 공이 좀 움직일 겁니다.";
+                        text = "아, 아깝다.";
                     }
                     else
                     {
                         id = "EVT-PLAYER-MISS-02";
-                        text = "그 공은 아쉽네요. 자, 이번엔 제가 보여 드리죠.";
+                        text = "자, 제가 한번 보여 드릴게요.";
                     }
 
                     counters.PlayerMiss++;
@@ -66,12 +66,12 @@ namespace CushionChallenge.Story
                     if (counters.PlayerHigh % 2 == 0)
                     {
                         id = "EVT-PLAYER-HIGH-01";
-                        text = "잠깐, 그 각도를 읽었다고요? 생각보다 훨씬 잘 치시네요.";
+                        text = "그 길을 보셨네요. 저도 거길 봤는데.";
                     }
                     else
                     {
                         id = "EVT-PLAYER-HIGH-02";
-                        text = "그 점수는 예상 밖인데요. 제가 슬슬 진지해져야겠어요.";
+                        text = "잘 치시네요. 저도 슬슬 욕심나는데요?";
                     }
 
                     counters.PlayerHigh++;
@@ -85,7 +85,7 @@ namespace CushionChallenge.Story
                 else
                 {
                     id = "EVT-PLAYER-SCORE-01";
-                    text = "좋은 샷이에요. 각도를 잘 읽으셨네요.";
+                    text = "잘 치셨어요.";
                 }
             }
             else
@@ -95,12 +95,12 @@ namespace CushionChallenge.Story
                     if (counters.BartenderFoul % 2 == 0)
                     {
                         id = "EVT-BARTENDER-FOUL-01";
-                        text = "제 실수예요. 이번엔 당신이 웃을 차례군요.";
+                        text = "아, 흰 공… 이건 내 실수지.";
                     }
                     else
                     {
                         id = "EVT-BARTENDER-FOUL-02";
-                        text = "이런, 붉은 공이라니. 방심한 값을 치렀네요.";
+                        text = "욕심냈네. 돌아갈걸.";
                     }
 
                     counters.BartenderFoul++;
@@ -110,12 +110,12 @@ namespace CushionChallenge.Story
                     if (counters.BartenderHigh % 2 == 0)
                     {
                         id = "EVT-BARTENDER-HIGH-01";
-                        text = "봤죠? 이 테이블에선 제가 조금 더 익숙합니다.";
+                        text = "어때요? 딱 제가 본 대로죠.";
                     }
                     else
                     {
                         id = "EVT-BARTENDER-HIGH-02";
-                        text = "벽을 몇 번이나 거쳤죠. 술값 계산이 다시 재밌어지네요.";
+                        text = "이 집 쿠션은 제가 제일 잘 알거든요.";
                     }
 
                     counters.BartenderHigh++;
@@ -129,12 +129,12 @@ namespace CushionChallenge.Story
                 else if (points > 0)
                 {
                     id = "EVT-BARTENDER-SCORE-01";
-                    text = "깔끔하게 들어갔죠? 제 점수도 올라갑니다.";
+                    text = "그렇지. 딱 거기.";
                 }
                 else
                 {
                     id = "EVT-BARTENDER-MISS-01";
-                    text = "이런, 제 공도 말을 안 듣네요. 이번엔 당신 차례예요.";
+                    text = "내가 이걸 놓치네.";
                 }
             }
 
@@ -146,12 +146,12 @@ namespace CushionChallenge.Story
             if (counters.Close % 2 == 0)
             {
                 id = "EVT-CLOSE-01";
-                text = "점수 차가 1,600점 이내네요. 이제 한 번의 쿠션이 승부를 바꿔요.";
+                text = "이거 끝까지 가 봐야겠는데요?";
             }
             else
             {
                 id = "EVT-CLOSE-02";
-                text = "바로 뒤에 있군요. 좋아요, 이래야 승부답죠.";
+                text = "이 맛에 내기를 하죠.";
             }
 
             counters.Close++;

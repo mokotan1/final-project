@@ -1,0 +1,85 @@
+{
+ "clip": "meeting",
+ "gate": {
+  "pass": false,
+  "kind": "move",
+  "hero": "Bartender",
+  "checks": [
+   {
+    "id": "errors",
+    "value": 0,
+    "limit": {
+     "equals": 0
+    },
+    "pass": true,
+    "note": "runtime errors during capture"
+   },
+   {
+    "id": "seamMeanAbsDiff",
+    "value": 0,
+    "limit": {
+     "max": 0.5
+    },
+    "pass": true,
+    "note": "unlit last frame against first: back at rest"
+   },
+   {
+    "id": "holeMaxAreaPx",
+    "value": 133,
+    "limit": {
+     "max": 12
+    },
+    "pass": false,
+    "note": "largest background region enclosed by the figure"
+   },
+   {
+    "id": "boxOverflowUnits",
+    "value": 0,
+    "limit": {
+     "max": 0
+    },
+    "pass": true,
+    "note": "nothing drawn outside the box"
+   }
+  ]
+ },
+ "capture": {
+  "duration": 32,
+  "samples": 385,
+  "peakFlipped": 0,
+  "worstFrame": null,
+  "maxInitialFinalBoneDistance": 0,
+  "active": [
+   "body/body",
+   "body/present"
+  ],
+  "activeRegions": [
+   "lip/lip",
+   "lip/smile",
+   "lip/round",
+   "blink/blink"
+  ],
+  "controls": {}
+ },
+ "dense": {
+  "duration": 32,
+  "samples": 1921,
+  "peakFlipped": 0,
+  "worstFrame": null,
+  "maxInitialFinalBoneDistance": 0,
+  "active": [
+   "body/body",
+   "body/present"
+  ],
+  "activeRegions": [
+   "lip/lip",
+   "lip/smile",
+   "lip/round",
+   "blink/blink"
+  ],
+  "controls": {}
+ },
+ "maxUnexpectedHole": 2,
+ "maxOriginalGap": 234,
+ "silentGuestFrames": 192
+}

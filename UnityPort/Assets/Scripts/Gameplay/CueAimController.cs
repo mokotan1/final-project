@@ -171,7 +171,7 @@ namespace CushionChallenge.Gameplay
                     return false;
             }
 
-            if (_ui != null && _ui.BlocksCueDrag())
+            if (_ui != null && _ui.BlocksCueDrag(_dragging))
                 return false;
 
             return true;

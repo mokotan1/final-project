@@ -2,10 +2,13 @@ using System.Collections;
 using CushionChallenge.Core;
 using CushionChallenge.Gameplay;
 using CushionChallenge.Physics;
+using CushionChallenge.Rules;
+using CushionChallenge.Story;
 using CushionChallenge.UI;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
 
@@ -21,7 +24,100 @@ namespace CushionChallenge.Tests.PlayMode
         [TearDown]
         public void RemoveFixtureMouse()
         {
+            GameMakerMenuScreenSize.ClearCaptureSize();
             if (_fixtureMouse != null) InputSystem.RemoveDevice(_fixtureMouse);
+        }
+
+        [UnityTest]
+        public IEnumerator EndlessCueDragCrossesInventoryButSettingsCancelIt() =>
+            VerifyItemDrag(GameModeKind.Endless);
+
+        [UnityTest]
+        public IEnumerator StoryCueDragCrossesShopButDialogueCancelsIt() =>
+            VerifyItemDrag(GameModeKind.StoryFiftyRound);
+
+        IEnumerator VerifyItemDrag(GameModeKind mode)
+        {
+            bool storyMode = mode == GameModeKind.StoryFiftyRound;
+            SessionRequest.PendingMode = mode;
+            SessionRequest.StoryIntroMatch = storyMode;
+            SceneManager.LoadScene("GamePlay");
+            yield return null;
+            var room = Object.FindFirstObjectByType<GameRoomController>();
+            room.enabled = false;
+            var cue = room.GetComponentInChildren<CueAimController>();
+            var ui = room.GetComponent<GameMakerGameplayUi>();
+            var settings = room.GetComponentInChildren<SettingsPanel>();
+            var player = room.transform.Find("PlayerBall").GetComponent<BilliardBallView>();
+            player.Motor.Stop();
+            player.transform.position = new Vector3(620, 450);
+            cue.Bind(player);
+            if (storyMode)
+            {
+                var story = room.StorySession;
+                story.BreakPending = story.BreakAssignDialoguePending = false;
+                story.Dialogue.Skip();
+                story.AssignBreakBreaker(StoryTurnSide.Player);
+                Assert.True(story.IsHumanTurn());
+            }
+            else
+            {
+                Assert.True(room.EndlessRules.TryFinishPlaceMode(player.transform.position, true));
+                room.EndlessRules.Items.Inventory.AddRange(new[] { GameItemKind.Move, GameItemKind.RiskShot, GameItemKind.RemoveFoul });
+            }
+
+            // (620,670) lies in the third inventory slot and the second shop slot.
+            // Feed both the room pointer and the GUI's real Mouse.current hit test.
+            GameMakerMenuScreenSize.SetCaptureSize(1280, 720);
+            void Pointer(int y, bool press = false, bool release = false)
+            {
+                var screen = new Vector2(620, 720 - y);
+                InputState.Change(_fixtureMouse, new MouseState { position = screen }.WithButton(MouseButton.Left, !release),
+                    InputUpdateType.Dynamic);
+                _fixtureMouse.MakeCurrent();
+                var pointer = new Vector2(620, y);
+                Assert.AreEqual(pointer, GameMakerUiLayout.GuiMouse());
+                cue.ProcessRoomPointer(pointer, press, !release, release);
+            }
+
+            Pointer(670, press: true);
+            Assert.True(ui.BlocksCueDrag());
+            Assert.False(cue.IsDragging);
+            Pointer(540);
+            Pointer(540, release: true);
+            Assert.False(cue.WantsShoot, "Dragging out of an item never starts a shot.");
+
+            Pointer(540, press: true);
+            Assert.True(cue.IsDragging);
+            try
+            {
+                if (storyMode) room.StorySession.Dialogue.ShowMain("TEST", "Bartender", "Wait", 5);
+                else settings.Show();
+                Pointer(670);
+                Assert.True(ui.BlocksCueDrag(dragging: true));
+                Assert.False(cue.IsDragging);
+                Assert.Zero(cue.DragPower);
+            }
+            finally
+            {
+                if (storyMode) room.StorySession.Dialogue.Skip();
+                else settings.Hide();
+            }
+            Pointer(540, release: true);
+            Assert.False(cue.WantsShoot);
+
+            Pointer(540, press: true);
+            Assert.AreEqual(6.75f, cue.DragPower, .001f);
+            Pointer(670);
+            Assert.True(cue.IsDragging);
+            Assert.True(cue.TryGetPowerNormalized(out var power));
+            Assert.AreEqual(16.5f / 18f, power, .001f);
+            Pointer(670, release: true);
+            Assert.True(cue.WantsShoot, "Releasing over an item must still request a shot.");
+            cue.ExecuteShot();
+            Assert.AreEqual(-16.5f, player.Motor.Velocity.y, .001f);
+            SceneManager.LoadScene("MainMenu");
+            yield return null;
         }
 
         [UnityTest]

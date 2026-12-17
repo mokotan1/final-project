@@ -141,7 +141,9 @@ namespace CushionChallenge.Story
             Dialogue.ShowMain(
                 "BREAK-ASSIGN",
                 "Bartender",
-                playerBreaks ? "손님이 브레이크를 치습니다." : "바텐더가 브레이크를 치습니다.",
+                playerBreaks
+                    ? "손님이 먼저 치세요. 첫 샷만 흰 공에 닿아도 돼요."
+                    : "제가 먼저 칠게요. 첫 샷만 흰 공에 닿아도 돼요.",
                 2f);
             return true;
         }
@@ -237,7 +239,7 @@ namespace CushionChallenge.Story
                 if (CurrentTurn == StoryTurnSide.Player)
                 {
                     PlayerScore = 0;
-                    SetItemMessage("파울이야. 위험 샷의 대가로 누적 점수가 0이 됐어.");
+                    SetItemMessage("아, 파울이에요. 모아 둔 점수까지 다 날아갔네요.");
                 }
                 else
                     AiScore = 0;
@@ -435,7 +437,7 @@ namespace CushionChallenge.Story
                 return new StoryResultDialogue
                 {
                     Id = "RESULT-WIN",
-                    Text = "졌다. 오늘 술값은 전액 깎아줄게. 다음엔 안 봐준다.",
+                    Text = "제가 졌어요. 술값은 제가 낼게요. …한 판 더 하실래요?",
                     Discount = "술값: 전액 할인"
                 };
             }
@@ -445,7 +447,7 @@ namespace CushionChallenge.Story
                 return new StoryResultDialogue
                 {
                     Id = "RESULT-LOSE",
-                    Text = "이번 판은 내 승리야. 술값은 원래대로 받는다.",
+                    Text = "제가 괜히 술값을 걸었겠어요?",
                     Discount = "술값: 할인 없음"
                 };
             }
@@ -453,7 +455,7 @@ namespace CushionChallenge.Story
             return new StoryResultDialogue
             {
                 Id = "RESULT-DRAW",
-                Text = "끝까지 팽팽했네. 술값은 반값으로 하자.",
+                Text = "술값은 반만 받죠. 승부는 다시 보고요.",
                 Discount = "술값: 반값"
             };
         }
@@ -464,11 +466,11 @@ namespace CushionChallenge.Story
         {
             var round = CompletedPairs;
             if (round == 25)
-                QueueTurnLine("TURN-25", "절반 지났어요. 이제부터는 점수 차가 술값보다 크게 느껴질 거예요.", 4f);
+                QueueTurnLine("TURN-25", "이제 절반 쳤네요. 손 좀 풀리셨어요?", 4f);
             else if (round == 40)
-                QueueTurnLine("TURN-40", "40합이에요. 남은 합마다 한 번의 실수가 바로 승패로 갈 수 있어요.", 4f);
+                QueueTurnLine("TURN-40", "열 번씩 남았네요. 저도 이젠 한 점이 아까워요.", 4f);
             else if (round == 50)
-                QueueTurnLine("TURN-50", "마지막 합이에요. 이 차례 끝나면 점수판으로 승부가 납니다.", 5f);
+                QueueTurnLine("TURN-50", "자, 50합 다 쳤네요.", 5f);
         }
 
         void QueueTurnLine(string id, string text, float seconds) =>
@@ -519,7 +521,7 @@ namespace CushionChallenge.Story
                     if (playerSide)
                     {
                         PlaceMode = true;
-                        SetItemMessage("200점을 내고 공을 옮겼어. 이동 자체로 점수는 없어.");
+                        SetItemMessage("200점이면 돼요. 공을 어디에 놓을까요?");
                         applied = true;
                     }
                     else
@@ -533,7 +535,7 @@ namespace CushionChallenge.Story
                     if (playerSide && !PlayerRiskArmed)
                     {
                         PlayerRiskArmed = true;
-                        SetItemMessage("800점을 내고 위험 샷을 골랐어. 100×10^쿠션이야. 7쿠션 이상은 점수 상한.");
+                        SetItemMessage("800점 거셨네요. 쿠션마다 열 배예요. 파울 나면 다 잃어요.");
                         applied = true;
                     }
                     else if (!playerSide && !AiRiskArmed)
@@ -548,7 +550,7 @@ namespace CushionChallenge.Story
                     {
                         RequestFoulRemoval = true;
                         if (playerSide)
-                            SetItemMessage("400점을 내고 이번 턴 동안 파울 공을 모두 치웠어.");
+                            SetItemMessage("400점에 흰 공을 다 치웠어요. 다음 차례엔 돌아와요.");
                         applied = true;
                     }
 
@@ -608,13 +610,13 @@ namespace CushionChallenge.Story
             switch (item)
             {
                 case GameItemKind.Move:
-                    SetItemMessage("공 이동은 200점이야. 지금 점수로는 살 수 없네.");
+                    SetItemMessage("공을 옮기려면 200점이 필요해요.");
                     break;
                 case GameItemKind.RiskShot:
-                    SetItemMessage("위험 샷은 800점이야. 지금 점수로는 살 수 없네.");
+                    SetItemMessage("위험 샷을 쓰려면 800점이 필요해요.");
                     break;
                 case GameItemKind.RemoveFoul:
-                    SetItemMessage("파울 제거는 400점이야. 지금 점수로는 살 수 없네.");
+                    SetItemMessage("흰 공을 치우려면 400점이 필요해요.");
                     break;
             }
         }

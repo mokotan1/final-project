@@ -20,6 +20,17 @@ namespace CushionChallenge.UI
         [SerializeField] float _bh;
         [SerializeField] bool _dark;
 
+        // Button roots are anchored at the menu's top left. Press feedback moves only the children.
+        public Rect GuiBounds
+        {
+            get
+            {
+                var root = (RectTransform)transform;
+                var pos = root.anchoredPosition;
+                return new Rect(pos.x, -pos.y, root.rect.width, root.rect.height);
+            }
+        }
+
         public void Configure(float x, float y, float bw, float bh, bool dark, string labelText)
         {
             _bw = bw;

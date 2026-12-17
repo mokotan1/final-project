@@ -1,0 +1,114 @@
+{
+  "after/conversation.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "43.500000",
+    "nb_read_frames": "1044"
+  },
+  "after/counter.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "20.000000",
+    "nb_read_frames": "480"
+  },
+  "after/full-counter.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "44.000000",
+    "nb_read_frames": "1056"
+  },
+  "after/full-lesson.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "44.000000",
+    "nb_read_frames": "1056"
+  },
+  "after/full-tab.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "48.000000",
+    "nb_read_frames": "1152"
+  },
+  "after/lesson.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "20.000000",
+    "nb_read_frames": "480"
+  },
+  "after/meeting.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "32.000000",
+    "nb_read_frames": "768"
+  },
+  "after/tab.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "24.000000",
+    "nb_read_frames": "576"
+  },
+  "after/unity-game.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "11.000000",
+    "nb_read_frames": "264"
+  },
+  "after/unity-tour.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "26.500000",
+    "nb_read_frames": "636"
+  },
+  "before/conversation.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "19.500000",
+    "nb_read_frames": "468"
+  },
+  "before/counter.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "20.000000",
+    "nb_read_frames": "480"
+  },
+  "before/lesson.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "20.000000",
+    "nb_read_frames": "480"
+  },
+  "before/tab.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "24.000000",
+    "nb_read_frames": "576"
+  },
+  "before/unity-game.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "11.000000",
+    "nb_read_frames": "264"
+  },
+  "before/unity-tour.mp4": {
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "24/1",
+    "duration": "21.000000",
+    "nb_read_frames": "504"
+  }
+}

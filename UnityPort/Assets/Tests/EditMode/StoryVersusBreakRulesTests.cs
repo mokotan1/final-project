@@ -35,17 +35,21 @@ namespace CushionChallenge.Tests
             Assert.IsFalse(StoryVersusBreakRules.BreakFoulRulesSuppressed(false, true));
         }
 
-        [Test]
-        public void TryShowBreakAssignDialogue_UsesBreakAssignCopy()
+        [TestCase(StoryTurnSide.Ai)]
+        [TestCase(StoryTurnSide.Player)]
+        public void TryShowBreakAssignDialogue_ExplainsWhiteBallExceptionOnce(StoryTurnSide breaker)
         {
             var session = new StoryVersusSession();
             session.IntroMatch = true;
             session.BeginFiftyRoundMatch();
-            session.AssignBreakBreaker(StoryTurnSide.Ai);
+            session.AssignBreakBreaker(breaker);
             Assert.IsTrue(session.BreakAssignDialoguePending);
             Assert.IsTrue(session.TryShowBreakAssignDialogue());
             Assert.IsFalse(session.BreakAssignDialoguePending);
             Assert.IsTrue(session.Dialogue.HasVisibleDialogue);
+            Assert.IsTrue(session.Dialogue.TryGetDisplay(out _, out var line));
+            StringAssert.Contains("흰 공", line);
+            Assert.IsFalse(session.TryShowBreakAssignDialogue());
         }
     }
 }

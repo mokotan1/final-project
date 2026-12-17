@@ -23,7 +23,10 @@ namespace CushionChallenge.Core
         public static readonly string[] SfxNames =
         {
             "snd_cushion", "snd_shot", "snd_payout", "snd_foul", "snd_risk_wipe",
-            "snd_slot_spin", "snd_slot_payout", "snd_item", "snd_ui_click"
+            "snd_slot_spin", "snd_slot_payout", "snd_item", "snd_ui_click",
+            "snd_bar_latch", "snd_bar_bell", "snd_bar_seat", "snd_bar_clink",
+            "snd_beer_pour", "snd_spirit_pour", "snd_shaker", "snd_ice",
+            "snd_ball_hit", "snd_ball_roll"
         };
 
         /// <summary>Characters used by cushion callouts and score FX (scale-3 / other HUD sizes).</summary>

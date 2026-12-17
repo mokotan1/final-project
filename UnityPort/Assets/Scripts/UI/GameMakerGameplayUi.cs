@@ -247,7 +247,9 @@ namespace CushionChallenge.UI
             }
         }
 
-        public bool BlocksCueDrag()
+        // Item strips own presses that start on them. Crossing one while pulling
+        // the cue must preserve the charge, including on the release frame.
+        public bool BlocksCueDrag(bool dragging = false)
         {
             if (SettingsPanel.IsOpen) return true;
             if (_room != null && (_room.DialogueInputConsumed
@@ -257,7 +259,7 @@ namespace CushionChallenge.UI
             if (_room.Mode == GameModeKind.StoryFiftyRound)
             {
                 var story = _room.StorySession;
-                return story != null && story.IsHumanTurn()
+                return !dragging && story != null && story.IsHumanTurn()
                        && GameMakerUiLayout.HitRect(
                            GameMakerUiLayout.StoryShopStripRect(GameConstants.TargetWidth),
                            GameMakerUiLayout.GuiMouse());
@@ -268,6 +270,7 @@ namespace CushionChallenge.UI
             var rules = _room.EndlessRules;
             if (rules.RewardChoiceOpen || rules.Items.PendingRewardChoice)
                 return true;
+            if (dragging) return false;
             var gui = GameMakerUiLayout.GuiMouse();
             var guiW = GameConstants.TargetWidth;
             if (GameMakerUiLayout.HitRect(new Rect(GameMakerUiLayout.InventoryPagePrevRect(guiW).x,

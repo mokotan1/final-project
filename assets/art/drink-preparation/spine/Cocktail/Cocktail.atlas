@@ -1,0 +1,164 @@
+Cocktail.png
+size: 3994,2184
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+background_00
+  bounds: 2,2,1672,941
+portrait_00
+  bounds: 1678,2,1156,941
+shakerGrip_00
+  bounds: 2838,2,579,820
+pourHand_00
+  bounds: 2,947,1942,809
+pony_00
+  bounds: 1948,947,390,625
+glass_00
+  bounds: 2342,947,251,344
+stream_04
+  bounds: 2597,947,96,278
+stream_05
+  bounds: 2697,947,125,268
+stream_06
+  bounds: 2826,947,130,244
+stream_07
+  bounds: 2960,947,136,230
+stream_08
+  bounds: 3100,947,122,224
+stream_09
+  bounds: 3226,947,122,220
+stream_10
+  bounds: 3352,947,128,218
+stream_11
+  bounds: 3484,947,121,215
+stream_12
+  bounds: 3609,947,125,212
+stream_13
+  bounds: 3738,947,131,209
+stream_14
+  bounds: 3873,947,119,207
+stream_15
+  bounds: 2,1760,123,204
+stream_16
+  bounds: 129,1760,124,201
+stream_40
+  bounds: 257,1760,112,199
+stream_17
+  bounds: 373,1760,127,196
+stream_18
+  bounds: 504,1760,121,192
+stream_19
+  bounds: 629,1760,127,188
+stream_39
+  bounds: 760,1760,112,188
+stream_20
+  bounds: 876,1760,134,184
+stream_21
+  bounds: 1014,1760,122,182
+stream_22
+  bounds: 1140,1760,125,179
+stream_03
+  bounds: 1269,1760,75,178
+stream_38
+  bounds: 1348,1760,113,177
+stream_41
+  bounds: 1465,1760,98,176
+stream_23
+  bounds: 1567,1760,125,175
+stream_24
+  bounds: 1696,1760,129,170
+stream_25
+  bounds: 1829,1760,125,167
+stream_37
+  bounds: 1958,1760,124,167
+stream_26
+  bounds: 2086,1760,131,165
+stream_27
+  bounds: 2221,1760,138,163
+stream_28
+  bounds: 2363,1760,124,160
+stream_36
+  bounds: 2491,1760,128,160
+stream_35
+  bounds: 2623,1760,123,157
+stream_29
+  bounds: 2750,1760,127,155
+stream_34
+  bounds: 2881,1760,138,155
+stream_30
+  bounds: 3023,1760,128,152
+stream_33
+  bounds: 3155,1760,134,152
+stream_31
+  bounds: 3293,1760,123,150
+stream_32
+  bounds: 3420,1760,129,148
+stream_42
+  bounds: 3553,1760,68,128
+level_00
+  bounds: 3625,1760,169,105
+level_01
+  bounds: 3798,1760,169,105
+level_02
+  bounds: 2,1968,169,105
+level_03
+  bounds: 175,1968,169,105
+level_04
+  bounds: 348,1968,169,105
+level_05
+  bounds: 521,1968,169,105
+level_06
+  bounds: 694,1968,169,105
+level_07
+  bounds: 867,1968,169,105
+level_08
+  bounds: 1040,1968,169,105
+level_09
+  bounds: 1213,1968,169,105
+level_10
+  bounds: 1386,1968,169,105
+level_11
+  bounds: 1559,1968,169,105
+level_12
+  bounds: 1732,1968,169,105
+level_13
+  bounds: 1905,1968,169,105
+level_14
+  bounds: 2078,1968,169,105
+level_15
+  bounds: 2251,1968,169,105
+level_16
+  bounds: 2424,1968,169,105
+level_17
+  bounds: 2597,1968,169,105
+level_18
+  bounds: 2770,1968,169,105
+level_19
+  bounds: 2943,1968,169,105
+level_20
+  bounds: 3116,1968,169,105
+level_21
+  bounds: 3289,1968,169,105
+level_22
+  bounds: 3462,1968,169,105
+level_23
+  bounds: 3635,1968,169,105
+level_24
+  bounds: 3808,1968,169,105
+level_25
+  bounds: 2,2077,169,105
+level_26
+  bounds: 175,2077,169,105
+stream_02
+  bounds: 348,2077,54,99
+blink_01
+  bounds: 406,2077,315,91
+blink_00
+  bounds: 725,2077,315,74
+stream_43
+  bounds: 1044,2077,61,55
+stream_01
+  bounds: 1109,2077,35,45
+stream_00
+  bounds: 1148,2077,16,16
+
