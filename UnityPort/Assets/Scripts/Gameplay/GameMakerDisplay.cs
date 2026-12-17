@@ -28,16 +28,21 @@ namespace CushionChallenge.Gameplay
                 child.SetParent(transform, false);
             }
 
-            var renderer = child.GetComponent<SpriteRenderer>();
-            if (renderer == null)
+            if (!child.TryGetComponent(out SpriteRenderer renderer))
                 renderer = child.gameObject.AddComponent<SpriteRenderer>();
             renderer.sprite = source.sprite;
             renderer.sharedMaterial = source.sharedMaterial;
             renderer.sortingLayerID = source.sortingLayerID;
-            renderer.sortingOrder = source.sortingOrder;
+            renderer.sortingOrder = source.sortingOrder + 1;
             renderer.color = source.color;
             source.enabled = false;
             _visual = child;
+            if (!TryGetComponent(out GameMakerBallScrollDriver scroll))
+                scroll = gameObject.AddComponent<GameMakerBallScrollDriver>();
+            scroll.Bind(renderer);
+            if (!TryGetComponent(out GameMakerBallShadow shadow))
+                shadow = gameObject.AddComponent<GameMakerBallShadow>();
+            shadow.Configure(source.sortingLayerID, source.sortingOrder);
             Sync();
         }
 

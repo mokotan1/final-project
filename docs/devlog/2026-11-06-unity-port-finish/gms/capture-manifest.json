@@ -1,0 +1,35 @@
+{
+  "external_project": "C:\\Users\\user\\AppData\\Local\\Temp\\port-finish-gms-j39z23eb",
+  "game": "C:\\Users\\user\\AppData\\Local\\Temp\\port-finish-gms-j39z23eb\\final_project.win",
+  "source_file_count": 2357,
+  "source_changed": [],
+  "fixture_save_filename": "port_finish_capture_port-finish-gms-j39z23eb.ini",
+  "runner_exit": 0,
+  "missing": [],
+  "fixture": {
+    "shop_player_score": 2400,
+    "shop_ai_score": 1600,
+    "inventory": [
+      "Move",
+      "Risk Shot",
+      "Remove Foul"
+    ],
+    "best": 1005370,
+    "story_hud": "break / AI / scores 0,0",
+    "shop_round": 1,
+    "match_completed_pairs": 50,
+    "pointer_room_and_gui": [
+      0,
+      0
+    ]
+  },
+  "screenshots": {
+    "menu": "f1716f8f7bb139728f0a2f0a5463832b002976e23dfc4f66c8ae1279dde3b6e2",
+    "mode-select": "028f3ca223bf4272f66542fc9f1bb5465399fd0a2842e93f3e29fcca87c3dc66",
+    "story-hud": "4becf22f7cca646ac2bc4e56cf67c5cd8f32606208d2e9a8e4841c31d07502cb",
+    "shop": "394e890dbb9c40cb9118de63f87ce4ea7e806b9b46e9ac829d48051afdb10e54",
+    "inventory": "53799d7155b0449978986ae896d4bc1318b1ea23f56ffeaee3a6774779a50f0d",
+    "settings": "66fa2edf0c91e5b3c2f216c99b796c886fd7139cd74841d9f8cb0a72a4464019",
+    "match-over": "c0bcded99618398b5fbf1b3f738431af81ab338e0e4237eb0553552c59386f46"
+  }
+}

@@ -1,0 +1,1 @@
+Instrumented temporary GMS copy; original source unchanged (2357 files checked). Endless, player (640,360), pointer (460,360), drag power 13.5. Cue angle 180 degrees; guide and shot 0 degrees. Shot injected using physics_shoot at age 30; after-release frame at 32. Target differs from Unity fixture.

@@ -1,0 +1,6 @@
+Apply
+QA-SETTINGS mode=Windowed size=960x540 vsync=1 master=60 bgm=32 effects=80 playing=True time=5.098662 gain=0.04224
+Restore
+QA-SETTINGS mode=Windowed size=960x540 vsync=1 master=60 bgm=32 effects=80 playing=True time=4.799977 gain=0.04224
+QA-POINTER title=True
+QA-POINTER display=True

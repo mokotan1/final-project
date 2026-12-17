@@ -101,6 +101,11 @@ namespace CushionChallenge.Tests.PlayMode
             strikerView.Motor.Shoot(Core.GameConstants.LengthDir(dir, power), power);
 
             var stepEvents = new System.Collections.Generic.List<BilliardLivePhysics.StepEvent>();
+            // Motors ensure the automatic FixedUpdate world exists. This trace steps manually once
+            // per sample; disable the automatic driver to avoid two physics steps per recorded frame.
+            var automaticWorld = BilliardPhysicsWorld.Ensure();
+            var wasEnabled = automaticWorld.enabled;
+            automaticWorld.enabled = false;
 
             for (var step = 0; step < StoryAiSimulator.MaxSteps; step++)
             {
@@ -136,6 +141,7 @@ namespace CushionChallenge.Tests.PlayMode
             }
 
             UnityEngine.Object.Destroy(root);
+            automaticWorld.enabled = wasEnabled;
             var score = 0;
             onDone?.Invoke(new BilliardLiveFixtureTrace.TraceResult
             {

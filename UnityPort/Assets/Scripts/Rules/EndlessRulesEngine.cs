@@ -23,6 +23,9 @@ namespace CushionChallenge.Rules
         public bool GameOver { get; private set; }
         public float GameOverDelaySeconds { get; private set; }
         public bool NewBestShown { get; private set; }
+        public string ShotLossReason { get; private set; } = "";
+        public int ShotLossTimerFrames { get; private set; }
+        public int NewBestTimerFrames { get; private set; }
         public bool PlaceMode { get; private set; }
         public bool PlaceFromItem { get; private set; }
         public bool RewardChoiceOpen { get; private set; }
@@ -41,6 +44,9 @@ namespace CushionChallenge.Rules
             GameOver = false;
             GameOverDelaySeconds = 0f;
             NewBestShown = false;
+            ShotLossReason = "";
+            ShotLossTimerFrames = 0;
+            NewBestTimerFrames = 0;
             PlaceMode = GameModeRules.ItemsEnabled(Mode);
             PlaceFromItem = false;
             RewardChoiceOpen = false;
@@ -50,6 +56,11 @@ namespace CushionChallenge.Rules
         {
             if (GameOverDelaySeconds > 0f)
                 GameOverDelaySeconds = Math.Max(0f, GameOverDelaySeconds - deltaSeconds);
+            var frames = Mathf.Max(1, Mathf.RoundToInt(deltaSeconds * 60f));
+            if (ShotLossTimerFrames > 0)
+                ShotLossTimerFrames = Math.Max(0, ShotLossTimerFrames - frames);
+            if (NewBestTimerFrames > 0)
+                NewBestTimerFrames = Math.Max(0, NewBestTimerFrames - frames);
         }
 
         public bool ResultReady => GameOver && GameOverDelaySeconds <= 0f;
@@ -82,16 +93,27 @@ namespace CushionChallenge.Rules
 
         public bool TryBeginShot()
         {
-            if (GameOver || ShotActive || PlaceMode || Items.PendingRewardChoice)
+            if (GameOver || ShotActive || PlaceMode || Items.PendingRewardChoice || RewardChoiceOpen)
                 return false;
             ShotActive = true;
             ShotCushionCount = 0;
             ShotScored = false;
             ShotPenalized = false;
             ShotPendingPoints = 0;
+            ShotLossReason = "";
+            ShotLossTimerFrames = 0;
             RiskShotActive = RiskShotArmed;
             RiskShotArmed = false;
             return true;
+        }
+
+        public void OnCushionHit(int cushionCount)
+        {
+            if (!ShotActive || GameOver || ShotScored || ShotPenalized)
+                return;
+            if (cushionCount <= ShotCushionCount)
+                return;
+            ShotCushionCount = Math.Max(ShotCushionCount, cushionCount);
         }
 
         public void OnTargetHit(int cushionCount)
@@ -112,6 +134,8 @@ namespace CushionChallenge.Rules
                 return;
             ShotPenalized = true;
             ShotPendingPoints = 0;
+            ShotLossReason = "FOUL COLLISION";
+            ShotLossTimerFrames = 120;
             if (riskShotWasActive || RiskShotActive)
             {
                 Score = 0;
@@ -142,13 +166,21 @@ namespace CushionChallenge.Rules
                 if (Score > BestScore)
                 {
                     BestScore = Score;
-                    NewBestShown = true;
+                    if (!NewBestShown)
+                    {
+                        NewBestShown = true;
+                        NewBestTimerFrames = 120;
+                    }
+
                     PortSaveStore.SaveBestScore(Mode, BestScore);
                 }
             }
             else
             {
                 ZeroCushionStreak = 0;
+                if (!ShotPenalized)
+                    ShotLossReason = "NO SCORE";
+                ShotLossTimerFrames = 120;
                 Chances = Math.Max(0, Chances - 1);
                 if (ShotPenalized && !RiskShotActive)
                     Items.ProcessProgression(1, Mode);

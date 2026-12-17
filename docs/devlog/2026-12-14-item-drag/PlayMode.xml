@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="31" result="Skipped:Ignored" total="31" passed="30" failed="0" inconclusive="0" skipped="1" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-14 06:43:23Z" end-time="2026-12-14 06:43:47Z" duration="23.2800607">
+  <test-suite type="TestSuite" id="1051" name="UnityPort" fullname="UnityPort" runstate="Runnable" testcasecount="31" result="Skipped" label="Ignored" start-time="2026-12-14 06:43:23Z" end-time="2026-12-14 06:43:47Z" duration="23.280061" total="31" passed="30" failed="0" inconclusive="0" skipped="1" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <reason>
+      <message><![CDATA[One or more child tests were ignored]]></message>
+    </reason>
+    <test-suite type="Assembly" id="1044" name="CushionChallenge.PlayModeTests.dll" fullname="D:/final_project/UnityPort/Logs/EditorPlayCheck/Library/ScriptAssemblies/CushionChallenge.PlayModeTests.dll" runstate="Runnable" testcasecount="31" result="Skipped" label="Ignored" start-time="2026-12-14 06:43:23Z" end-time="2026-12-14 06:43:47Z" duration="23.274868" total="31" passed="30" failed="0" inconclusive="0" skipped="1" asserts="0">
+      <properties>
+        <property name="_PID" value="42960" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <reason>
+        <message><![CDATA[One or more child tests were ignored]]></message>
+      </reason>
+      <test-suite type="TestSuite" id="1045" name="CushionChallenge" fullname="CushionChallenge" runstate="Runnable" testcasecount="31" result="Skipped" label="Ignored" start-time="2026-12-14 06:43:23Z" end-time="2026-12-14 06:43:47Z" duration="23.274399" total="31" passed="30" failed="0" inconclusive="0" skipped="1" asserts="0">
+        <properties />
+        <reason>
+          <message><![CDATA[One or more child tests were ignored]]></message>
+        </reason>
+        <test-suite type="TestSuite" id="1046" name="Tests" fullname="CushionChallenge.Tests" runstate="Runnable" testcasecount="31" result="Skipped" label="Ignored" start-time="2026-12-14 06:43:23Z" end-time="2026-12-14 06:43:47Z" duration="23.274119" total="31" passed="30" failed="0" inconclusive="0" skipped="1" asserts="0">
+          <properties />
+          <reason>
+            <message><![CDATA[One or more child tests were ignored]]></message>
+          </reason>
+          <test-suite type="TestSuite" id="1047" name="PlayMode" fullname="CushionChallenge.Tests.PlayMode" runstate="Runnable" testcasecount="31" result="Skipped" label="Ignored" start-time="2026-12-14 06:43:23Z" end-time="2026-12-14 06:43:47Z" duration="23.273801" total="31" passed="30" failed="0" inconclusive="0" skipped="1" asserts="0">
+            <properties />
+            <reason>
+              <message><![CDATA[One or more child tests were ignored]]></message>
+            </reason>
+            <test-suite type="TestFixture" id="1001" name="BartenderDialogueTests" fullname="CushionChallenge.Tests.PlayMode.BartenderDialogueTests" classname="CushionChallenge.Tests.PlayMode.BartenderDialogueTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-14 06:43:23Z" end-time="2026-12-14 06:43:27Z" duration="3.319873" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1003" name="MatchHidesAndReusesPortraitBetweenLines" fullname="CushionChallenge.Tests.PlayMode.BartenderDialogueTests.MatchHidesAndReusesPortraitBetweenLines" methodname="MatchHidesAndReusesPortraitBetweenLines" classname="CushionChallenge.Tests.PlayMode.BartenderDialogueTests" runstate="Runnable" seed="2134627164" result="Passed" start-time="2026-12-14 06:43:23Z" end-time="2026-12-14 06:43:24Z" duration="0.660956" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="OpeningTalksBlinksAndListensWithoutLosingTheRig" fullname="CushionChallenge.Tests.PlayMode.BartenderDialogueTests.OpeningTalksBlinksAndListensWithoutLosingTheRig" methodname="OpeningTalksBlinksAndListensWithoutLosingTheRig" classname="CushionChallenge.Tests.PlayMode.BartenderDialogueTests" runstate="Runnable" seed="56057719" result="Passed" start-time="2026-12-14 06:43:24Z" end-time="2026-12-14 06:43:27Z" duration="2.649494" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1004" name="BilliardGmLiveParityTests" fullname="CushionChallenge.Tests.PlayMode.BilliardGmLiveParityTests" classname="CushionChallenge.Tests.PlayMode.BilliardGmLiveParityTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-14 06:43:27Z" end-time="2026-12-14 06:43:32Z" duration="5.687492" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1005" name="Fixture_312x15_PlayModeFixedUpdate_MatchesEditModeStepTrace" fullname="CushionChallenge.Tests.PlayMode.BilliardGmLiveParityTests.Fixture_312x15_PlayModeFixedUpdate_MatchesEditModeStepTrace" methodname="Fixture_312x15_PlayModeFixedUpdate_MatchesEditModeStepTrace" classname="CushionChallenge.Tests.PlayMode.BilliardGmLiveParityTests" runstate="Runnable" seed="1394224181" result="Passed" start-time="2026-12-14 06:43:27Z" end-time="2026-12-14 06:43:32Z" duration="5.685354" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1006" name="BilliardLiveParityTests" fullname="CushionChallenge.Tests.PlayMode.BilliardLiveParityTests" classname="CushionChallenge.Tests.PlayMode.BilliardLiveParityTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-14 06:43:32Z" end-time="2026-12-14 06:43:38Z" duration="5.670410" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1007" name="Fixture_312x15_LiveProbe_MatchesEditModeLiveTrace" fullname="CushionChallenge.Tests.PlayMode.BilliardLiveParityTests.Fixture_312x15_LiveProbe_MatchesEditModeLiveTrace" methodname="Fixture_312x15_LiveProbe_MatchesEditModeLiveTrace" classname="CushionChallenge.Tests.PlayMode.BilliardLiveParityTests" runstate="Runnable" seed="865588150" result="Passed" start-time="2026-12-14 06:43:32Z" end-time="2026-12-14 06:43:38Z" duration="5.668865" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1008" name="CueAimControllerShotDirectionTests" fullname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" classname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" runstate="Runnable" testcasecount="4" result="Skipped" label="Ignored" start-time="2026-12-14 06:43:38Z" end-time="2026-12-14 06:43:39Z" duration="1.393674" total="4" passed="3" failed="0" inconclusive="0" skipped="1" asserts="0">
+              <properties />
+              <reason>
+                <message><![CDATA[One or more child tests were ignored]]></message>
+              </reason>
+              <test-case id="1011" name="DragRelease_Diagonal_MatchesGmsAim" fullname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests.DragRelease_Diagonal_MatchesGmsAim" methodname="DragRelease_Diagonal_MatchesGmsAim" classname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" runstate="Runnable" seed="1194061777" result="Passed" start-time="2026-12-14 06:43:38Z" end-time="2026-12-14 06:43:39Z" duration="0.413157" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1010" name="DragRelease_NorthPull_ShootsSouth" fullname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests.DragRelease_NorthPull_ShootsSouth" methodname="DragRelease_NorthPull_ShootsSouth" classname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" runstate="Runnable" seed="1669398887" result="Passed" start-time="2026-12-14 06:43:39Z" end-time="2026-12-14 06:43:39Z" duration="0.382679" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1009" name="DragRelease_ShootsAwayFromMouse_LikeGmsObjCue" fullname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests.DragRelease_ShootsAwayFromMouse_LikeGmsObjCue" methodname="DragRelease_ShootsAwayFromMouse_LikeGmsObjCue" classname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" runstate="Runnable" seed="170275699" result="Passed" start-time="2026-12-14 06:43:39Z" end-time="2026-12-14 06:43:39Z" duration="0.385931" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1012" name="UpdateScreenPath_WestPullShootsEast_WhenCameraMaps" fullname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests.UpdateScreenPath_WestPullShootsEast_WhenCameraMaps" methodname="UpdateScreenPath_WestPullShootsEast_WhenCameraMaps" classname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" runstate="Runnable" seed="1620677628" result="Skipped" label="Ignored" start-time="2026-12-14 06:43:39Z" end-time="2026-12-14 06:43:39Z" duration="0.207719" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <reason>
+                  <message><![CDATA[InputSystem QueueStateEvent wasPressed is unreliable in batchmode; room ProcessRoomPointer covers the Step_0 path.]]></message>
+                </reason>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1013" name="CueAimGuideVisibilityTests" fullname="CushionChallenge.Tests.PlayMode.CueAimGuideVisibilityTests" classname="CushionChallenge.Tests.PlayMode.CueAimGuideVisibilityTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-14 06:43:39Z" end-time="2026-12-14 06:43:40Z" duration="0.214518" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1014" name="AimGuide_VisibleOnlyWhileDraggingWithPower" fullname="CushionChallenge.Tests.PlayMode.CueAimGuideVisibilityTests.AimGuide_VisibleOnlyWhileDraggingWithPower" methodname="AimGuide_VisibleOnlyWhileDraggingWithPower" classname="CushionChallenge.Tests.PlayMode.CueAimGuideVisibilityTests" runstate="Runnable" seed="169888737" result="Passed" start-time="2026-12-14 06:43:39Z" end-time="2026-12-14 06:43:40Z" duration="0.210001" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1015" name="GameMakerBallShadowTests" fullname="CushionChallenge.Tests.PlayMode.GameMakerBallShadowTests" classname="CushionChallenge.Tests.PlayMode.GameMakerBallShadowTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-14 06:43:40Z" end-time="2026-12-14 06:43:40Z" duration="0.397875" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1016" name="BallShadowsMatchGmsEllipsesFollowBallsAndReleaseMeshes" fullname="CushionChallenge.Tests.PlayMode.GameMakerBallShadowTests.BallShadowsMatchGmsEllipsesFollowBallsAndReleaseMeshes" methodname="BallShadowsMatchGmsEllipsesFollowBallsAndReleaseMeshes" classname="CushionChallenge.Tests.PlayMode.GameMakerBallShadowTests" runstate="Runnable" seed="333313270" result="Passed" start-time="2026-12-14 06:43:40Z" end-time="2026-12-14 06:43:40Z" duration="0.395783" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1017" name="GamePlayCoordinateParityTests" fullname="CushionChallenge.Tests.PlayMode.GamePlayCoordinateParityTests" classname="CushionChallenge.Tests.PlayMode.GamePlayCoordinateParityTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-14 06:43:40Z" end-time="2026-12-14 06:43:41Z" duration="0.425125" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1018" name="BallDisplayTracksGameMakerCoordinatesWithoutMovingPhysics" fullname="CushionChallenge.Tests.PlayMode.GamePlayCoordinateParityTests.BallDisplayTracksGameMakerCoordinatesWithoutMovingPhysics" methodname="BallDisplayTracksGameMakerCoordinatesWithoutMovingPhysics" classname="CushionChallenge.Tests.PlayMode.GamePlayCoordinateParityTests" runstate="Runnable" seed="300184494" result="Passed" start-time="2026-12-14 06:43:40Z" end-time="2026-12-14 06:43:40Z" duration="0.211907" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1019" name="ScreenWorldAndGameMakerRoomCoordinatesAreInverses" fullname="CushionChallenge.Tests.PlayMode.GamePlayCoordinateParityTests.ScreenWorldAndGameMakerRoomCoordinatesAreInverses" methodname="ScreenWorldAndGameMakerRoomCoordinatesAreInverses" classname="CushionChallenge.Tests.PlayMode.GamePlayCoordinateParityTests" runstate="Runnable" seed="1204784847" result="Passed" start-time="2026-12-14 06:43:40Z" end-time="2026-12-14 06:43:40Z" duration="0.001658" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="TableBoundsMatchGameMakerRoomBackground" fullname="CushionChallenge.Tests.PlayMode.GamePlayCoordinateParityTests.TableBoundsMatchGameMakerRoomBackground" methodname="TableBoundsMatchGameMakerRoomBackground" classname="CushionChallenge.Tests.PlayMode.GamePlayCoordinateParityTests" runstate="Runnable" seed="289459456" result="Passed" start-time="2026-12-14 06:43:40Z" end-time="2026-12-14 06:43:41Z" duration="0.208575" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1021" name="GamePlaySceneInitializationTests" fullname="CushionChallenge.Tests.PlayMode.GamePlaySceneInitializationTests" classname="CushionChallenge.Tests.PlayMode.GamePlaySceneInitializationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-14 06:43:41Z" end-time="2026-12-14 06:43:42Z" duration="1.235734" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1024" name="ExistingSceneBallsReceiveKinematicRigidbodiesAndRoomInitializes" fullname="CushionChallenge.Tests.PlayMode.GamePlaySceneInitializationTests.ExistingSceneBallsReceiveKinematicRigidbodiesAndRoomInitializes" methodname="ExistingSceneBallsReceiveKinematicRigidbodiesAndRoomInitializes" classname="CushionChallenge.Tests.PlayMode.GamePlaySceneInitializationTests" runstate="Runnable" seed="1064659093" result="Passed" start-time="2026-12-14 06:43:41Z" end-time="2026-12-14 06:43:41Z" duration="0.201309" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1022" name="GameArtUsesUnlitMaterialWithoutSceneLighting" fullname="CushionChallenge.Tests.PlayMode.GamePlaySceneInitializationTests.GameArtUsesUnlitMaterialWithoutSceneLighting" methodname="GameArtUsesUnlitMaterialWithoutSceneLighting" classname="CushionChallenge.Tests.PlayMode.GamePlaySceneInitializationTests" runstate="Runnable" seed="1277418387" result="Passed" start-time="2026-12-14 06:43:41Z" end-time="2026-12-14 06:43:41Z" duration="0.201789" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1023" name="RuntimeSpritesAreReleasedOnSceneUnload" fullname="CushionChallenge.Tests.PlayMode.GamePlaySceneInitializationTests.RuntimeSpritesAreReleasedOnSceneUnload" methodname="RuntimeSpritesAreReleasedOnSceneUnload" classname="CushionChallenge.Tests.PlayMode.GamePlaySceneInitializationTests" runstate="Runnable" seed="1359482967" result="Passed" start-time="2026-12-14 06:43:41Z" end-time="2026-12-14 06:43:41Z" duration="0.405253" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1025" name="StoryModeAiBallUsesGmsTintAndEndlessDoesNotSpawnAi" fullname="CushionChallenge.Tests.PlayMode.GamePlaySceneInitializationTests.StoryModeAiBallUsesGmsTintAndEndlessDoesNotSpawnAi" methodname="StoryModeAiBallUsesGmsTintAndEndlessDoesNotSpawnAi" classname="CushionChallenge.Tests.PlayMode.GamePlaySceneInitializationTests" runstate="Runnable" seed="1788805216" result="Passed" start-time="2026-12-14 06:43:41Z" end-time="2026-12-14 06:43:42Z" duration="0.420883" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1026" name="GameplaySettingsTests" fullname="CushionChallenge.Tests.PlayMode.GameplaySettingsTests" classname="CushionChallenge.Tests.PlayMode.GameplaySettingsTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-14 06:43:42Z" end-time="2026-12-14 06:43:43Z" duration="1.704875" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1027" name="EndlessCueDragCrossesInventoryButSettingsCancelIt" fullname="CushionChallenge.Tests.PlayMode.GameplaySettingsTests.EndlessCueDragCrossesInventoryButSettingsCancelIt" methodname="EndlessCueDragCrossesInventoryButSettingsCancelIt" classname="CushionChallenge.Tests.PlayMode.GameplaySettingsTests" runstate="Runnable" seed="2107171913" result="Passed" start-time="2026-12-14 06:43:42Z" end-time="2026-12-14 06:43:42Z" duration="0.424276" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1030" name="SettingsFreezeBallMotionAndBlockCueUntilClosed" fullname="CushionChallenge.Tests.PlayMode.GameplaySettingsTests.SettingsFreezeBallMotionAndBlockCueUntilClosed" methodname="SettingsFreezeBallMotionAndBlockCueUntilClosed" classname="CushionChallenge.Tests.PlayMode.GameplaySettingsTests" runstate="Runnable" seed="570055308" result="Passed" start-time="2026-12-14 06:43:42Z" end-time="2026-12-14 06:43:43Z" duration="0.445640" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1028" name="StoryCueDragCrossesShopButDialogueCancelsIt" fullname="CushionChallenge.Tests.PlayMode.GameplaySettingsTests.StoryCueDragCrossesShopButDialogueCancelsIt" methodname="StoryCueDragCrossesShopButDialogueCancelsIt" classname="CushionChallenge.Tests.PlayMode.GameplaySettingsTests" runstate="Runnable" seed="1185310207" result="Passed" start-time="2026-12-14 06:43:43Z" end-time="2026-12-14 06:43:43Z" duration="0.409522" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1029" name="StoryDialogueBlocksCueAndMatchOverHidesIt" fullname="CushionChallenge.Tests.PlayMode.GameplaySettingsTests.StoryDialogueBlocksCueAndMatchOverHidesIt" methodname="StoryDialogueBlocksCueAndMatchOverHidesIt" classname="CushionChallenge.Tests.PlayMode.GameplaySettingsTests" runstate="Runnable" seed="1374383066" result="Passed" start-time="2026-12-14 06:43:43Z" end-time="2026-12-14 06:43:43Z" duration="0.418770" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1031" name="MainMenuSceneButtonTests" fullname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests" classname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-14 06:43:43Z" end-time="2026-12-14 06:43:46Z" duration="2.793461" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1033" name="BartenderUsesAllSixDialoguePoses" fullname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests.BartenderUsesAllSixDialoguePoses" methodname="BartenderUsesAllSixDialoguePoses" classname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests" runstate="Runnable" seed="461751997" result="Passed" start-time="2026-12-14 06:43:43Z" end-time="2026-12-14 06:43:44Z" duration="0.187049" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1032" name="BootWaitsForTitleThenStoryConfirmation" fullname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests.BootWaitsForTitleThenStoryConfirmation" methodname="BootWaitsForTitleThenStoryConfirmation" classname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests" runstate="Runnable" seed="1891614075" result="Passed" start-time="2026-12-14 06:43:44Z" end-time="2026-12-14 06:43:44Z" duration="0.575370" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1038" name="ClassicStartsGame" fullname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests.ClassicStartsGame" methodname="ClassicStartsGame" classname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests" runstate="Runnable" seed="391860381" result="Passed" start-time="2026-12-14 06:43:44Z" end-time="2026-12-14 06:43:45Z" duration="0.412552" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="CompletedMatchAlsoSkipsIntro" fullname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests.CompletedMatchAlsoSkipsIntro" methodname="CompletedMatchAlsoSkipsIntro" classname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests" runstate="Runnable" seed="304607234" result="Passed" start-time="2026-12-14 06:43:45Z" end-time="2026-12-14 06:43:45Z" duration="0.414432" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1037" name="EndlessStartsGame" fullname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests.EndlessStartsGame" methodname="EndlessStartsGame" classname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests" runstate="Runnable" seed="948326071" result="Passed" start-time="2026-12-14 06:43:45Z" end-time="2026-12-14 06:43:45Z" duration="0.412827" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1034" name="MainMenuCanvasHasSprites" fullname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests.MainMenuCanvasHasSprites" methodname="MainMenuCanvasHasSprites" classname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests" runstate="Runnable" seed="1385962603" result="Passed" start-time="2026-12-14 06:43:45Z" end-time="2026-12-14 06:43:46Z" duration="0.201228" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1039" name="SettingsOpenAndVolumeAdjust" fullname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests.SettingsOpenAndVolumeAdjust" methodname="SettingsOpenAndVolumeAdjust" classname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests" runstate="Runnable" seed="1176354193" result="Passed" start-time="2026-12-14 06:43:46Z" end-time="2026-12-14 06:43:46Z" duration="0.186631" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1035" name="StoryStartsGame" fullname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests.StoryStartsGame" methodname="StoryStartsGame" classname="CushionChallenge.Tests.PlayMode.MainMenuSceneButtonTests" runstate="Runnable" seed="858496999" result="Passed" start-time="2026-12-14 06:43:46Z" end-time="2026-12-14 06:43:46Z" duration="0.395969" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1040" name="MenuPreloadPlayModeTests" fullname="CushionChallenge.Tests.PlayMode.MenuPreloadPlayModeTests" classname="CushionChallenge.Tests.PlayMode.MenuPreloadPlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-14 06:43:46Z" end-time="2026-12-14 06:43:46Z" duration="0.015997" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1041" name="EnsureStarted_CompletesAcrossFrames_WithoutBlocking" fullname="CushionChallenge.Tests.PlayMode.MenuPreloadPlayModeTests.EnsureStarted_CompletesAcrossFrames_WithoutBlocking" methodname="EnsureStarted_CompletesAcrossFrames_WithoutBlocking" classname="CushionChallenge.Tests.PlayMode.MenuPreloadPlayModeTests" runstate="Runnable" seed="1756104374" result="Passed" start-time="2026-12-14 06:43:46Z" end-time="2026-12-14 06:43:46Z" duration="0.009850" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1042" name="StoryIntroParityTests" fullname="CushionChallenge.Tests.PlayMode.StoryIntroParityTests" classname="CushionChallenge.Tests.PlayMode.StoryIntroParityTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-14 06:43:46Z" end-time="2026-12-14 06:43:47Z" duration="0.412898" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1043" name="IntroShowsDialogueThenSeparateOpeningPrompt" fullname="CushionChallenge.Tests.PlayMode.StoryIntroParityTests.IntroShowsDialogueThenSeparateOpeningPrompt" methodname="IntroShowsDialogueThenSeparateOpeningPrompt" classname="CushionChallenge.Tests.PlayMode.StoryIntroParityTests" runstate="Runnable" seed="1823444206" result="Passed" start-time="2026-12-14 06:43:46Z" end-time="2026-12-14 06:43:47Z" duration="0.410766" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/user/AppData/LocalLow/DefaultCompany/UnityPort\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

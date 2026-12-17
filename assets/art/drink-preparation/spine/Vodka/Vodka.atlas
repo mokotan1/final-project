@@ -1,0 +1,216 @@
+Vodka.png
+size: 4088,2567
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+background_00
+  bounds: 2,2,1672,941
+character_00
+  bounds: 1678,2,1265,912
+stream_06
+  bounds: 2947,2,144,536
+stream_07
+  bounds: 3095,2,145,530
+stream_08
+  bounds: 3244,2,146,522
+stream_09
+  bounds: 3394,2,146,517
+stream_10
+  bounds: 3544,2,147,514
+stream_11
+  bounds: 3695,2,148,511
+stream_12
+  bounds: 3847,2,148,507
+stream_13
+  bounds: 2,947,147,502
+stream_14
+  bounds: 153,947,146,499
+stream_15
+  bounds: 303,947,146,497
+stream_16
+  bounds: 453,947,146,495
+stream_17
+  bounds: 603,947,145,493
+stream_18
+  bounds: 752,947,144,490
+stream_19
+  bounds: 900,947,143,487
+stream_20
+  bounds: 1047,947,142,484
+stream_21
+  bounds: 1193,947,142,482
+stream_22
+  bounds: 1339,947,142,480
+stream_23
+  bounds: 1485,947,141,476
+stream_05
+  bounds: 1630,947,120,474
+stream_24
+  bounds: 1754,947,140,474
+stream_25
+  bounds: 1898,947,139,470
+stream_26
+  bounds: 2041,947,139,467
+stream_27
+  bounds: 2184,947,139,465
+stream_28
+  bounds: 2327,947,139,462
+stream_29
+  bounds: 2470,947,138,460
+stream_30
+  bounds: 2612,947,136,457
+stream_31
+  bounds: 2752,947,136,453
+stream_32
+  bounds: 2892,947,137,450
+stream_33
+  bounds: 3033,947,138,446
+stream_34
+  bounds: 3175,947,138,443
+stream_35
+  bounds: 3317,947,137,439
+stream_36
+  bounds: 3458,947,137,435
+stream_37
+  bounds: 3599,947,137,431
+stream_38
+  bounds: 3740,947,138,427
+stream_39
+  bounds: 3882,947,139,425
+stream_40
+  bounds: 2,1453,139,420
+stream_41
+  bounds: 145,1453,139,416
+stream_42
+  bounds: 288,1453,139,412
+stream_43
+  bounds: 431,1453,140,407
+stream_44
+  bounds: 575,1453,162,404
+stream_45
+  bounds: 741,1453,168,401
+stream_46
+  bounds: 913,1453,174,396
+stream_47
+  bounds: 1091,1453,158,391
+stream_48
+  bounds: 1253,1453,163,388
+stream_49
+  bounds: 1420,1453,170,384
+stream_50
+  bounds: 1594,1453,176,381
+stream_51
+  bounds: 1774,1453,169,376
+stream_52
+  bounds: 1947,1453,175,372
+stream_53
+  bounds: 2126,1453,181,367
+stream_61
+  bounds: 2311,1453,177,367
+stream_54
+  bounds: 2492,1453,188,365
+stream_60
+  bounds: 2684,1453,174,365
+stream_55
+  bounds: 2862,1453,173,363
+stream_59
+  bounds: 3039,1453,171,363
+stream_56
+  bounds: 3214,1453,177,362
+stream_58
+  bounds: 3395,1453,180,362
+stream_57
+  bounds: 3579,1453,178,360
+stream_62
+  bounds: 3761,1453,147,357
+vodka_level_00
+  bounds: 3912,1453,142,342
+vodka_level_01
+  bounds: 2,1877,142,342
+vodka_level_02
+  bounds: 148,1877,142,342
+vodka_level_03
+  bounds: 294,1877,142,342
+vodka_level_04
+  bounds: 440,1877,142,342
+vodka_level_05
+  bounds: 586,1877,142,342
+vodka_level_06
+  bounds: 732,1877,142,342
+vodka_level_07
+  bounds: 878,1877,142,342
+vodka_level_08
+  bounds: 1024,1877,142,342
+vodka_level_09
+  bounds: 1170,1877,142,342
+vodka_level_10
+  bounds: 1316,1877,142,342
+vodka_level_11
+  bounds: 1462,1877,142,342
+vodka_level_12
+  bounds: 1608,1877,142,342
+vodka_level_13
+  bounds: 1754,1877,142,342
+vodka_level_14
+  bounds: 1900,1877,142,342
+vodka_level_15
+  bounds: 2046,1877,142,342
+vodka_level_16
+  bounds: 2192,1877,142,342
+vodka_level_17
+  bounds: 2338,1877,142,342
+vodka_level_18
+  bounds: 2484,1877,142,342
+vodka_level_19
+  bounds: 2630,1877,142,342
+vodka_level_20
+  bounds: 2776,1877,142,342
+vodka_level_21
+  bounds: 2922,1877,142,342
+vodka_level_22
+  bounds: 3068,1877,142,342
+vodka_level_23
+  bounds: 3214,1877,142,342
+vodka_level_24
+  bounds: 3360,1877,142,342
+vodka_level_25
+  bounds: 3506,1877,142,342
+vodka_level_26
+  bounds: 3652,1877,142,342
+vodka_level_27
+  bounds: 3798,1877,142,342
+vodka_level_28
+  bounds: 3944,1877,142,342
+vodka_level_29
+  bounds: 2,2223,142,342
+vodka_level_30
+  bounds: 148,2223,142,342
+vodka_level_31
+  bounds: 294,2223,142,342
+stream_04
+  bounds: 440,2223,101,335
+stream_63
+  bounds: 545,2223,125,317
+forearm_00
+  bounds: 674,2223,276,314
+bottleGrip_00
+  bounds: 954,2223,703,283
+stream_64
+  bounds: 1661,2223,100,250
+stream_03
+  bounds: 1765,2223,82,223
+stream_65
+  bounds: 1851,2223,80,163
+stream_02
+  bounds: 1935,2223,59,131
+blink_01
+  bounds: 1998,2223,108,79
+blink_00
+  bounds: 2110,2223,108,69
+stream_01
+  bounds: 2222,2223,39,66
+stream_66
+  bounds: 2265,2223,69,51
+stream_00
+  bounds: 2338,2223,19,22
+

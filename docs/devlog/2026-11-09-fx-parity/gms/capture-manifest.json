@@ -1,0 +1,32 @@
+{
+  "external_project": "C:\\Users\\user\\AppData\\Local\\Temp\\fx-parity-gms-83zvur8d",
+  "game": "C:\\Users\\user\\AppData\\Local\\Temp\\fx-parity-gms-83zvur8d\\final_project.win",
+  "runtime": "C:\\ProgramData\\GameMakerStudio2-LTS2026\\Cache\\runtimes\\runtime-2026.0.0.23",
+  "source_file_count": 2357,
+  "source_changed": [],
+  "fixture_save_filename": "fx-parity-gms-83zvur8d.ini",
+  "runner_exit": 0,
+  "missing": [],
+  "screenshots": {
+    "gms-aim-guide-drag": "c15acc2322fd969c87d561b79a180ef57802f7b63f43cc18f5028ece75fc438a",
+    "gms-cushion-hit-fx": "5c62aae8695c87c893048ba39465a3c158d60ac585102719a841de63f468ac74"
+  },
+  "fixture": {
+    "mode": "endless",
+    "player": [
+      640,
+      360
+    ],
+    "target": [
+      820,
+      300
+    ],
+    "pointer": [
+      480,
+      360
+    ],
+    "drag_power": 12,
+    "cushion_count": 2,
+    "cushion_age": 12
+  }
+}

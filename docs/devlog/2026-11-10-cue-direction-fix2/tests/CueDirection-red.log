@@ -1,0 +1,16 @@
+FxParityTestRunner CueDirection-red 2026-11-10T01:07:27.2356739Z
+RunStarted count=23
+Failed: DragRelease_Diagonal_MatchesGmsAim —   Cue must be on the mouse side
+  Expected: greater than 0.999000013f
+  But was:  0.962964118f
+
+Failed: DragRelease_NorthPull_ShootsSouth —   Cue must be on the mouse side
+  Expected: greater than 0.999000013f
+  But was:  -0.490261376f
+
+Failed: DragRelease_ShootsAwayFromMouse_LikeGmsObjCue —   Cue must be on the mouse side
+  Expected: greater than 0.999000013f
+  But was:  0.871575475f
+
+Passed: UpdateScreenPath_WestPullShootsEast_WhenCameraMaps — 
+RunFinished result=Failed(Child) pass=1 fail=3 skip=0

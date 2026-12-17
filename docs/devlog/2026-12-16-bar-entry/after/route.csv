@@ -1,0 +1,1061 @@
+frame,title,mode,selection,sound,count,scene,line,gameMode
+0,True,False,,,0,MainMenu,,Endless
+1,True,False,,,0,MainMenu,,Endless
+2,True,False,,,0,MainMenu,,Endless
+3,True,False,,,0,MainMenu,,Endless
+4,True,False,,,0,MainMenu,,Endless
+5,True,False,,,0,MainMenu,,Endless
+6,True,False,,,0,MainMenu,,Endless
+7,True,False,,,0,MainMenu,,Endless
+8,True,False,,,0,MainMenu,,Endless
+9,True,False,,,0,MainMenu,,Endless
+10,True,False,,,0,MainMenu,,Endless
+11,True,False,,,0,MainMenu,,Endless
+12,True,False,,,0,MainMenu,,Endless
+13,True,False,,,0,MainMenu,,Endless
+14,True,False,,,0,MainMenu,,Endless
+15,True,False,,,0,MainMenu,,Endless
+16,True,False,,,0,MainMenu,,Endless
+17,True,False,,,0,MainMenu,,Endless
+18,True,False,,,0,MainMenu,,Endless
+19,True,False,,,0,MainMenu,,Endless
+20,True,False,,,0,MainMenu,,Endless
+21,True,False,,,0,MainMenu,,Endless
+22,True,False,,,0,MainMenu,,Endless
+23,True,False,,,0,MainMenu,,Endless
+24,False,False,,,0,MainMenu,,Endless
+25,False,False,,,0,MainMenu,,Endless
+26,False,False,,,0,MainMenu,,Endless
+27,False,False,,,0,MainMenu,,Endless
+28,False,False,,,0,MainMenu,,Endless
+29,False,False,,,0,MainMenu,,Endless
+30,False,False,,,0,MainMenu,,Endless
+31,False,False,,,0,MainMenu,,Endless
+32,False,False,,,0,MainMenu,,Endless
+33,False,False,,,0,MainMenu,,Endless
+34,False,False,,,0,MainMenu,,Endless
+35,False,False,,,0,MainMenu,,Endless
+36,False,False,,,0,MainMenu,,Endless
+37,False,False,,,0,MainMenu,,Endless
+38,False,False,,,0,MainMenu,,Endless
+39,False,False,,,0,MainMenu,,Endless
+40,False,False,,,0,MainMenu,,Endless
+41,False,False,,,0,MainMenu,,Endless
+42,False,False,,,0,MainMenu,,Endless
+43,False,False,,,0,MainMenu,,Endless
+44,False,False,,,0,MainMenu,,Endless
+45,False,False,,,0,MainMenu,,Endless
+46,False,False,,,0,MainMenu,,Endless
+47,False,False,,,0,MainMenu,,Endless
+48,False,False,,,0,MainMenu,,Endless
+49,False,False,,,0,MainMenu,,Endless
+50,False,False,,,0,MainMenu,,Endless
+51,False,False,,,0,MainMenu,,Endless
+52,False,False,,,0,MainMenu,,Endless
+53,False,False,,,0,MainMenu,,Endless
+54,False,False,,,0,MainMenu,,Endless
+55,False,False,,,0,MainMenu,,Endless
+56,False,False,,,0,MainMenu,,Endless
+57,False,False,,,0,MainMenu,,Endless
+58,False,False,,,0,MainMenu,,Endless
+59,False,False,,,0,MainMenu,,Endless
+60,False,False,,,0,MainMenu,,Endless
+61,False,False,,,0,MainMenu,,Endless
+62,False,False,,,0,MainMenu,,Endless
+63,False,False,,,0,MainMenu,,Endless
+64,False,False,,,0,MainMenu,,Endless
+65,False,False,,snd_bar_latch,1,MainMenu,,Endless
+66,False,False,,snd_bar_latch,1,MainMenu,,Endless
+67,False,False,,snd_bar_latch,1,MainMenu,,Endless
+68,False,False,,snd_bar_latch,1,MainMenu,,Endless
+69,False,False,,snd_bar_latch,1,MainMenu,,Endless
+70,False,False,,snd_bar_latch,1,MainMenu,,Endless
+71,False,False,,snd_bar_latch,1,MainMenu,,Endless
+72,False,False,,snd_bar_latch,1,MainMenu,,Endless
+73,False,False,,snd_bar_latch,1,MainMenu,,Endless
+74,False,False,,snd_bar_latch,1,MainMenu,,Endless
+75,False,False,,snd_bar_latch,1,MainMenu,,Endless
+76,False,False,,snd_bar_latch,1,MainMenu,,Endless
+77,False,False,,snd_bar_latch,1,MainMenu,,Endless
+78,False,False,,snd_bar_latch,1,MainMenu,,Endless
+79,False,False,,snd_bar_latch,1,MainMenu,,Endless
+80,False,False,,snd_bar_latch,1,MainMenu,,Endless
+81,False,False,,snd_bar_latch,1,MainMenu,,Endless
+82,False,False,,snd_bar_latch,1,MainMenu,,Endless
+83,False,False,,snd_bar_latch,1,MainMenu,,Endless
+84,False,False,,snd_bar_latch,1,MainMenu,,Endless
+85,False,False,,snd_bar_latch,1,MainMenu,,Endless
+86,False,False,,snd_bar_latch,1,MainMenu,,Endless
+87,False,False,,snd_bar_latch,1,MainMenu,,Endless
+88,False,False,,snd_bar_latch,1,MainMenu,,Endless
+89,False,False,,snd_bar_latch,1,MainMenu,,Endless
+90,False,False,,snd_bar_latch,1,MainMenu,,Endless
+91,False,False,,snd_bar_latch,1,MainMenu,,Endless
+92,False,False,,snd_bar_bell,2,MainMenu,,Endless
+93,False,False,,snd_bar_bell,2,MainMenu,,Endless
+94,False,False,,snd_bar_bell,2,MainMenu,,Endless
+95,False,False,,snd_bar_bell,2,MainMenu,,Endless
+96,False,False,,snd_bar_bell,2,MainMenu,,Endless
+97,False,False,,snd_bar_bell,2,MainMenu,,Endless
+98,False,False,,snd_bar_bell,2,MainMenu,,Endless
+99,False,False,,snd_bar_bell,2,MainMenu,,Endless
+100,False,False,,snd_bar_bell,2,MainMenu,,Endless
+101,False,False,,snd_bar_bell,2,MainMenu,,Endless
+102,False,False,,snd_bar_bell,2,MainMenu,,Endless
+103,False,False,,snd_bar_bell,2,MainMenu,,Endless
+104,False,False,,snd_bar_bell,2,MainMenu,,Endless
+105,False,False,,snd_bar_bell,2,MainMenu,,Endless
+106,False,False,,snd_bar_bell,2,MainMenu,,Endless
+107,False,False,,snd_bar_bell,2,MainMenu,,Endless
+108,False,False,,snd_bar_bell,2,MainMenu,,Endless
+109,False,False,,snd_bar_bell,2,MainMenu,,Endless
+110,False,False,,snd_bar_bell,2,MainMenu,,Endless
+111,False,False,,snd_bar_bell,2,MainMenu,,Endless
+112,False,False,,snd_bar_bell,2,MainMenu,,Endless
+113,False,False,,snd_bar_bell,2,MainMenu,,Endless
+114,False,False,,snd_bar_bell,2,MainMenu,,Endless
+115,False,False,,snd_bar_bell,2,MainMenu,,Endless
+116,False,False,,snd_bar_bell,2,MainMenu,,Endless
+117,False,False,,snd_bar_bell,2,MainMenu,,Endless
+118,False,False,,snd_bar_bell,2,MainMenu,,Endless
+119,False,False,,snd_bar_bell,2,MainMenu,,Endless
+120,False,False,,snd_bar_bell,2,MainMenu,,Endless
+121,False,False,,snd_bar_bell,2,MainMenu,,Endless
+122,False,False,,snd_bar_bell,2,MainMenu,,Endless
+123,False,False,,snd_bar_bell,2,MainMenu,,Endless
+124,False,False,,snd_bar_bell,2,MainMenu,,Endless
+125,False,False,,snd_bar_seat,3,MainMenu,,Endless
+126,False,False,,snd_bar_seat,3,MainMenu,,Endless
+127,False,False,,snd_bar_seat,3,MainMenu,,Endless
+128,False,False,,snd_bar_seat,3,MainMenu,,Endless
+129,False,False,,snd_bar_seat,3,MainMenu,,Endless
+130,False,False,,snd_bar_seat,3,MainMenu,,Endless
+131,False,False,,snd_bar_seat,3,MainMenu,,Endless
+132,False,False,,snd_bar_seat,3,MainMenu,,Endless
+133,False,False,,snd_bar_seat,3,MainMenu,,Endless
+134,False,False,,snd_bar_seat,3,MainMenu,,Endless
+135,False,False,,snd_bar_seat,3,MainMenu,,Endless
+136,False,False,,snd_bar_seat,3,MainMenu,,Endless
+137,False,False,,snd_bar_seat,3,MainMenu,,Endless
+138,False,False,,snd_bar_seat,3,MainMenu,,Endless
+139,False,False,,snd_bar_seat,3,MainMenu,,Endless
+140,False,False,,snd_bar_seat,3,MainMenu,,Endless
+141,False,False,,snd_bar_seat,3,MainMenu,,Endless
+142,False,False,,snd_bar_seat,3,MainMenu,,Endless
+143,False,False,,snd_bar_seat,3,MainMenu,,Endless
+144,False,False,,snd_bar_seat,3,MainMenu,,Endless
+145,False,False,,snd_bar_seat,3,MainMenu,,Endless
+146,False,False,,snd_bar_seat,3,MainMenu,,Endless
+147,False,False,,snd_bar_seat,3,MainMenu,,Endless
+148,False,False,,snd_bar_seat,3,MainMenu,,Endless
+149,False,False,,snd_bar_seat,3,MainMenu,,Endless
+150,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+151,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+152,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+153,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+154,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+155,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+156,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+157,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+158,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+159,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+160,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+161,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+162,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+163,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+164,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+165,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+166,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+167,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+168,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+169,False,False,,snd_bar_seat,3,StoryIntro,01  /  14,Endless
+170,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+171,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+172,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+173,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+174,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+175,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+176,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+177,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+178,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+179,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+180,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+181,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+182,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+183,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+184,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+185,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+186,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+187,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+188,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+189,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+190,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+191,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+192,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+193,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+194,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+195,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+196,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+197,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+198,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+199,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+200,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+201,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+202,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+203,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+204,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+205,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+206,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+207,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+208,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+209,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+210,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+211,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+212,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+213,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+214,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+215,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+216,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+217,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+218,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+219,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+220,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+221,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+222,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+223,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+224,False,False,,snd_ui_click,4,StoryIntro,02  /  14,Endless
+225,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+226,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+227,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+228,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+229,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+230,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+231,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+232,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+233,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+234,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+235,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+236,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+237,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+238,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+239,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+240,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+241,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+242,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+243,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+244,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+245,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+246,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+247,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+248,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+249,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+250,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+251,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+252,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+253,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+254,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+255,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+256,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+257,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+258,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+259,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+260,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+261,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+262,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+263,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+264,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+265,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+266,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+267,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+268,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+269,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+270,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+271,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+272,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+273,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+274,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+275,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+276,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+277,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+278,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+279,False,False,,snd_ui_click,5,StoryIntro,03  /  14,Endless
+280,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+281,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+282,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+283,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+284,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+285,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+286,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+287,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+288,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+289,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+290,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+291,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+292,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+293,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+294,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+295,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+296,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+297,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+298,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+299,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+300,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+301,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+302,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+303,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+304,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+305,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+306,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+307,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+308,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+309,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+310,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+311,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+312,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+313,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+314,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+315,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+316,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+317,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+318,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+319,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+320,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+321,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+322,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+323,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+324,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+325,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+326,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+327,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+328,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+329,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+330,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+331,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+332,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+333,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+334,False,False,,snd_ui_click,6,StoryIntro,04  /  14,Endless
+335,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+336,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+337,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+338,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+339,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+340,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+341,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+342,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+343,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+344,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+345,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+346,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+347,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+348,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+349,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+350,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+351,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+352,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+353,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+354,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+355,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+356,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+357,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+358,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+359,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+360,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+361,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+362,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+363,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+364,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+365,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+366,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+367,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+368,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+369,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+370,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+371,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+372,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+373,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+374,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+375,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+376,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+377,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+378,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+379,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+380,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+381,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+382,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+383,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+384,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+385,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+386,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+387,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+388,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+389,False,False,,snd_ui_click,7,StoryIntro,05  /  14,Endless
+390,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+391,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+392,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+393,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+394,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+395,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+396,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+397,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+398,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+399,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+400,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+401,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+402,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+403,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+404,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+405,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+406,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+407,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+408,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+409,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+410,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+411,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+412,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+413,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+414,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+415,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+416,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+417,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+418,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+419,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+420,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+421,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+422,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+423,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+424,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+425,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+426,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+427,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+428,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+429,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+430,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+431,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+432,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+433,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+434,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+435,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+436,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+437,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+438,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+439,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+440,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+441,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+442,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+443,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+444,False,False,,snd_ui_click,8,StoryIntro,06  /  14,Endless
+445,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+446,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+447,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+448,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+449,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+450,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+451,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+452,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+453,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+454,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+455,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+456,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+457,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+458,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+459,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+460,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+461,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+462,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+463,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+464,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+465,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+466,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+467,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+468,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+469,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+470,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+471,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+472,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+473,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+474,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+475,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+476,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+477,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+478,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+479,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+480,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+481,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+482,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+483,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+484,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+485,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+486,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+487,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+488,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+489,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+490,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+491,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+492,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+493,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+494,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+495,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+496,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+497,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+498,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+499,False,False,,snd_ui_click,9,StoryIntro,07  /  14,Endless
+500,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+501,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+502,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+503,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+504,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+505,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+506,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+507,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+508,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+509,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+510,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+511,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+512,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+513,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+514,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+515,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+516,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+517,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+518,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+519,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+520,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+521,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+522,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+523,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+524,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+525,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+526,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+527,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+528,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+529,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+530,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+531,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+532,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+533,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+534,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+535,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+536,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+537,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+538,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+539,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+540,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+541,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+542,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+543,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+544,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+545,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+546,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+547,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+548,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+549,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+550,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+551,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+552,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+553,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+554,False,False,,snd_ui_click,10,StoryIntro,08  /  14,Endless
+555,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+556,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+557,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+558,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+559,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+560,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+561,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+562,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+563,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+564,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+565,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+566,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+567,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+568,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+569,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+570,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+571,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+572,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+573,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+574,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+575,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+576,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+577,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+578,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+579,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+580,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+581,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+582,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+583,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+584,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+585,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+586,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+587,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+588,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+589,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+590,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+591,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+592,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+593,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+594,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+595,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+596,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+597,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+598,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+599,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+600,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+601,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+602,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+603,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+604,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+605,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+606,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+607,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+608,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+609,False,False,,snd_ui_click,11,StoryIntro,09  /  14,Endless
+610,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+611,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+612,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+613,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+614,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+615,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+616,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+617,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+618,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+619,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+620,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+621,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+622,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+623,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+624,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+625,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+626,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+627,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+628,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+629,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+630,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+631,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+632,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+633,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+634,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+635,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+636,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+637,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+638,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+639,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+640,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+641,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+642,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+643,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+644,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+645,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+646,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+647,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+648,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+649,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+650,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+651,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+652,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+653,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+654,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+655,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+656,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+657,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+658,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+659,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+660,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+661,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+662,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+663,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+664,False,False,,snd_ui_click,12,StoryIntro,10  /  14,Endless
+665,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+666,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+667,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+668,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+669,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+670,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+671,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+672,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+673,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+674,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+675,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+676,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+677,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+678,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+679,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+680,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+681,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+682,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+683,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+684,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+685,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+686,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+687,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+688,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+689,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+690,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+691,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+692,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+693,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+694,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+695,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+696,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+697,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+698,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+699,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+700,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+701,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+702,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+703,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+704,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+705,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+706,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+707,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+708,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+709,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+710,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+711,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+712,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+713,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+714,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+715,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+716,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+717,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+718,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+719,False,False,,snd_ui_click,13,StoryIntro,11  /  14,Endless
+720,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+721,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+722,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+723,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+724,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+725,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+726,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+727,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+728,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+729,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+730,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+731,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+732,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+733,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+734,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+735,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+736,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+737,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+738,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+739,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+740,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+741,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+742,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+743,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+744,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+745,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+746,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+747,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+748,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+749,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+750,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+751,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+752,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+753,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+754,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+755,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+756,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+757,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+758,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+759,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+760,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+761,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+762,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+763,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+764,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+765,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+766,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+767,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+768,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+769,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+770,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+771,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+772,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+773,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+774,False,False,,snd_ui_click,14,StoryIntro,12  /  14,Endless
+775,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+776,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+777,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+778,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+779,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+780,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+781,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+782,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+783,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+784,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+785,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+786,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+787,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+788,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+789,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+790,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+791,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+792,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+793,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+794,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+795,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+796,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+797,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+798,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+799,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+800,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+801,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+802,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+803,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+804,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+805,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+806,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+807,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+808,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+809,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+810,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+811,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+812,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+813,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+814,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+815,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+816,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+817,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+818,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+819,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+820,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+821,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+822,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+823,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+824,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+825,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+826,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+827,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+828,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+829,False,False,,snd_ui_click,15,StoryIntro,13  /  14,Endless
+830,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+831,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+832,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+833,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+834,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+835,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+836,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+837,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+838,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+839,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+840,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+841,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+842,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+843,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+844,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+845,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+846,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+847,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+848,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+849,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+850,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+851,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+852,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+853,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+854,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+855,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+856,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+857,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+858,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+859,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+860,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+861,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+862,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+863,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+864,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+865,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+866,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+867,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+868,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+869,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+870,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+871,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+872,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+873,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+874,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+875,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+876,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+877,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+878,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+879,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+880,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+881,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+882,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+883,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+884,False,False,,snd_ui_click,16,StoryIntro,14  /  14,Endless
+885,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+886,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+887,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+888,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+889,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+890,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+891,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+892,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+893,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+894,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+895,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+896,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+897,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+898,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+899,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+900,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+901,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+902,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+903,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+904,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+905,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+906,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+907,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+908,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+909,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+910,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+911,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+912,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+913,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+914,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+915,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+916,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+917,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+918,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+919,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+920,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+921,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+922,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+923,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+924,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+925,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+926,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+927,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+928,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+929,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+930,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+931,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+932,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+933,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+934,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+935,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+936,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+937,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+938,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+939,False,False,,snd_ui_click,17,StoryIntro,14  /  14,Endless
+940,False,False,,snd_ui_click,17,StoryIntro,14  /  14,StoryFiftyRound
+941,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+942,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+943,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+944,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+945,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+946,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+947,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+948,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+949,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+950,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+951,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+952,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+953,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+954,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+955,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+956,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+957,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+958,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+959,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+960,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+961,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+962,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+963,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+964,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+965,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+966,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+967,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+968,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+969,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+970,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+971,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+972,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+973,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+974,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+975,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+976,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+977,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+978,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+979,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+980,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+981,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+982,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+983,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+984,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+985,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+986,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+987,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+988,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+989,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+990,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+991,False,False,,snd_ui_click,17,GamePlay,,StoryFiftyRound
+992,False,False,,snd_shot,18,GamePlay,,StoryFiftyRound
+993,False,False,,snd_shot,18,GamePlay,,StoryFiftyRound
+994,False,False,,snd_shot,18,GamePlay,,StoryFiftyRound
+995,False,False,,snd_shot,18,GamePlay,,StoryFiftyRound
+996,False,False,,snd_shot,18,GamePlay,,StoryFiftyRound
+997,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+998,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+999,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1000,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1001,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1002,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1003,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1004,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1005,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1006,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1007,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1008,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1009,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1010,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1011,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1012,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1013,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1014,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1015,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1016,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1017,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1018,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1019,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1020,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1021,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1022,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1023,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1024,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1025,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1026,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1027,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1028,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1029,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1030,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1031,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1032,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1033,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1034,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1035,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1036,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1037,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1038,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1039,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1040,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1041,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1042,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1043,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1044,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1045,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1046,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1047,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1048,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1049,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1050,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1051,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1052,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1053,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1054,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1055,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1056,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1057,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1058,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound
+1059,False,False,,snd_payout,19,GamePlay,,StoryFiftyRound

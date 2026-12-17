@@ -1,0 +1,6 @@
+GMS FX parity reference captures from external temp copy (source untouched).
+Fixture: Endless rm_game; player (640,360); target (820,300); pointer (480,360).
+Aim: drag_power=12, aim_direction from pointer->player (eastbound).
+Cushion FX: injected count=2 at (640,360), age=12/life=84.
+aim-guide: gms=True unity=True
+cushion-fx: gms=True unity=True

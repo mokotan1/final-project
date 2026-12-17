@@ -1,0 +1,19 @@
+ScoreFxTestRunner EditMode-focused 2026-11-10T01:31:26.5009311Z
+RunStarted count=124
+Passed: AddPayout_UsesLife72 — 
+Passed: EndlessRules_SecondTargetHit_DoesNotChangePending — 
+Passed: OnEndlessFoulHit_RiskWipe_VoidsScorePlusPending — 
+Passed: OnEndlessTargetHit_BigGain_StartsScoreGain — 
+Passed: OnEndlessTargetHit_SmallGain_PayoutOnly_NoBigOverlay — 
+Passed: OnStoryTargetHit_FiftyRoundMultiplier_IsPendingOver100 — 
+Passed: ResolveDisplayScore_GainCountUp_MatchesGmsEaseOutQuartic — 
+Passed: ResolveDisplayScore_VoidDrain_QuadraticDecay — 
+Passed: SlotAudio_StillOnlyTiedToBigGainFx — 
+Passed: StartScoreGain_Above1000_AddsExtraLifeFromLog10 — 
+Passed: StartScoreGain_At1000_UsesBaseLife150_NoExtra — 
+Passed: StartScoreGain_Below1000_DoesNotActivate — 
+Passed: StartScoreVoid_ClearsGainPayoutCushion_AndAgesOut — 
+Passed: Inactive_StopsBoth_AndClearShotFxStops — 
+Passed: RemainingAtOrBelow60_StopsSpin_AndPlaysPayoutOnce — 
+Passed: StartScoreGain_WithLifeAbove60_StartsSpinLoop — 
+RunFinished result=Passed pass=16 fail=0 skip=0

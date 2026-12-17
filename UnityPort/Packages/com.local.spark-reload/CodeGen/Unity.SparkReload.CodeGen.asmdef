@@ -1,0 +1,9 @@
+{
+  "name": "Unity.SparkReload.CodeGen",
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Mono.Cecil.dll"],
+  "references": ["Unity.CompilationPipeline.Common"],
+  "noEngineReferences": true
+}

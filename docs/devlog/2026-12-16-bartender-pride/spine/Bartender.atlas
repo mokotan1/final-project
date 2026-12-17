@@ -1,0 +1,47 @@
+Bartender.png
+size: 1328, 472
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+body
+  rotate: false
+  xy: 2, 2
+  size: 512, 468
+  orig: 512, 468
+  offset: 0, 0
+  index: -1
+present
+  rotate: false
+  xy: 518, 2
+  size: 512, 468
+  orig: 512, 468
+  offset: 0, 0
+  index: -1
+blink
+  rotate: false
+  xy: 1034, 2
+  size: 142, 51
+  orig: 142, 51
+  offset: 0, 0
+  index: -1
+lip
+  rotate: false
+  xy: 1180, 2
+  size: 46, 27
+  orig: 46, 27
+  offset: 0, 0
+  index: -1
+round
+  rotate: false
+  xy: 1230, 2
+  size: 46, 27
+  orig: 46, 27
+  offset: 0, 0
+  index: -1
+smile
+  rotate: false
+  xy: 1280, 2
+  size: 46, 27
+  orig: 46, 27
+  offset: 0, 0
+  index: -1

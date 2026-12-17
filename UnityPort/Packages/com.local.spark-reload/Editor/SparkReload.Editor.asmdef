@@ -1,0 +1,7 @@
+{
+  "name": "SparkReload.Editor",
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Mono.Cecil.dll"]
+}

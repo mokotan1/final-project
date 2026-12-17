@@ -1,0 +1,4 @@
+editing=Assets/Scenes/StoryIntro.unity
+start=current
+playing=StoryIntro
+restored=Assets/Scenes/StoryIntro.unity

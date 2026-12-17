@@ -1,0 +1,16 @@
+FxParityTestRunner CueDirection-zero-red 2026-11-10T01:13:05.9319905Z
+RunStarted count=23
+Failed: DragRelease_Diagonal_MatchesGmsAim —   Zero-distance cue angle must match GMS
+  Expected: less than 0.00999999978f
+  But was:  180.0f
+
+Failed: DragRelease_NorthPull_ShootsSouth —   Zero-distance cue angle must match GMS
+  Expected: less than 0.00999999978f
+  But was:  180.0f
+
+Failed: DragRelease_ShootsAwayFromMouse_LikeGmsObjCue —   Zero-distance cue angle must match GMS
+  Expected: less than 0.00999999978f
+  But was:  180.0f
+
+Passed: UpdateScreenPath_WestPullShootsEast_WhenCameraMaps — 
+RunFinished result=Failed(Child) pass=1 fail=3 skip=0

@@ -1,0 +1,210 @@
+Beer.png
+size: 4089,2737
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+background_00
+  bounds: 2,2,1672,941
+character_00
+  bounds: 1678,2,1400,941
+hairSwing_00
+  bounds: 3082,2,359,633
+tapArm_00
+  bounds: 3445,2,293,426
+lager_00
+  bounds: 3742,2,345,390
+lager_01
+  bounds: 2,947,345,390
+lager_02
+  bounds: 351,947,345,390
+lager_03
+  bounds: 700,947,345,390
+lager_04
+  bounds: 1049,947,345,390
+lager_05
+  bounds: 1398,947,345,390
+lager_06
+  bounds: 1747,947,345,390
+lager_07
+  bounds: 2096,947,345,390
+lager_08
+  bounds: 2445,947,345,390
+lager_09
+  bounds: 2794,947,345,390
+lager_10
+  bounds: 3143,947,345,390
+lager_11
+  bounds: 3492,947,345,390
+lager_12
+  bounds: 2,1341,345,390
+lager_13
+  bounds: 351,1341,345,390
+lager_14
+  bounds: 700,1341,345,390
+lager_15
+  bounds: 1049,1341,345,390
+lager_16
+  bounds: 1398,1341,345,390
+lager_17
+  bounds: 1747,1341,345,390
+lager_18
+  bounds: 2096,1341,345,390
+lager_19
+  bounds: 2445,1341,345,390
+lager_20
+  bounds: 2794,1341,345,390
+lager_21
+  bounds: 3143,1341,345,390
+lager_22
+  bounds: 3492,1341,345,390
+lager_23
+  bounds: 2,1735,345,390
+lager_24
+  bounds: 351,1735,345,390
+lager_25
+  bounds: 700,1735,345,390
+lager_26
+  bounds: 1049,1735,345,390
+lager_27
+  bounds: 1398,1735,345,390
+lager_28
+  bounds: 1747,1735,345,390
+lager_29
+  bounds: 2096,1735,345,390
+stream_05
+  bounds: 2445,1735,115,389
+stream_06
+  bounds: 2564,1735,120,389
+stream_07
+  bounds: 2688,1735,123,381
+stream_08
+  bounds: 2815,1735,106,379
+stream_09
+  bounds: 2925,1735,107,370
+stream_11
+  bounds: 3036,1735,108,370
+stream_10
+  bounds: 3148,1735,113,369
+tankardGrip_00
+  bounds: 3265,1735,520,365
+stream_12
+  bounds: 3789,1735,112,363
+stream_13
+  bounds: 3905,1735,116,360
+servingArm_00
+  bounds: 2,2129,518,357
+stream_14
+  bounds: 524,2129,99,351
+stream_15
+  bounds: 627,2129,103,351
+stream_17
+  bounds: 734,2129,111,348
+stream_16
+  bounds: 849,2129,106,347
+stream_18
+  bounds: 959,2129,102,342
+stream_19
+  bounds: 1065,2129,107,341
+stream_20
+  bounds: 1176,2129,112,341
+stream_04
+  bounds: 1292,2129,86,340
+stream_22
+  bounds: 1382,2129,101,337
+stream_21
+  bounds: 1487,2129,97,335
+stream_24
+  bounds: 1588,2129,106,332
+stream_23
+  bounds: 1698,2129,102,331
+stream_26
+  bounds: 1804,2129,103,323
+stream_25
+  bounds: 1911,2129,96,322
+stream_29
+  bounds: 2011,2129,96,319
+stream_28
+  bounds: 2111,2129,94,318
+stream_27
+  bounds: 2209,2129,109,317
+stream_30
+  bounds: 2322,2129,97,311
+stream_31
+  bounds: 2423,2129,101,310
+stream_32
+  bounds: 2528,2129,95,304
+stream_33
+  bounds: 2627,2129,102,304
+stream_34
+  bounds: 2733,2129,106,298
+stream_35
+  bounds: 2843,2129,89,297
+stream_36
+  bounds: 2936,2129,90,288
+stream_37
+  bounds: 3030,2129,94,286
+stream_40
+  bounds: 3128,2129,100,280
+stream_38
+  bounds: 3232,2129,88,279
+stream_39
+  bounds: 3324,2129,94,279
+stream_41
+  bounds: 3422,2129,103,270
+stream_42
+  bounds: 3529,2129,86,268
+stream_43
+  bounds: 3619,2129,89,261
+stream_44
+  bounds: 3712,2129,95,261
+stream_45
+  bounds: 3811,2129,88,255
+stream_46
+  bounds: 3903,2129,93,254
+stream_47
+  bounds: 2,2490,96,245
+stream_48
+  bounds: 102,2490,102,243
+stream_49
+  bounds: 208,2490,87,243
+stream_03
+  bounds: 299,2490,75,228
+stream_50
+  bounds: 378,2490,87,222
+stream_51
+  bounds: 469,2490,92,222
+stream_52
+  bounds: 565,2490,82,197
+stream_53
+  bounds: 651,2490,87,194
+stream_54
+  bounds: 742,2490,91,173
+stream_55
+  bounds: 837,2490,79,173
+stream_56
+  bounds: 920,2490,80,155
+stream_57
+  bounds: 1004,2490,83,153
+blink_01
+  bounds: 1091,2490,319,148
+stream_58
+  bounds: 1414,2490,85,147
+stream_02
+  bounds: 1503,2490,63,142
+blink_00
+  bounds: 1570,2490,319,127
+stream_59
+  bounds: 1893,2490,76,125
+stream_60
+  bounds: 1973,2490,82,121
+stream_61
+  bounds: 2059,2490,84,102
+stream_62
+  bounds: 2147,2490,68,92
+stream_01
+  bounds: 2219,2490,47,76
+stream_63
+  bounds: 2270,2490,77,49
+stream_00
+  bounds: 2351,2490,28,32
+

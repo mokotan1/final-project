@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Failed(Child)" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-09 02:06:18Z" end-time="2026-11-09 02:06:20Z" duration="1.9748744">
+  <test-suite type="TestSuite" id="1039" name="UnityPort" fullname="UnityPort" runstate="Runnable" testcasecount="22" result="Failed" site="Child" start-time="2026-11-09 02:06:18Z" end-time="2026-11-09 02:06:20Z" duration="1.974874" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1032" name="CushionChallenge.PlayModeTests.dll" fullname="D:/final_project/UnityPort/Library/ScriptAssemblies/CushionChallenge.PlayModeTests.dll" runstate="Runnable" testcasecount="22" result="Failed" site="Child" start-time="2026-11-09 02:06:18Z" end-time="2026-11-09 02:06:20Z" duration="1.969801" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="20264" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1033" name="CushionChallenge" fullname="CushionChallenge" runstate="Runnable" testcasecount="22" result="Failed" site="Child" start-time="2026-11-09 02:06:18Z" end-time="2026-11-09 02:06:20Z" duration="1.969415" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1034" name="Tests" fullname="CushionChallenge.Tests" runstate="Runnable" testcasecount="22" result="Failed" site="Child" start-time="2026-11-09 02:06:18Z" end-time="2026-11-09 02:06:20Z" duration="1.969168" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1035" name="PlayMode" fullname="CushionChallenge.Tests.PlayMode" runstate="Runnable" testcasecount="22" result="Failed" site="Child" start-time="2026-11-09 02:06:18Z" end-time="2026-11-09 02:06:20Z" duration="1.968913" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1005" name="CueAimControllerShotDirectionTests" fullname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" classname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-11-09 02:06:18Z" end-time="2026-11-09 02:06:20Z" duration="1.967894" total="4" passed="3" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1008" name="DragRelease_Diagonal_MatchesGmsAim" fullname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests.DragRelease_Diagonal_MatchesGmsAim" methodname="DragRelease_Diagonal_MatchesGmsAim" classname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" runstate="Runnable" seed="1745887460" result="Passed" start-time="2026-11-09 02:06:18Z" end-time="2026-11-09 02:06:19Z" duration="0.940287" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="DragRelease_NorthPull_ShootsSouth" fullname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests.DragRelease_NorthPull_ShootsSouth" methodname="DragRelease_NorthPull_ShootsSouth" classname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" runstate="Runnable" seed="89610957" result="Passed" start-time="2026-11-09 02:06:19Z" end-time="2026-11-09 02:06:19Z" duration="0.402801" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1006" name="DragRelease_ShootsAwayFromMouse_LikeGmsObjCue" fullname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests.DragRelease_ShootsAwayFromMouse_LikeGmsObjCue" methodname="DragRelease_ShootsAwayFromMouse_LikeGmsObjCue" classname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" runstate="Runnable" seed="255908907" result="Passed" start-time="2026-11-09 02:06:19Z" end-time="2026-11-09 02:06:20Z" duration="0.399950" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1009" name="UpdateScreenPath_WestPullShootsEast_WhenCameraMaps" fullname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests.UpdateScreenPath_WestPullShootsEast_WhenCameraMaps" methodname="UpdateScreenPath_WestPullShootsEast_WhenCameraMaps" classname="CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests" runstate="Runnable" seed="2118886311" result="Failed" start-time="2026-11-09 02:06:20Z" end-time="2026-11-09 02:06:20Z" duration="0.216565" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Screen→room Update path must still grab the cue.
+  Expected: True
+  But was:  False
+]]></message>
+                  <stack-trace><![CDATA[at CushionChallenge.Tests.PlayMode.CueAimControllerShotDirectionTests+<UpdateScreenPath_WestPullShootsEast_WhenCameraMaps>d__6.MoveNext () [0x00158] in D:\final_project\UnityPort\Assets\Tests\PlayMode\CueAimControllerShotDirectionTests.cs:90
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44
+]]></stack-trace>
+                </failure>
+                <output><![CDATA[Saving results to: C:/Users/user/AppData/LocalLow/DefaultCompany/UnityPort\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

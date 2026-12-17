@@ -1,82 +1,199 @@
 using System.Collections;
 using CushionChallenge.Core;
 using CushionChallenge.Gameplay;
+using CushionChallenge.UI;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
 using UnityEngine.UI;
-using UnityEngine.EventSystems;
-using System.Collections.Generic;
 
 namespace CushionChallenge.Tests.PlayMode
 {
     public class MainMenuSceneButtonTests
     {
-        IEnumerator SelectMode(string buttonName, GameModeKind expected)
+        const string Seen = "story.story_intro_seen", Done = "story.story_first_match_done";
+        int? _seen, _done;
+
+        [SetUp]
+        public void UseFirstVisit()
+        {
+            _seen = PlayerPrefs.HasKey(Seen) ? PlayerPrefs.GetInt(Seen) : (int?)null;
+            _done = PlayerPrefs.HasKey(Done) ? PlayerPrefs.GetInt(Done) : (int?)null;
+            PlayerPrefs.SetInt(Seen, 0);
+            PlayerPrefs.SetInt(Done, 0);
+        }
+
+        [TearDown]
+        public void RestoreVisit()
+        {
+            if (_seen.HasValue) PlayerPrefs.SetInt(Seen, _seen.Value);
+            else PlayerPrefs.DeleteKey(Seen);
+            if (_done.HasValue) PlayerPrefs.SetInt(Done, _done.Value);
+            else PlayerPrefs.DeleteKey(Done);
+            PlayerPrefs.Save();
+        }
+
+        [UnityTest]
+        public IEnumerator BootWaitsForTitleThenStoryConfirmation()
+        {
+            SceneManager.LoadScene("Boot");
+            yield return null; // Boot.Start requests MainMenu.
+            yield return null;
+            yield return null;
+            Assert.AreEqual("MainMenu", SceneManager.GetActiveScene().name);
+            var menu = Object.FindFirstObjectByType<GameMakerMainMenu>();
+            var view = Object.FindFirstObjectByType<GameMakerMainMenuView>();
+            Assert.NotNull(menu);
+            Assert.NotNull(view);
+            Assert.True(view.titleViewRoot.activeInHierarchy);
+            Assert.False(view.modeSelectRoot.activeInHierarchy);
+
+            // Exercise the same completed button actions without relying on Game View focus.
+            menu.TestShowModeSelectView();
+            Assert.True(view.modeSelectRoot.activeInHierarchy);
+            Assert.False(view.titleViewRoot.activeInHierarchy);
+            var counter = view.modeSelectRoot.GetComponentInChildren<CounterBartenderRig>();
+            Assert.NotNull(counter);
+            Assert.True(counter.isActiveAndEnabled);
+            menu.SendMessage("HandleUiAction", "story");
+            yield return null;
+            Assert.AreEqual("스토리", view.infoTitle.text);
+            Assert.AreEqual("MainMenu", SceneManager.GetActiveScene().name);
+            Assert.False(PortSaveStore.StoryIntroSeen);
+
+            menu.SendMessage("HandleUiAction", "back");
+            yield return null;
+            Assert.True(view.titleViewRoot.activeInHierarchy);
+            Assert.False(view.modeSelectRoot.activeInHierarchy);
+            menu.TestShowModeSelectView();
+            menu.SendMessage("HandleUiAction", "story");
+            yield return null;
+            Assert.True(view.modeSelectRoot.activeInHierarchy);
+            Assert.AreEqual("스토리", view.infoTitle.text);
+            menu.SendMessage("HandleUiAction", "start");
+            yield return null;
+            yield return null;
+            Assert.AreEqual("StoryIntro", SceneManager.GetActiveScene().name);
+            Assert.False(PortSaveStore.StoryIntroSeen, "Only completing the intro may mark it seen.");
+            var interior = GameObject.Find("StoryIntro/IntroCanvas/DialogueScreen/BarInterior");
+            Assert.NotNull(interior);
+            var bar = interior.GetComponent<RawImage>();
+            Assert.NotNull(bar);
+            Assert.True(bar.isActiveAndEnabled);
+            Assert.NotNull(bar.texture);
+            Assert.AreEqual("spr_mode_select_bg", bar.texture.name);
+        }
+
+        [UnityTest]
+        public IEnumerator BartenderUsesAllSixDialoguePoses()
+        {
+            yield return LoadMenu();
+            var parent = Object.FindFirstObjectByType<GameMakerMainMenuView>().transform;
+            var actor = BartenderRig.Create(parent, 0, 0, 1f);
+            Assert.NotNull(actor);
+
+            void Check(string id, int pose, bool speaking = true)
+            {
+                actor.SetLine(id, "한 판 어때요?", speaking);
+                Assert.AreEqual(pose, actor.PoseIndex, id);
+            }
+
+            Check("OPN-02", 0, false);
+            Check("OPN-01", 1);
+            Check("EVT-BARTENDER-SCORE-01", 2);
+            Check("EVT-BARTENDER-MISS-01", 3);
+            Check("EVT-PLAYER-HIGH-01", 4);
+            Check("EVT-PLAYER-SCORE-01", 5);
+            Check("RESULT-WIN", 3);
+            Check("RESULT-LOSE", 2);
+            Check("RESULT-DRAW", 5);
+            Check("OPN-03", 5);
+            Object.Destroy(actor.gameObject);
+        }
+
+        IEnumerator LoadMenu()
         {
             SceneManager.LoadScene("MainMenu");
             yield return null;
-            var button = GameObject.Find("MainMenu/MenuCanvas/" + buttonName).GetComponent<Button>();
-            button.onClick.Invoke();
+            yield return null;
+        }
+
+        [UnityTest]
+        public IEnumerator MainMenuCanvasHasSprites()
+        {
+            yield return LoadMenu();
+            var view = GameObject.Find("MainMenu").GetComponentInChildren<GameMakerMainMenuView>(true);
+            Assert.NotNull(view);
+            Assert.NotNull(view.menuBackground.sprite);
+            Assert.NotNull(view.modeSelectBg.sprite);
+        }
+
+        [UnityTest]
+        public IEnumerator StoryStartsGame()
+        {
+            PortSaveStore.StoryIntroSeen = true;
+            yield return LoadMenu();
+            var menu = GameObject.Find("MainMenu").GetComponent<GameMakerMainMenu>();
+            menu.TestLaunchMode(GameModeKind.StoryFiftyRound);
             yield return null;
             Assert.AreEqual("GamePlay", SceneManager.GetActiveScene().name);
-            Assert.AreEqual(expected, SessionRequest.PendingMode);
-        }
-
-        [UnityTest] public IEnumerator StoryStartsGame() => SelectMode("Story", GameModeKind.StoryFiftyRound);
-        [UnityTest] public IEnumerator EndlessStartsGame() => SelectMode("Endless", GameModeKind.Endless);
-        [UnityTest] public IEnumerator ClassicStartsGame() => SelectMode("Classic", GameModeKind.Classic);
-
-        [UnityTest]
-        public IEnumerator SettingsClickTogglesExactlyOnce()
-        {
-            SceneManager.LoadScene("MainMenu");
-            yield return null;
-            var root = GameObject.Find("MainMenu");
-            var canvas = root.transform.Find("Settings/Canvas").gameObject;
-            var button = root.transform.Find("MenuCanvas/SettingsButton").GetComponent<Button>();
-            Assert.IsFalse(canvas.activeSelf);
-            button.onClick.Invoke();
-            Assert.IsTrue(canvas.activeSelf, "one click must open, not toggle twice");
-            button.onClick.Invoke();
-            Assert.IsFalse(canvas.activeSelf);
+            Assert.AreEqual(GameModeKind.StoryFiftyRound, SessionRequest.PendingMode);
+            Assert.IsTrue(SessionRequest.StoryIntroMatch);
         }
 
         [UnityTest]
-        public IEnumerator SettingsControlsReceivePointerRaycasts()
+        public IEnumerator CompletedMatchAlsoSkipsIntro()
         {
-            SceneManager.LoadScene("MainMenu");
+            PlayerPrefs.SetInt(Done, 1);
+            yield return LoadMenu();
+            GameObject.Find("MainMenu").GetComponent<GameMakerMainMenu>().TestLaunchMode(GameModeKind.StoryFiftyRound);
             yield return null;
-            var root = GameObject.Find("MainMenu");
-            root.transform.Find("MenuCanvas/SettingsButton").GetComponent<Button>().onClick.Invoke();
+            Assert.AreEqual("GamePlay", SceneManager.GetActiveScene().name);
+            Assert.True(SessionRequest.StoryIntroMatch);
+        }
+
+        [UnityTest]
+        public IEnumerator EndlessStartsGame()
+        {
+            yield return LoadMenu();
+            GameObject.Find("MainMenu").GetComponent<GameMakerMainMenu>().TestLaunchMode(GameModeKind.Endless);
             yield return null;
-            Canvas.ForceUpdateCanvases();
-            var panel = root.transform.Find("Settings/Canvas");
-            foreach (var name in new[] { "Close", "Volume" })
+            Assert.AreEqual("GamePlay", SceneManager.GetActiveScene().name);
+            Assert.AreEqual(GameModeKind.Endless, SessionRequest.PendingMode);
+            Assert.False(PortSaveStore.StoryIntroSeen);
+            Assert.False(SessionRequest.StoryIntroMatch);
+        }
+
+        [UnityTest]
+        public IEnumerator ClassicStartsGame()
+        {
+            yield return LoadMenu();
+            GameObject.Find("MainMenu").GetComponent<GameMakerMainMenu>().TestLaunchMode(GameModeKind.Classic);
+            yield return null;
+            Assert.AreEqual("GamePlay", SceneManager.GetActiveScene().name);
+            Assert.AreEqual(GameModeKind.Classic, SessionRequest.PendingMode);
+            Assert.False(PortSaveStore.StoryIntroSeen);
+            Assert.False(SessionRequest.StoryIntroMatch);
+        }
+
+        [UnityTest]
+        public IEnumerator SettingsOpenAndVolumeAdjust()
+        {
+            yield return LoadMenu();
+            var menu = GameObject.Find("MainMenu").GetComponent<GameMakerMainMenu>();
+            Assert.IsFalse(menu.SettingsOpen);
+            menu.TestOpenSettings();
+            Assert.IsTrue(menu.SettingsOpen);
+            var before = PortSaveStore.AudioVolumePercent;
+            try
             {
-                var control = panel.Find(name);
-                var pointer = new PointerEventData(EventSystem.current)
-                {
-                    position = RectTransformUtility.WorldToScreenPoint(null, control.position)
-                };
-                var hits = new List<RaycastResult>();
-                EventSystem.current.RaycastAll(pointer, hits);
-                Assert.IsTrue(hits.Exists(hit => hit.gameObject.transform == control || hit.gameObject.transform.IsChildOf(control)),
-                    name + " must receive pointer raycasts");
+                menu.TestAdjustVolume(640f, 332f);
+                Assert.AreEqual(50, PortSaveStore.AudioVolumePercent);
+                menu.TestCloseSettings();
+                Assert.IsFalse(menu.SettingsOpen);
             }
-            var slider = panel.Find("Volume").GetComponent<Slider>();
-            var oldValue = slider.value;
-            var rect = (RectTransform)slider.transform;
-            var click = new PointerEventData(EventSystem.current)
-            {
-                position = RectTransformUtility.WorldToScreenPoint(null, rect.TransformPoint(new Vector3(-rect.rect.width * 0.25f, 0, 0))),
-                button = PointerEventData.InputButton.Left
-            };
-            slider.OnPointerDown(click);
-            var actualValue = slider.value;
-            slider.value = oldValue;
-            Assert.That(actualValue, Is.InRange(20f, 30f), "clicking slider changes volume");
+            finally { PortSaveStore.AudioVolumePercent = before; }
         }
     }
 }

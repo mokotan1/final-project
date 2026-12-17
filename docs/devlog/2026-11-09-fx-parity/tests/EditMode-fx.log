@@ -1,0 +1,16 @@
+FxParityTestRunner EditMode-fx 2026-11-09T04:27:03.9700236Z
+RunStarted count=105
+Passed: CueAimController_ExposesGuideOnlyWhileDraggingWithPower — 
+Passed: GuideEast_EndsAtRightCushionInset_WhenPowerHighEnough — 
+Passed: GuideInactive_WhenNotDraggingOrZeroPower — 
+Passed: GuideNorth_EndsAtTopCushionInset_UsingLengthDirYDown — 
+Passed: GuideWest_EndsAtLeftCushionInset — 
+Passed: LowPower_StopsShortOfCushion_NoHitMarker — 
+Passed: StoppingDistance_MatchesGmsFrictionSeries — 
+Passed: AudioClips_PresentInResources — 
+Passed: CushionPitch_RisesOneSemitonePerHit_CappedAtEight — 
+Passed: PresentCushionHit_PlaysCushionSfxOnce_WithGmsVolumeAndPitch — 
+Passed: PresentCushionHit_Skipped_WhenRulesReject — 
+Passed: ShotSfx_UsesGmsVolume — 
+Passed: TargetAndFoulSfx_MatchGmsVolumes — 
+RunFinished result=Passed pass=13 fail=0 skip=0

@@ -1,0 +1,4 @@
+PASS
+Spine Core 4.3.14 · prepare · 5 × 193 samples · 60 Hz
+PNG and PSD layer channels and composite match.
+Editor and Unity playback untested.

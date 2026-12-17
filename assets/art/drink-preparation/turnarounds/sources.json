@@ -1,0 +1,20 @@
+[
+  {
+    "file": "bartender.png",
+    "source": "ImageGen",
+    "references": "StoryIntro / Cocktail / tick 114",
+    "prompt": "Create a polished landscape three-view full body character model sheet, pixel art, of just the adult woman bartender from the attached game screenshot. Exactly three identical height aligned complete full-body standing views facing front, strict profile looking left, and directly back. Beautiful clean sharp 16-bit JRPG game sprite pixel art, deliberate square clusters, stepped dark navy outlines, flat color ramps matching this game's screenshot, no anti-alias blur. Match her specific golden yellow tousled hair with choppy bangs and a large SINGLE high side ponytail tied with a midnight navy scrunchie on her anatomical LEFT (viewer right in front, viewer left in back). Blue eyes, warm smile, white rolled sleeve collared shirt, dark navy necktie, fitted golden yellow waistcoat, slim high-waisted navy trousers, polished dark brown oxford shoes. Consistent costume front to back. Friendly young adult, stylized five to six heads tall, relaxed neutral hands both resting at sides, simple readable separated fingers, no props, no drinks. Pale warm ivory untextured background with faint fine gold horizontal construction lines behind the figures at shoulders hips and soles. Three evenly spaced large sprites from head to toe, some margin around the edges, no words or typography, no borders or added items. Production-ready orthographic sprite reference."
+  },
+  {
+    "file": "glassware.png",
+    "source": "ImageGen",
+    "references": [
+      "UnityPort/Assets/Resources/GameArt/Menu/DrinkCocktail.png",
+      "UnityPort/Assets/Resources/GameArt/Menu/DrinkBeer.png",
+      "UnityPort/Assets/Resources/GameArt/Menu/DrinkWhisky.png",
+      "UnityPort/Assets/Resources/GameArt/Menu/DrinkVodka.png",
+      "UnityPort/Assets/Resources/GameArt/Menu/DrinkGin.png"
+    ],
+    "prompt": "Create a precise PORTRAIT orientation 3 column by 5 row turnaround reference sheet of these five specific game drink icons, pixel art, clean ivory solid background, faint pale gold horizontal baselines. 15 glasses total. Front view, exactly 90 degree side, 180 degree back view of each object in the same row. Keep sizes and fill levels identical from left to right. Columns align vertically. Draw these exact five different types once per row with no added ingredients. TOP ROW 3 views of a coral red V-shaped triangular martini cocktail on long slim stem with red cherry and tiny leaf at right rim, cherry rotates to center then left. SECOND ROW three views of a clear thick cylindrical gold beer mug with white foam head and square arched handle at right in front view, hidden behind mug in side, on left in back view. THIRD ROW three views of short wide faceted old fashioned whisky tumbler, amber whiskey with solid ice cubes, NO garnish, NO stem. FOURTH ROW three views of tall slim straight light cyan vodka highball with orange wheel rotating from right to center to left. FIFTH BOTTOM ROW three views of green gin in rounded balloon goblet with stem and lime wheel & two mint leaves, garnish reversed back. No hands, no bottle or extra props. Match the style, colors and outlines precisely, crisp pixel game art, stepped ink contours, tiny white specular highlights, teal glass outlines, hard square pixel clusters, no soft shading. All fifteen complete glasses in frame with breathing room. No lettering, captions, typography, or decoration."
+  }
+]

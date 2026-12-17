@@ -1,0 +1,1 @@
+Actual Unity standalone rendering,1280x720. Injected deterministic scores/ball rack; room simulation held. Menu hover/press and cue drag use InputSystem mouse events. GMS uses equivalent externally injected fixtures.

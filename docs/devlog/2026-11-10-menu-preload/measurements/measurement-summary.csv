@@ -1,0 +1,12 @@
+metric,value,notes
+before_cold_handler_ms,22.15,prior first-cushion-hitch cold Play
+before_cold_interval_ms,26.13,prior first-cushion-hitch cold Play
+before_warm_handler_ms,1.50,prior fresh-profiled Play
+after_handler_ms,0.2497,fresh Play after menu preload
+after_interval_ms,16.7321,fresh Play after menu preload
+after_to_end_of_frame_ms,3.1731,
+after_font_rebuilds,0,
+menu_max_interval_ms,445.9309,
+menu_avg_interval_ms,41.7362357142857,
+menu_wall_seconds,1.7529295,
+menu_stutter_near_26ms,1,

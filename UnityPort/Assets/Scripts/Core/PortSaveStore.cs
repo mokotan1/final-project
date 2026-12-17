@@ -9,9 +9,20 @@ namespace CushionChallenge.Core
         const string BestClassic = "record.best_score_classic";
         const string BestLegacy = "record.best_score";
         const string AudioVolume = "record.audio_volume";
+        const string SfxVolume = "record.sfx_volume";
+        const string BgmVolume = "record.bgm_volume";
         const string Language = "record.language";
         const string KeyStoryIntroSeen = "story.story_intro_seen";
         const string KeyStoryFirstMatchDone = "story.story_first_match_done";
+        // Version 3 includes the order and branching conversation.
+        // Record the bar conversation only when the player starts the match.
+        internal const int CurrentStoryIntroVersion = 3;
+
+        // Only the two visit flags are transient during an Inspector preview.
+        internal static bool PreviewVisit { get; set; }
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetVisitPreview() => PreviewVisit = false;
 
         public static int LoadBestScore(GameModeKind mode)
         {
@@ -31,14 +42,32 @@ namespace CushionChallenge.Core
             PlayerPrefs.Save();
         }
 
+        // The original single volume remains the master, including existing mutes.
         public static int AudioVolumePercent
         {
-            get => PlayerPrefs.GetInt(AudioVolume, 100);
-            set
-            {
-                PlayerPrefs.SetInt(AudioVolume, Mathf.Clamp(value, 0, 100));
-                PlayerPrefs.Save();
-            }
+            get => ReadVolume(AudioVolume);
+            set => SetVolume(AudioVolume, value);
+        }
+
+        public static int SfxVolumePercent
+        {
+            get => ReadVolume(SfxVolume);
+            set => SetVolume(SfxVolume, value);
+        }
+
+        public static int BgmVolumePercent
+        {
+            get => ReadVolume(BgmVolume);
+            set => SetVolume(BgmVolume, value);
+        }
+
+        static int ReadVolume(string key) => Mathf.Clamp(PlayerPrefs.GetInt(key, 100), 0, 100);
+
+        static void SetVolume(string key, int value)
+        {
+            // The panel flushes preferences on release/close, not on every drag frame.
+            PlayerPrefs.SetInt(key, Mathf.Clamp(value, 0, 100));
+            PortAudio.ApplyVolumes();
         }
 
         public static int LanguageIndex
@@ -53,10 +82,11 @@ namespace CushionChallenge.Core
 
         public static bool StoryIntroSeen
         {
-            get => PlayerPrefs.GetInt(KeyStoryIntroSeen, 0) > 0;
+            get => PlayerPrefs.GetInt(KeyStoryIntroSeen, 0) >= CurrentStoryIntroVersion;
             set
             {
-                PlayerPrefs.SetInt(KeyStoryIntroSeen, value ? 1 : 0);
+                if (PreviewVisit) return;
+                PlayerPrefs.SetInt(KeyStoryIntroSeen, value ? CurrentStoryIntroVersion : 0);
                 PlayerPrefs.Save();
             }
         }
@@ -66,6 +96,7 @@ namespace CushionChallenge.Core
             get => PlayerPrefs.GetInt(KeyStoryFirstMatchDone, 0) > 0;
             set
             {
+                if (PreviewVisit) return;
                 PlayerPrefs.SetInt(KeyStoryFirstMatchDone, value ? 1 : 0);
                 PlayerPrefs.Save();
             }

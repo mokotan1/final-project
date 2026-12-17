@@ -1,0 +1,1 @@
+label size=(200.00, 40.00) position=(0.00, 0.00) fontSize=48 idleSprite=UiWhite_0

@@ -1,0 +1,179 @@
+Bartender.png
+size: 1328, 472
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+body
+  rotate: false
+  xy: 2, 2
+  size: 512, 468
+  orig: 512, 468
+  offset: 0, 0
+  index: -1
+present
+  rotate: false
+  xy: 518, 2
+  size: 512, 468
+  orig: 512, 468
+  offset: 0, 0
+  index: -1
+blink
+  rotate: false
+  xy: 1034, 2
+  size: 142, 51
+  orig: 142, 51
+  offset: 0, 0
+  index: -1
+lip
+  rotate: false
+  xy: 1180, 2
+  size: 46, 27
+  orig: 46, 27
+  offset: 0, 0
+  index: -1
+round
+  rotate: false
+  xy: 1230, 2
+  size: 46, 27
+  orig: 46, 27
+  offset: 0, 0
+  index: -1
+smile
+  rotate: false
+  xy: 1280, 2
+  size: 46, 27
+  orig: 46, 27
+  offset: 0, 0
+  index: -1
+
+Gestures.png
+size: 2048, 2048
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+base
+  rotate: false
+  xy: 3, 3
+  size: 315, 369
+  orig: 315, 369
+  offset: 0, 0
+  index: -1
+rest
+  rotate: false
+  xy: 324, 3
+  size: 1280, 720
+  orig: 1280, 720
+  offset: 0, 0
+  index: -1
+cover
+  rotate: false
+  xy: 1610, 3
+  size: 236, 220
+  orig: 236, 220
+  offset: 0, 0
+  index: -1
+card
+  rotate: false
+  xy: 3, 729
+  size: 236, 220
+  orig: 236, 220
+  offset: 0, 0
+  index: -1
+labels
+  rotate: false
+  xy: 245, 729
+  size: 472, 440
+  orig: 472, 440
+  offset: 0, 0
+  index: -1
+tap0
+  rotate: false
+  xy: 723, 729
+  size: 164, 170
+  orig: 164, 170
+  offset: 0, 0
+  index: -1
+tap1
+  rotate: false
+  xy: 893, 729
+  size: 164, 170
+  orig: 164, 170
+  offset: 0, 0
+  index: -1
+tap2
+  rotate: false
+  xy: 1063, 729
+  size: 166, 170
+  orig: 166, 170
+  offset: 0, 0
+  index: -1
+tap3
+  rotate: false
+  xy: 1235, 729
+  size: 168, 172
+  orig: 168, 172
+  offset: 0, 0
+  index: -1
+tap4
+  rotate: false
+  xy: 1409, 729
+  size: 166, 174
+  orig: 166, 174
+  offset: 0, 0
+  index: -1
+offer0
+  rotate: false
+  xy: 1581, 729
+  size: 126, 168
+  orig: 126, 168
+  offset: 0, 0
+  index: -1
+offer1
+  rotate: false
+  xy: 1713, 729
+  size: 128, 168
+  orig: 128, 168
+  offset: 0, 0
+  index: -1
+thumb1
+  rotate: false
+  xy: 1847, 729
+  size: 46, 50
+  orig: 46, 50
+  offset: 0, 0
+  index: -1
+offer2
+  rotate: false
+  xy: 3, 1175
+  size: 184, 172
+  orig: 184, 172
+  offset: 0, 0
+  index: -1
+thumb2
+  rotate: false
+  xy: 193, 1175
+  size: 54, 60
+  orig: 54, 60
+  offset: 0, 0
+  index: -1
+offer3
+  rotate: false
+  xy: 253, 1175
+  size: 242, 200
+  orig: 242, 200
+  offset: 0, 0
+  index: -1
+thumb3
+  rotate: false
+  xy: 501, 1175
+  size: 62, 66
+  orig: 62, 66
+  offset: 0, 0
+  index: -1
+offer4
+  rotate: false
+  xy: 569, 1175
+  size: 162, 188
+  orig: 162, 188
+  offset: 0, 0
+  index: -1

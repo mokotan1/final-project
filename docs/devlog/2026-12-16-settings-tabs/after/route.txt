@@ -1,0 +1,4 @@
+editing=Assets/Scenes/MainMenu.unity
+start=current
+playing=MainMenu
+restored=Assets/Scenes/MainMenu.unity

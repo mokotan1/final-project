@@ -54,6 +54,7 @@ namespace CushionChallenge.UI
 
         public void Show(string speaker, string line)
         {
+            transform.Find("DialogueCanvas").gameObject.SetActive(true);
             _speaker.text = speaker ?? "";
             _line.text = line ?? "";
             gameObject.SetActive(true);
@@ -61,6 +62,8 @@ namespace CushionChallenge.UI
 
         public void Hide()
         {
+            var canvas = transform.Find("DialogueCanvas");
+            if (canvas != null) canvas.gameObject.SetActive(false);
             if (_speaker != null)
             {
                 _speaker.text = "";

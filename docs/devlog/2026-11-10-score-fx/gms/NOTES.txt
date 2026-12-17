@@ -1,0 +1,8 @@
+﻿GMS score gain/loss reference captures.
+
+Blocked from automated GMS PNG capture this session without editing GMS source
+(user hard rule: NEVER modify GMS source). Prior instrumented runners from other
+devlogs exist under docs/devlog but were not re-run here.
+
+Unity captures under unity/ are injected through the same GameMakerGameplayUi
+APIs GameRoomController calls after rules accept a target/foul hit.

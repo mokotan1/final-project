@@ -1,0 +1,169 @@
+
+***************************************
+ *     GameMaker v2026.0.0.23    *
+***************************************
+Setting scheduler resolution to 1
+Attempting to use high process priority settings
+Set process priority to HIGH_PRIORITY_CLASS
+Set main thread priority to HIGHEST
+Registered with MMCSS 'Games' task
+Set MMCSS thread priority to CRITICAL
+Reading File C:\Users\user\AppData\Local\Temp\ui-parity-gms-kk4racwz\final_project.win took 2 ms
+DirectX11: Using hardware device
+Collision Event time(microsecs)=5
+Variable_Global_Init()
+PrepareGame()
+Audio_Init()
+Audio group 0 -> Loaded
+Attempting to set gamepadcount to 12
+No gamepad mapping found for GUID 03000000160400004782000000000000
+No gamepad mapping found for GUID 03000000160400004782000000000000
+Game_Prepare()
+Script_Prepare() 
+TimeLine_Prepare() 
+Object_Prepare() 
+Room_Prepare() 
+Finished PrepareGame() 
+Run_Start
+Done g_EffectsManager.Init()
+Done RenderStateManager
+CreateColPairs took 0.000000s 3 usecs for 14 object types obj_col_numb=0 physobjcount=5 resizes 0 final size 20
+Done ObjectLists
+Done Extension_Initialize
+About to startroom
+Total memory used = 20728056 (0x013c48f8) bytes 19.77MB
+Free memory = 6032720 (0x005c0d50) bytes 5.75MB
+Peak memory used = 20728056 (0x013c48f8) bytes 19.77MB
+**********************************.
+Entering main loop.
+**********************************.
+UI_PARITY_MENU {"pointer_y":0.0,"frame":0.0,"idle_tick":1.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":0.0,"pointer_x":0.0}
+UI_PARITY_MENU {"pointer_y":0.0,"frame":1.0,"idle_tick":2.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":0.0,"pointer_x":0.0}
+UI_PARITY_MENU {"pointer_y":0.0,"frame":2.0,"idle_tick":3.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":0.0,"pointer_x":0.0}
+UI_PARITY_MENU {"pointer_y":0.0,"frame":3.0,"idle_tick":4.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":0.0,"pointer_x":0.0}
+UI_PARITY_MENU {"pointer_y":0.0,"frame":4.0,"idle_tick":5.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":0.0,"pointer_x":0.0}
+UI_PARITY_MENU {"pointer_y":0.0,"frame":5.0,"idle_tick":6.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":0.0,"pointer_x":0.0}
+UI_PARITY_MENU {"pointer_y":0.0,"frame":6.0,"idle_tick":7.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":0.0,"pointer_x":0.0}
+UI_PARITY_MENU {"pointer_y":0.0,"frame":7.0,"idle_tick":8.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":0.0,"pointer_x":0.0}
+UI_PARITY_MENU {"pointer_y":0.0,"frame":8.0,"idle_tick":9.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":0.0,"pointer_x":0.0}
+UI_PARITY_MENU {"pointer_y":0.0,"frame":9.0,"idle_tick":10.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":0.0,"pointer_x":0.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":10.0,"idle_tick":11.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":11.0,"idle_tick":12.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":12.0,"idle_tick":13.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":13.0,"idle_tick":14.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":14.0,"idle_tick":15.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":15.0,"idle_tick":16.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":16.0,"idle_tick":17.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":17.0,"idle_tick":18.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":18.0,"idle_tick":19.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":19.0,"idle_tick":20.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":20.0,"idle_tick":21.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":21.0,"idle_tick":22.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":22.0,"idle_tick":23.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":23.0,"idle_tick":24.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":24.0,"idle_tick":25.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":25.0,"idle_tick":26.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":26.0,"idle_tick":27.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":27.0,"idle_tick":28.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":28.0,"idle_tick":29.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":29.0,"idle_tick":30.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":30.0,"idle_tick":31.0,"talk_tick":-1.0,"press_frames":6.0,"selected_story":true,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":31.0,"idle_tick":31.0,"talk_tick":-1.0,"press_frames":5.0,"selected_story":true,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":32.0,"idle_tick":31.0,"talk_tick":-1.0,"press_frames":4.0,"selected_story":true,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":33.0,"idle_tick":31.0,"talk_tick":-1.0,"press_frames":3.0,"selected_story":true,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":34.0,"idle_tick":31.0,"talk_tick":-1.0,"press_frames":2.0,"selected_story":true,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":35.0,"idle_tick":31.0,"talk_tick":-1.0,"press_frames":1.0,"selected_story":true,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":36.0,"idle_tick":32.0,"talk_tick":1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":37.0,"idle_tick":33.0,"talk_tick":2.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":38.0,"idle_tick":34.0,"talk_tick":3.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":39.0,"idle_tick":35.0,"talk_tick":4.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":40.0,"idle_tick":36.0,"talk_tick":5.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":41.0,"idle_tick":37.0,"talk_tick":6.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":42.0,"idle_tick":38.0,"talk_tick":7.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":43.0,"idle_tick":39.0,"talk_tick":8.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":44.0,"idle_tick":40.0,"talk_tick":9.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":45.0,"idle_tick":41.0,"talk_tick":10.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":46.0,"idle_tick":42.0,"talk_tick":11.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":47.0,"idle_tick":43.0,"talk_tick":12.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":48.0,"idle_tick":44.0,"talk_tick":13.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":49.0,"idle_tick":45.0,"talk_tick":14.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":50.0,"idle_tick":46.0,"talk_tick":15.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":51.0,"idle_tick":47.0,"talk_tick":16.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":52.0,"idle_tick":48.0,"talk_tick":17.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":53.0,"idle_tick":49.0,"talk_tick":18.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":54.0,"idle_tick":50.0,"talk_tick":19.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":55.0,"idle_tick":51.0,"talk_tick":20.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":56.0,"idle_tick":52.0,"talk_tick":21.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":57.0,"idle_tick":53.0,"talk_tick":22.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":58.0,"idle_tick":54.0,"talk_tick":23.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":59.0,"idle_tick":55.0,"talk_tick":24.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":60.0,"idle_tick":56.0,"talk_tick":25.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":61.0,"idle_tick":57.0,"talk_tick":26.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":62.0,"idle_tick":58.0,"talk_tick":27.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":63.0,"idle_tick":59.0,"talk_tick":28.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":64.0,"idle_tick":60.0,"talk_tick":29.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":65.0,"idle_tick":61.0,"talk_tick":30.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":66.0,"idle_tick":62.0,"talk_tick":31.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":67.0,"idle_tick":63.0,"talk_tick":32.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":68.0,"idle_tick":64.0,"talk_tick":33.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":69.0,"idle_tick":65.0,"talk_tick":34.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":70.0,"idle_tick":66.0,"talk_tick":35.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":71.0,"idle_tick":67.0,"talk_tick":36.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":72.0,"idle_tick":68.0,"talk_tick":37.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":73.0,"idle_tick":69.0,"talk_tick":38.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":74.0,"idle_tick":70.0,"talk_tick":39.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":75.0,"idle_tick":71.0,"talk_tick":40.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":76.0,"idle_tick":72.0,"talk_tick":41.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":77.0,"idle_tick":73.0,"talk_tick":42.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":78.0,"idle_tick":74.0,"talk_tick":43.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":79.0,"idle_tick":75.0,"talk_tick":44.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":80.0,"idle_tick":76.0,"talk_tick":45.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":81.0,"idle_tick":77.0,"talk_tick":46.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":82.0,"idle_tick":78.0,"talk_tick":47.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":83.0,"idle_tick":79.0,"talk_tick":48.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":84.0,"idle_tick":80.0,"talk_tick":49.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":85.0,"idle_tick":81.0,"talk_tick":50.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":86.0,"idle_tick":82.0,"talk_tick":51.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":87.0,"idle_tick":83.0,"talk_tick":52.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":88.0,"idle_tick":84.0,"talk_tick":53.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":89.0,"idle_tick":85.0,"talk_tick":54.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":90.0,"idle_tick":86.0,"talk_tick":55.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":91.0,"idle_tick":87.0,"talk_tick":56.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":92.0,"idle_tick":88.0,"talk_tick":57.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":93.0,"idle_tick":89.0,"talk_tick":58.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":94.0,"idle_tick":90.0,"talk_tick":59.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":95.0,"idle_tick":91.0,"talk_tick":60.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":96.0,"idle_tick":92.0,"talk_tick":61.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":97.0,"idle_tick":93.0,"talk_tick":62.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":98.0,"idle_tick":94.0,"talk_tick":63.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":99.0,"idle_tick":95.0,"talk_tick":64.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":100.0,"idle_tick":96.0,"talk_tick":65.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":101.0,"idle_tick":97.0,"talk_tick":66.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":102.0,"idle_tick":98.0,"talk_tick":67.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":103.0,"idle_tick":99.0,"talk_tick":68.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":104.0,"idle_tick":100.0,"talk_tick":69.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":105.0,"idle_tick":101.0,"talk_tick":70.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":106.0,"idle_tick":102.0,"talk_tick":71.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":107.0,"idle_tick":103.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":108.0,"idle_tick":104.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":109.0,"idle_tick":105.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":110.0,"idle_tick":106.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":111.0,"idle_tick":107.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":112.0,"idle_tick":108.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":113.0,"idle_tick":109.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":114.0,"idle_tick":110.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":115.0,"idle_tick":111.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":116.0,"idle_tick":112.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":117.0,"idle_tick":113.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":118.0,"idle_tick":114.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_MENU {"pointer_y":247.0,"frame":119.0,"idle_tick":115.0,"talk_tick":-1.0,"press_frames":0.0,"selected_story":false,"hovered_endless":1.0,"pointer_x":885.0}
+UI_PARITY_CAPTURE story-hud-idle
+UI_PARITY_CAPTURE story-hud-dragging
+UI_PARITY_CAPTURE story-hud-dialogue
+UI_PARITY_CAPTURE story-verify
+UI_PARITY_CAPTURE inventory
+UI_PARITY_CAPTURE settings
+###game_end###0
+Attempting to set gamepadcount to 0
+Script_Free called with 227 and global 10
+Unsetting previous scheduler resolution of 1
